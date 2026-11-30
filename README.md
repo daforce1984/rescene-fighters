@@ -12,6 +12,8 @@
 | macOS · Apple Silicon / Intel | [macOS ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-macOS.zip) | **ResceneFighters.app** |
 | Linux x86-64 | [Linux tar.gz](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-Linux-x86_64.tar.gz) | **ResceneFighters** |
 
+Windows 실행 파일에는 `Rescene Fighters (daforce1984)`의 사설 코드 서명이 적용되어 있습니다. ZIP 안의 `ResceneFighters.cer`로 서명을 확인할 수 있습니다.
+
 최신판에서 Windows 온라인 대전과 Linux LAN 대전을 확인했습니다. macOS는 공증 전 빌드이며 실제 Mac 실행은 아직 검증하지 못했습니다.
 
 [플레이 가이드](PLAY-GUIDE.md) · [버전별 변경 사항](https://github.com/daforce1984/rescene-fighters/releases)
