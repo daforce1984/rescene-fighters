@@ -2,7 +2,7 @@
 <html lang="ko">
 	<head>
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
 		<title>리센느 파이터즈 · RESCENE FIGHTERS</title>
 		<style>
 html, body, #canvas {
@@ -485,7 +485,12 @@ async function launchWebGame(engine, chunks, progress) {
   engine.copyToFS('index.pck', pack);
   await gesture;
   document.getElementById('canvas').focus();
-  return engine.start({args:['--main-pack','index.pck']});
+  await engine.start({args:['--main-pack','index.pck']});
+  if (navigator.maxTouchPoints > 0 && (matchMedia('(pointer: coarse)').matches || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent))) {
+    const css=document.createElement('link'); css.rel='stylesheet'; css.href='touch-31e2c86360a2.css';
+    const script=document.createElement('script'); script.src='touch-31e2c86360a2.js';
+    document.head.append(css,script);
+  }
 }
 
 const engine = new Engine(GODOT_CONFIG);
