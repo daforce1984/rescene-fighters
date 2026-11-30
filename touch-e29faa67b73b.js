@@ -3,17 +3,24 @@
   const canvas = document.getElementById('canvas');
   const panel = document.createElement('div');
   panel.id = 'touch-controls';
+  const actions = [
+    ['i','필살기','<path d="m18 2-12 13h8l-2 9 14-16h-9l3-6z"/><path d="m5 2 .8 2.2L8 5l-2.2.8L5 8l-.8-2.2L2 5l2.2-.8z"/>'],
+    ['p','도발','<path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" d="M7 4h13a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4h-7l-6 5v-5a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4Z"/><circle cx="8" cy="11" r="1.5"/><circle cx="13.5" cy="11" r="1.5"/><circle cx="19" cy="11" r="1.5"/>'],
+    ['j','주먹','<path d="M4 11V7a2 2 0 0 1 4 0v4h1V5a2 2 0 0 1 4 0v6h1V5.7a2 2 0 0 1 4 0v5.5h1V8a2 2 0 0 1 4 0v5.5l-3.7 7H9l-5.5-6a2.3 2.3 0 0 1 .5-3.5Z"/><path d="M9 22h10v3H9z"/>'],
+    ['k','발차기','<path d="m16 3 6 2-2.6 8.2 1.4 3.8-4 3-4.2-.7-6.8 1.1c-2.1.3-3.4-.4-3.8-2.1-.2-1 .3-1.8 1.6-2.4l5.5-2.5 4-4.2z"/><path d="m3 22 9.4-1.4 4.6.7 4.6-3.4.8 1.7-5 3.8-5.1-.7L4 24z"/>']
+  ];
+  const buttonsHtml = actions.map(([key,label,art]) =>
+    `<button data-key="${key}" type="button" aria-label="${label}" title="${label}"><svg viewBox="0 0 28 28" aria-hidden="true" focusable="false">${art}</svg></button>`
+  ).join('');
   panel.innerHTML = `<div class="touch-move" aria-label="이동 스틱"><div class="touch-ring"><div class="touch-knob"></div></div></div>
-    <div class="touch-actions" role="group" aria-label="공격">
-      <button data-key="u" type="button">기술</button><button data-key="i" type="button">필살기</button>
-      <button data-key="j" type="button">주먹</button><button data-key="k" type="button">발차기</button>
-    </div>`;
+    <div class="touch-actions" role="group" aria-label="전투 조작">${buttonsHtml}</div>`;
   const move = panel.querySelector('.touch-move');
   const ring = panel.querySelector('.touch-ring');
   const knob = panel.querySelector('.touch-knob');
   const held = new Set();
   const buttons = new Map();
   let stick = null, baseX = 0, baseY = 0;
+  let menuStep = null, combatGesture = false;
 
   function key(letter, on) {
     if (held.has(letter) === on) return;
@@ -44,10 +51,24 @@
     }
     const cap=Math.min(1,radius/(len||1));
     translate(ring,baseX,baseY); translate(knob,dx*cap,dy*cap);
-    vector(dx,dy,radius);
+    if (combatGesture && window.rfTouchCombat === true) {
+      vector(dx,dy,radius);
+      return;
+    }
+    // Latch one cardinal step for the entire tilt. Use the fixed home center
+    // for rearming so a drifting ring cannot trigger a second menu step.
+    if (combatGesture) { rest(); return; }
+    const distance = Math.hypot(x,y);
+    if (distance < radius*.23) {
+      if (menuStep) key(menuStep,false);
+      menuStep=null;
+    } else if (!menuStep && distance > radius*.56) {
+      menuStep = Math.abs(x)>=Math.abs(y) ? (x<0?'a':'d') : (y<0?'w':'s');
+      key(menuStep,true);
+    }
   }
   function rest() {
-    stick=null; baseX=baseY=0; move.classList.remove('held');
+    stick=null; menuStep=null; combatGesture=false; baseX=baseY=0; move.classList.remove('held');
     translate(ring,0,0); translate(knob,0,0);
     for (const k of 'adws') key(k,false);
   }
@@ -66,7 +87,7 @@
       b.setPointerCapture(e.pointerId); buttons.set(e.pointerId,b);
       b.classList.add('held'); key(b.dataset.key,true);
     } else if (stick===null) {
-      move.setPointerCapture(e.pointerId); stick=e.pointerId;
+      move.setPointerCapture(e.pointerId); stick=e.pointerId; combatGesture=window.rfTouchCombat===true;
       move.classList.add('held'); steer(e);
     }
   });

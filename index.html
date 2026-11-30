@@ -487,8 +487,8 @@ async function launchWebGame(engine, chunks, progress) {
   document.getElementById('canvas').focus();
   await engine.start({args:['--main-pack','index.pck']});
   if (navigator.maxTouchPoints > 0 && (matchMedia('(pointer: coarse)').matches || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent))) {
-    const css=document.createElement('link'); css.rel='stylesheet'; css.href='touch-31e2c86360a2.css';
-    const script=document.createElement('script'); script.src='touch-31e2c86360a2.js';
+    const css=document.createElement('link'); css.rel='stylesheet'; css.href='touch-e29faa67b73b.css';
+    const script=document.createElement('script'); script.src='touch-e29faa67b73b.js';
     document.head.append(css,script);
   }
 }
@@ -579,7 +579,7 @@ const engine = new Engine(GODOT_CONFIG);
 		}
 	} else {
 		setStatusMode('progress');
-		launchWebGame(engine,[["1f12bdc7c1fc6fd66ca2.bin",8388608,2,7805571],["d3c16d24842320a44953.bin",8388608,6,2786959],["b2f663325757a6888637.bin",2515332,6,817528]],statusProgress).then(() => {
+		launchWebGame(engine,[["0a7713194f025dfb6f4f.bin",8388608,2,7805571],["d3c16d24842320a44953.bin",8388608,6,2786959],["023f98f797bbc832e565.bin",2515460,6,817753]],statusProgress).then(() => {
 			setStatusMode('hidden');
 		}, displayFailureNotice);
 	}

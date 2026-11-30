@@ -1,5 +1,5 @@
 #touch-controls {
-  --button:clamp(43px,min(9vw,13dvh),65px);
+  --button:clamp(50px,min(10.4vw,15dvh),74px);
   --stick:clamp(96px,min(19vw,31dvh),152px);
   --edge:clamp(12px,3vw,42px);
   position:fixed; inset:0; z-index:2; pointer-events:none;
@@ -27,10 +27,16 @@
 }
 .touch-actions button {
   width:var(--button); height:var(--button); padding:0; border-radius:50%;
+  display:grid; place-items:center; box-sizing:border-box;
   color:white; background:#30233dd9; border:2px solid #d6bce7ba;
   font:600 clamp(12px,2.5dvh,16px) system-ui,sans-serif;
 }
 .touch-actions button:nth-child(even) {position:relative;top:-7px;}
 .touch-actions button[data-key="i"] {border-color:#f2a6ca;}
 .touch-actions button[data-key="j"] {border-color:#99d8ec;}
+.touch-actions button svg {width:57%;height:57%;fill:currentColor;pointer-events:none;}
+.touch-actions button[data-key="p"] {
+  width:max(44px,calc(var(--button) * .85));height:max(44px,calc(var(--button) * .85));
+  place-self:center; color:#e6d7f5;
+}
 .touch-actions button.held {background:#dec7ee;color:#23172e;transform:scale(.93);}
