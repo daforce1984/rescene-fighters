@@ -113,8 +113,47 @@ body {
 		<button id="audio-unlock" type="button" hidden>소리 켜기</button>
 <script src="index.js?v=4fe64675a6788f10"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":329815212,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":329816236,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
+// Resolve the current Gamepad snapshot on each impact (indices can be reused).
+window.ResceneGamepads = (() => {
+  function actuator(index) {
+    try {
+      const pad = navigator.getGamepads()[index];
+      if (!pad || !pad.connected) return null;
+      const motor = pad.vibrationActuator;
+      if (motor && typeof motor.playEffect === 'function' &&
+          (!motor.effects || motor.effects.includes('dual-rumble'))) return motor;
+      return Array.from(pad.hapticActuators || []).find(a => typeof a?.pulse === 'function') || null;
+    } catch { return null; }
+  }
+  return {
+    inputAvailable() {
+      try { return typeof navigator.getGamepads === 'function' && navigator.getGamepads() != null; }
+      catch { return false; }
+    },
+    supports(index) { return Boolean(actuator(index)); },
+    play(index, weak, strong, ms) {
+      const motor = actuator(index);
+      if (!motor) return;
+      try {
+        const effect = typeof motor.playEffect === 'function'
+          ? motor.playEffect('dual-rumble', {startDelay: 0, duration: ms, weakMagnitude: weak, strongMagnitude: strong})
+          : motor.pulse(Math.max(weak, strong), ms);
+        Promise.resolve(effect).catch(() => {});
+      } catch { /* A browser can revoke haptics when the tab loses focus. */ }
+    },
+    stop(index) {
+      const motor = actuator(index);
+      if (!motor) return;
+      try {
+        if (typeof motor.reset === 'function') Promise.resolve(motor.reset()).catch(() => {});
+        else this.play(index, 0, 0, 0);
+      } catch { /* The device may already be disconnected. */ }
+    }
+  };
+})();
+
 const hint = document.getElementById('audio-unlock');
 window.addEventListener('godot-audio-ready', ({detail: context}) => {
   const refresh = () => {
@@ -329,7 +368,7 @@ const engine = new Engine(GODOT_CONFIG);
 		}
 	} else {
 		setStatusMode('progress');
-		launchWebGame(engine,[["868413e31a3b60367691.bin",8388608,true],["b067dc139859501cde74.bin",8388608,true],["a838bf32494603e2d9e3.bin",8388608,true],["b7482c72d0a76ee23873.bin",8388608,true],["f8c754b1ebd0be76770b.bin",8388608,true],["e9d1e5f3874ddea64e3b.bin",8388608,true],["283bf8c25f307ae1b0fc.bin",8388608,true],["67f48ddb1371533250f2.bin",8388608,true],["141331b5b7f01bf1e1ce.bin",8388608,true],["eddd97acd1168eebf2d6.bin",8388608,true],["c8db1f7e1e166b760c67.bin",8388608,true],["c5f888211f6e41e2d35b.bin",8388608,true],["eaff41126ed54e286c41.bin",8388608,true],["dd00b31e12ecc7e2733a.bin",8388608,true],["0c4ed6f556a2772a2131.bin",8388608,true],["5a4a3df369c331e2edac.bin",8388608,true],["044c4d8670639c0b2cd7.bin",8388608,true],["5ec0841376093f068797.bin",8388608,false],["7c519966f25e823e0f8f.bin",8388608,false],["d0b94e1a4404bdb4bd6d.bin",8388608,false],["b1d34362e722577e0eb7.bin",8388608,false],["54a7b12caa49fdf79c0f.bin",8388608,true],["a334678aadf95f13e33b.bin",8388608,true],["02863401ea01af18d772.bin",8388608,true],["6dbcbf67b697854fceaa.bin",8388608,true],["da6d39c9ce23a16b9cf6.bin",8388608,true],["5f5a3d24a5edac329057.bin",8388608,true],["4f0faf2a1f5e911d2f25.bin",8388608,true],["3811b4dd7d0aeec58afb.bin",8388608,true],["87f638873512f6eb6745.bin",8388608,true],["6dbe3da485863df5edb8.bin",8388608,true],["da5ee7ecaf75980a5b8a.bin",8388608,true],["37a885eab7cdfeec9fbb.bin",8388608,true],["2866215395861f138bdb.bin",8388608,true],["fbf5261ceb6ae30dca72.bin",8388608,true],["c668a54ac62ca13e349d.bin",8388608,true],["99bd8c4dc18b55e17cec.bin",8388608,true],["47020d2942b571fb2b95.bin",8388608,true],["2ae0f6b311dc984e3e31.bin",8388608,true],["ff223f198d821c120d5e.bin",2659500,false]],statusProgress).then(() => {
+		launchWebGame(engine,[["a7cc3916acc283bfa3e5.bin",8388608,true],["4e0777d49bb79755b187.bin",8388608,true],["076b5c5bc0a43b39f98d.bin",8388608,true],["804be28e8a30a25ef39b.bin",8388608,true],["12e365ec2e2b6280c027.bin",8388608,true],["d21b7b02cd6ef57d8202.bin",8388608,true],["78a83809842aaa107edd.bin",8388608,true],["9f265f95727e208b1794.bin",8388608,true],["a8a73d9963e78dc3e6ea.bin",8388608,true],["a8e9bccd355d2a253fe3.bin",8388608,true],["66f2ea68b3682ecc1f0b.bin",8388608,true],["84af32f82cd814715a1e.bin",8388608,true],["0914853771e668ab7c8d.bin",8388608,true],["187cb2e684645d4d41e8.bin",8388608,true],["bc90cf68141d6babda11.bin",8388608,true],["a39652dde0a58a3f7ffa.bin",8388608,true],["a6d42dc6261dfa04c998.bin",8388608,true],["b096b52d9c415ebdf942.bin",8388608,false],["f70c9ce5236c034c4afd.bin",8388608,false],["9e2cbf0f5ced209403a7.bin",8388608,false],["a8555279be3cc5557f09.bin",8388608,false],["aac4c518af7a6e2a6e51.bin",8388608,true],["78d760ce36c8e3831a07.bin",8388608,true],["96665e200ff13e2f2839.bin",8388608,true],["8cbf83a30b06ce3eb437.bin",8388608,true],["b63fb06d3a477d77caa6.bin",8388608,true],["4f0ef7eca4a4cc5f80e4.bin",8388608,true],["d4287c33a416531a56c2.bin",8388608,true],["2c0d8c935d42d5583495.bin",8388608,true],["ab461135dd85fe16d26b.bin",8388608,true],["9756cf8d2a66124f3ca8.bin",8388608,true],["c40c6baa8d131947308d.bin",8388608,true],["dfd7049c9369527c9a8d.bin",8388608,true],["43d0481a51cc8574d032.bin",8388608,true],["d674dda089b1ad989857.bin",8388608,true],["0af410d4578a207ed811.bin",8388608,true],["9e43722324e20dc4db33.bin",8388608,true],["fb11cf5584f3eac5bfc1.bin",8388608,true],["290cc2f884687108b449.bin",8388608,true],["6100842b218479488ac9.bin",2660524,false]],statusProgress).then(() => {
 			setStatusMode('hidden');
 		}, displayFailureNotice);
 	}
