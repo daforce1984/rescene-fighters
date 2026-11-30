@@ -18,12 +18,21 @@ Windows와 Linux 사이의 온라인 대전을 확인했습니다. macOS는 공�
 
 ## 플레이 미리보기
 
-<table>
-<tr><td><a href="https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/01-command.mp4"><img src="previews/01-command.gif" alt="원이 플레이" width="440"></a></td><td><a href="https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/02-super.mp4"><img src="previews/02-super.gif" alt="메이 플레이" width="440"></a></td></tr>
-<tr><td><a href="https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/03-taunt.mp4"><img src="previews/03-taunt.gif" alt="미나미 플레이" width="440"></a></td><td><a href="https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/04-zena.mp4"><img src="previews/04-zena.gif" alt="제나 플레이" width="440"></a></td></tr>
-<tr><td><a href="https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/05-liv.mp4"><img src="previews/05-liv.gif" alt="리브 플레이" width="440"></a></td><td><a href="https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/06-assassin.mp4"><img src="previews/06-assassin.gif" alt="백제자객 플레이" width="440"></a></td></tr>
-<tr><td><a href="https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/07-aunt.mp4"><img src="previews/07-aunt.gif" alt="모래성이모 플레이" width="440"></a></td><td><a href="https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/08-bear.mp4"><img src="previews/08-bear.gif" alt="꾸대표 플레이" width="440"></a></td></tr>
-</table>
+[![원이 플레이](previews/01-command.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/01-command.mp4)
+
+[![메이 플레이](previews/02-super.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/02-super.mp4)
+
+[![미나미 플레이](previews/03-taunt.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/03-taunt.mp4)
+
+[![제나 플레이](previews/04-zena.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/04-zena.mp4)
+
+[![리브 플레이](previews/05-liv.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/05-liv.mp4)
+
+[![백제자객 플레이](previews/06-assassin.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/06-assassin.mp4)
+
+[![모래성이모 플레이](previews/07-aunt.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/07-aunt.mp4)
+
+[![꾸대표 플레이](previews/08-bear.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.62/08-bear.mp4)
 
 ## 키보드와 패드
 
