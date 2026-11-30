@@ -2,15 +2,15 @@
 
 원이, 미나미, 제나, 메이, 리브, 백제자객, 모래성이모, 꾸대표가 등장하는 2D 대전 격투 게임입니다. 아케이드에서는 상대의 홈 무대를 돌파해 캐릭터별 엔딩을 보고, 연습 모드에서는 가드와 띄우기 연계를 연습할 수 있습니다.
 
-## 다운로드 · v1.3.88.64
+## 다운로드 · v1.3.88.67
 
 압축 전체를 풀고 운영체제에 맞는 게임 실행 파일을 여세요.
 
 | 운영체제 | 다운로드 | 실행 파일 |
 | --- | --- | --- |
-| Windows x64 | [Windows ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.64/ResceneFighters-Windows.zip) | **ResceneFighters.exe** |
-| macOS · Apple Silicon / Intel | [macOS ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.64/ResceneFighters-macOS.zip) | **ResceneFighters.app** |
-| Linux x86-64 | [Linux tar.gz](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.64/ResceneFighters-Linux-x86_64.tar.gz) | **ResceneFighters** |
+| Windows x64 | [Windows ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-Windows.zip) | **ResceneFighters.exe** |
+| macOS · Apple Silicon / Intel | [macOS ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-macOS.zip) | **ResceneFighters.app** |
+| Linux x86-64 | [Linux tar.gz](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-Linux-x86_64.tar.gz) | **ResceneFighters** |
 
 Windows에서는 EXE와 같은 폴더에 BIN, PCK, DLL을 함께 두세요. Linux에서는 압축 안의 실행 권한을 유지하도록 tar.gz 전체를 풀고 파일 관리자로 실행하거나 터미널에서 `./ResceneFighters`를 실행하세요. macOS 빌드는 Apple 공증을 받지 않았으며 실제 Mac 실행은 아직 검증하지 못했습니다. Windows와 Linux 사이의 온라인 대전은 확인했습니다.
 
@@ -42,7 +42,7 @@ Windows에서는 EXE와 같은 폴더에 BIN, PCK, DLL을 함께 두세요. Linu
 
 **같은 PC**에서 메인 메뉴의 2인 대전을 고르세요. 키보드 한 대의 두 키 묶음, 키보드와 패드, 또는 패드 두 개를 사용할 수 있습니다. 각자 쓸 장치로 캐릭터를 확정하면 먼저 고른 사람이 1P, 다음 사람이 2P입니다. 이어서 무대를 고르면 대전이 시작됩니다.
 
-**온라인**에서는 두 사람 모두 같은 버전으로 접속하세요. 한 사람이 공개방 또는 비밀방을 만들고, 상대는 공개방 목록이나 6자리 방 코드로 들어갑니다. 같은 네트워크에서는 LAN 검색도 가능합니다. 최초 연결에는 인터넷이 필요합니다. 두 사람 모두 준비를 누른 뒤 캐릭터를 선택하고, 무대는 먼저 확정한 쪽의 선택으로 결정됩니다. 전투 중 Tab을 누르면 상대와의 전적을 볼 수 있습니다.
+**온라인**에서는 양쪽 모두 최신 릴리스로 접속하세요. 서버가 구버전의 접속을 차단합니다. 한 사람이 공개방 또는 비밀방을 만들고, 상대는 공개방 목록이나 6자리 방 코드로 들어갑니다. 같은 네트워크에서는 LAN 검색도 가능합니다. 최초 연결에는 인터넷이 필요합니다. 두 사람 모두 준비를 누른 뒤 캐릭터를 선택하고, 무대는 먼저 확정한 쪽의 선택으로 결정됩니다. 전투 중 Tab을 누르면 상대와의 전적을 볼 수 있습니다.
 
 F1은 조작 안내, 연습 모드의 T는 상대 행동 변경, R은 위치 초기화입니다.
 
