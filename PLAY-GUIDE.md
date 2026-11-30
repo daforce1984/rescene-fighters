@@ -2,15 +2,15 @@
 
 원이, 미나미, 제나, 메이, 리브, 백제자객, 모래성이모, 꾸대표가 등장하는 2D 대전 격투 게임입니다. 아케이드에서는 상대의 홈 무대를 돌파해 캐릭터별 엔딩을 보고, 연습 모드에서는 가드와 띄우기 연계를 연습할 수 있습니다.
 
-## 다운로드 · v1.3.88.67
+## 다운로드 · v1.3.88.68
 
 압축 전체를 풀고 운영체제에 맞는 게임 실행 파일을 여세요.
 
 | 운영체제 | 다운로드 | 실행 파일 |
 | --- | --- | --- |
-| Windows x64 | [Windows ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-Windows.zip) | **ResceneFighters.exe** |
-| macOS · Apple Silicon / Intel | [macOS ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-macOS.zip) | **ResceneFighters.app** |
-| Linux x86-64 | [Linux tar.gz](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-Linux-x86_64.tar.gz) | **ResceneFighters** |
+| Windows x64 | [Windows ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/ResceneFighters-Windows.zip) | **ResceneFighters.exe** |
+| macOS · Apple Silicon / Intel | [macOS ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/ResceneFighters-macOS.zip) | **ResceneFighters.app** |
+| Linux x86-64 | [Linux tar.gz](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/ResceneFighters-Linux-x86_64.tar.gz) | **ResceneFighters** |
 
 Windows에서는 EXE와 같은 폴더에 BIN, PCK, DLL을 함께 두세요. Linux에서는 압축 안의 실행 권한을 유지하도록 tar.gz 전체를 풀고 파일 관리자로 실행하거나 터미널에서 `./ResceneFighters`를 실행하세요. macOS 빌드는 Apple 공증을 받지 않았으며 실제 Mac 실행은 아직 검증하지 못했습니다. Windows와 Linux 사이의 온라인 대전은 확인했습니다.
 

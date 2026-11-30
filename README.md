@@ -6,15 +6,15 @@
 
 웹판은 첫 실행부터 캐릭터 선택까지 약 **19.7MB**를 내려받습니다. 대전에 쓸 캐릭터는 선택한 뒤에, 무대 음악과 엔딩 영상은 해당 장면에서 받습니다. 모든 콘텐츠의 합계는 약 69.6MB입니다. 처음에 **게임 시작**을 한 번 누르면 타이틀 음악과 함께 시작합니다. 한글 글꼴은 Google Fonts에서 받으며, 접속이 막혀도 게임 화면은 한글로 표시됩니다. 모바일에서는 왼쪽 스틱으로 이동·점프·앉기를, 오른쪽 아래의 주먹·발차기와 위쪽의 필살기·도발 버튼을 사용합니다. 캐릭터와 맵 선택에서는 스틱을 한 번 밀면 한 칸 이동합니다. 키보드 또는 브라우저가 인식한 패드로 아케이드, CPU 대전, 로컬 2인 대전, 트레이닝을 즐길 수 있습니다. 패드는 연결 후 버튼을 한 번 누르세요. 진동을 지원하는 패드는 설정에서 타격 진동을 켜거나 끌 수 있습니다. **온라인 대전**에서 공개방을 찾거나 6자리 코드로 비밀방에 참가할 수 있습니다.
 
-## 다운로드 · v1.3.88.67
+## 다운로드 · v1.3.88.68
 
 압축 전체를 풀고 운영체제에 맞는 게임 실행 파일을 여세요.
 
 | 운영체제 | 다운로드 | 실행 파일 |
 | --- | --- | --- |
-| Windows x64 | [Windows ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-Windows.zip) | **ResceneFighters.exe** |
-| macOS · Apple Silicon / Intel | [macOS ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-macOS.zip) | **ResceneFighters.app** |
-| Linux x86-64 | [Linux tar.gz](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/ResceneFighters-Linux-x86_64.tar.gz) | **ResceneFighters** |
+| Windows x64 | [Windows ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/ResceneFighters-Windows.zip) | **ResceneFighters.exe** |
+| macOS · Apple Silicon / Intel | [macOS ZIP](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/ResceneFighters-macOS.zip) | **ResceneFighters.app** |
+| Linux x86-64 | [Linux tar.gz](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/ResceneFighters-Linux-x86_64.tar.gz) | **ResceneFighters** |
 
 Windows 실행 파일에는 `Rescene Fighters (daforce1984)`의 사설 코드 서명이 적용되어 있습니다. ZIP 안의 `ResceneFighters.cer`로 서명을 확인할 수 있습니다.
 
@@ -24,21 +24,23 @@ Windows 실행 파일에는 `Rescene Fighters (daforce1984)`의 사설 코드 �
 
 ## 플레이 미리보기
 
-[![원이 플레이](previews/01-command.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/01-command.mp4)
+20초 홍보 영상 · [가로 영상](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/rescene-trailer-20s.mp4) · [세로 쇼츠](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/rescene-shorts-20s.mp4)
 
-[![메이 플레이](previews/02-super.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/02-super.mp4)
+[![원이 플레이](previews/01-command.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/01-command.mp4)
 
-[![미나미 플레이](previews/03-taunt.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/03-taunt.mp4)
+[![메이 플레이](previews/02-super.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/02-super.mp4)
 
-[![제나 플레이](previews/04-zena.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/04-zena.mp4)
+[![미나미 플레이](previews/03-taunt.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/03-taunt.mp4)
 
-[![리브 플레이](previews/05-liv.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/05-liv.mp4)
+[![제나 플레이](previews/04-zena.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/04-zena.mp4)
 
-[![백제자객 플레이](previews/06-assassin.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/06-assassin.mp4)
+[![리브 플레이](previews/05-liv.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/05-liv.mp4)
 
-[![모래성이모 플레이](previews/07-aunt.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/07-aunt.mp4)
+[![백제자객 플레이](previews/06-assassin.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/06-assassin.mp4)
 
-[![꾸대표 플레이](previews/08-bear.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.67/08-bear.mp4)
+[![모래성이모 플레이](previews/07-aunt.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/07-aunt.mp4)
+
+[![꾸대표 플레이](previews/08-bear.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/08-bear.mp4)
 
 ## 키보드와 패드
 
