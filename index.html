@@ -89,7 +89,8 @@ body {
 	text-align: center;
 	z-index: 1;
 }
-		</style>
+		#audio-unlock {position:fixed;right:14px;bottom:14px;z-index:4;padding:8px 16px;border:1px solid #d4bff8;border-radius:8px;background:#2a2038;color:white;font:600 15px sans-serif;cursor:pointer}
+</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 
@@ -109,10 +110,88 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
-		<script src="index.js"></script>
+		<button id="audio-unlock" type="button" hidden>소리 켜기</button>
+<script src="index.js?v=cb262409e3de8ee5"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":314904524,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":314904588,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
+const hint = document.getElementById('audio-unlock');
+window.addEventListener('godot-audio-ready', ({detail: context}) => {
+  const refresh = () => {
+    hint.hidden = !['suspended', 'interrupted'].includes(context.state);
+  };
+  const resume = () => {
+    if (!hint.hidden) context.resume().then(refresh, refresh);
+  };
+  context.addEventListener('statechange', refresh);
+  hint.addEventListener('click', resume);
+  window.addEventListener('pointerup', resume, true);
+  window.addEventListener('keydown', resume, true);
+  refresh();
+});
+
+// Text-heavy blocks store recurring decimal spellings once. Restore the exact
+// exported bytes so collision geometry remains identical to the original pack.
+function expandNumbers(bytes, output) {
+  const header = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+  const wordsEnd = 12 + header.getUint32(0, true);
+  const symbolsEnd = wordsEnd + header.getUint32(4, true);
+  if (symbolsEnd + header.getUint32(8, true) !== bytes.length) throw Error('잘못된 데이터 블록입니다.');
+  let cursor = 12;
+  function integer(end) {
+    let value = 0, shift = 0;
+    while (cursor < end && shift <= 28) {
+      const byte = bytes[cursor++];
+      value += (byte & 127) * 2 ** shift;
+      if (!(byte & 128)) return value;
+      shift += 7;
+    }
+    throw Error('잘못된 데이터 인덱스입니다.');
+  }
+  const starts = [], lengths = [];
+  while (cursor < wordsEnd) {
+    const length = integer(wordsEnd);
+    if (!length || cursor + length > wordsEnd) throw Error('잘못된 사전 항목입니다.');
+    starts.push(cursor); lengths.push(length); cursor += length;
+  }
+  let dest = 0;
+  for (let i = symbolsEnd; i < bytes.length; i++) {
+    if (bytes[i] !== 255) {
+      output[dest++] = bytes[i];
+      continue;
+    }
+    const id = integer(symbolsEnd);
+    if (id >= starts.length) throw Error('잘못된 사전 인덱스입니다.');
+    const start = starts[id], length = lengths[id];
+    for (let j = 0; j < length; j++) output[dest++] = bytes[start + j];
+  }
+  if (cursor !== symbolsEnd || dest !== output.length) throw Error('게임 데이터 길이가 다릅니다.');
+}
+
+async function launchWebGame(engine, chunks, progress) {
+  const total = chunks.reduce((n, item) => n + item[1], 0);
+  const pack = new Uint8Array(total);
+  progress.max = total;
+  async function readPack() {
+    let offset = 0;
+    for (const [name, size, dictionary] of chunks) {
+      const response = await fetch('data/' + name);
+      if (!response.ok) throw Error('게임 데이터 다운로드 실패 (' + response.status + ')');
+      const bytes = new Uint8Array(await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+      if (dictionary) expandNumbers(bytes, pack.subarray(offset, offset + size));
+      else {
+        if (bytes.length !== size) throw Error('게임 데이터가 잘렸습니다.');
+        pack.set(bytes, offset);
+      }
+      offset += size;
+      progress.value = offset;
+    }
+  }
+  await Promise.all([engine.init('index'), readPack()]);
+  engine.copyToFS('index.pck', pack);
+  return engine.start({args:['--main-pack','index.pck']});
+}
+
 const engine = new Engine(GODOT_CONFIG);
 
 (function () {
@@ -199,27 +278,7 @@ const engine = new Engine(GODOT_CONFIG);
 		}
 	} else {
 		setStatusMode('progress');
-		(async () => {
-   const chunks = [["e646763bc9e4904f97e7.bin",8388608],["354f065c1a8b3a808afb.bin",8388608],["7cd00dfc57db2c1a4829.bin",8388608],["0100954769ab9564d5af.bin",8388608],["ee5dfb163378f7b7e4ec.bin",8388608],["3802cd84f1a3217e528d.bin",8388608],["2d0da63c394f91f27db5.bin",8388608],["f463ab24a2600efd937b.bin",8388608],["f50d9f7fd737b1267039.bin",8388608],["5f704097d43e7a7feb29.bin",8388608],["387f6b25ed746724c58c.bin",8388608],["e260c79d349e7dc4c740.bin",8388608],["1609a4e6ecf13fb4ebf2.bin",8388608],["5f9c2d82f7c5125b6bfa.bin",8388608],["4a1983e13f129e20bd51.bin",8388608],["24e9ef43c818d7d0440f.bin",8388608],["fc89b566077831fa646e.bin",8388608],["47721e8e9b2e076ccb5f.bin",8388608],["1599ed7a7cf2ae2ad582.bin",8388608],["e80ef9f773c825447b22.bin",8388608],["0ebd4b05b6511bb0a47f.bin",8388608],["529033298c1079b8b0c4.bin",8388608],["8bc734113bd11706e6ab.bin",8388608],["07596c42fe79a4b4e13e.bin",8388608],["8d63304324c646aa764d.bin",8388608],["18a451db3ef685928730.bin",8388608],["6ee0269eb1cf4dd1839e.bin",8388608],["1df75eccac3d851f1420.bin",8388608],["42baf56c71efc485cd55.bin",8388608],["d781acf4b56bb7ad369b.bin",8388608],["d70fea58187a65c24545.bin",8388608],["36b00fc6ef29b1d1671d.bin",8388608],["b4800e2ed30b22b6b4df.bin",8388608],["26935d7ea04dcd38831e.bin",8388608],["6e0dab31014389c0c54c.bin",8388608],["6585605b9c85eee2b1f0.bin",8388608],["77886b8b68f0d450afca.bin",8388608],["204b8a3e38327e0d5af0.bin",4526028]];
-   const total = chunks.reduce((n, item) => n + item[1], 0);
-   const data = new Uint8Array(total);
-   statusProgress.max = total;
-   let offset = 0;
-   async function loadPack() {
-     for (const [file, size] of chunks) {
-       const response = await fetch('data/' + file);
-       if (!response.ok) throw Error('게임 데이터 다운로드 실패 (' + response.status + ')');
-       const bytes = new Uint8Array(await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
-       if (bytes.length !== size) throw Error('게임 데이터가 잘렸습니다. 새로고침해 주세요.');
-       data.set(bytes, offset);
-       offset += size;
-       statusProgress.value = offset;
-     }
-   }
-   await Promise.all([engine.init('index'), loadPack()]);
-   engine.copyToFS('index.pck', data);
-   return engine.start({args:['--main-pack','index.pck']});
-  })().then(() => {
+		launchWebGame(engine,[["2fe5398256904deeb44b.bin",8388608,true],["296197d93262bbe6d2a0.bin",8388608,true],["942723b715a7dbd768c9.bin",8388608,true],["a361fa5aa81b8e7d7f75.bin",8388608,true],["c2f914348e6cbc3fc1c9.bin",8388608,true],["09c57993b9ee86eee482.bin",8388608,true],["d5513ada5faa6c03f8b4.bin",8388608,true],["7c65d904821837ee6c24.bin",8388608,true],["fdfdf88bf611fbd6497c.bin",8388608,true],["50044809f80c8c708d81.bin",8388608,true],["4df4886a39e5e19ecd8b.bin",8388608,true],["df910ff850cc9f03f4ed.bin",8388608,true],["071bfbc2e74450186440.bin",8388608,true],["524b00d1323f2252b3a6.bin",8388608,true],["503623f4ee98acbb04c6.bin",8388608,true],["259cec9df91d97b9cac7.bin",8388608,true],["370147777c5c8c68ec1b.bin",8388608,true],["322730ea9717337e179d.bin",8388608,false],["028e1c01c0dcdf2b1425.bin",8388608,false],["3090ab3e1a1891b3a834.bin",8388608,false],["33286f45d68ec5e4298d.bin",8388608,true],["e759a2806e8d20298c43.bin",8388608,true],["bb66d6cc625319229e98.bin",8388608,true],["be25cccf2af204e603a0.bin",8388608,true],["70df4534b5fbc30cf6e9.bin",8388608,true],["ced03ff6a41c1b10d442.bin",8388608,true],["8598e28f5a0401385986.bin",8388608,true],["08e133b64a80aebdf430.bin",8388608,true],["7222c0fc08d668868046.bin",8388608,true],["1945e1d324012526823f.bin",8388608,true],["f73afd07bb976291e122.bin",8388608,true],["39361da00a7e856fbd53.bin",8388608,true],["2d931a4f8b8568b66ecb.bin",8388608,true],["f4b03989e1062d6712f7.bin",8388608,true],["36142161c7d7c7351c81.bin",8388608,true],["7f810eb50292635b37dd.bin",8388608,true],["7fc58cc8c7cc65dd2637.bin",8388608,true],["4ec2a5390ce423e48f19.bin",4526092,false]],statusProgress).then(() => {
 			setStatusMode('hidden');
 		}, displayFailureNotice);
 	}
