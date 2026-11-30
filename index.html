@@ -111,9 +111,9 @@ body {
 		</div>
 
 		<button id="audio-unlock" type="button" hidden>소리 켜기</button>
-<script src="index.js?v=cb262409e3de8ee5"></script>
+<script src="index.js?v=4fe64675a6788f10"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":314904588,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":329815212,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const hint = document.getElementById('audio-unlock');
 window.addEventListener('godot-audio-ready', ({detail: context}) => {
@@ -168,24 +168,75 @@ function expandNumbers(bytes, output) {
   if (cursor !== symbolsEnd || dest !== output.length) throw Error('게임 데이터 길이가 다릅니다.');
 }
 
+// Retain only the measured digests and 256-byte challenge windows, so opening
+// the lobby does not fetch the game again or keep a second copy of the pack.
+const hexBytes = data => Array.from(new Uint8Array(data), b => b.toString(16).padStart(2, '0')).join('');
+const webDigest = async data => hexBytes(await crypto.subtle.digest('SHA-256', data));
+const utf8 = value => new TextEncoder().encode(value);
+function proofSamples(bytes) {
+  const samples = new Map();
+  for (let i = 0; i < 64; i++) {
+    const offset = Math.floor((bytes.length - 256) * i / 63);
+    samples.set(offset, hexBytes(bytes.subarray(offset, offset + 256)));
+  }
+  return samples;
+}
+let engineMeasurement, packMeasurement;
+window.rfMeasureEngine = response => {
+  if (globalThis.crypto?.subtle) {
+    engineMeasurement = response.clone().arrayBuffer().then(async buffer => ({
+      digest: await webDigest(buffer), samples: proofSamples(new Uint8Array(buffer))
+    })).catch(() => null);
+  }
+  return response;
+};
+window.rfWebProof = async (nonce, encodedRanges, callback) => {
+  let proof = '';
+  try {
+    const ranges = JSON.parse(encodedRanges);
+    if (!/^[a-f0-9]{64}$/.test(nonce) || ranges.length !== 2) throw Error();
+    const parts = [nonce];
+    const files = await Promise.all([engineMeasurement, packMeasurement]);
+    files.forEach(({digest, samples}, index) => {
+      const pair = ranges[index];
+      if (pair.length !== 2 || !pair.every(offset => samples.has(offset))) throw Error();
+      parts.push(digest, ...pair.map(offset => samples.get(offset)));
+    });
+    proof = await webDigest(utf8(parts.join('|')));
+  } catch { /* An unmeasured or obsolete build cannot obtain a guest session. */ }
+  callback(proof);
+};
+
 async function launchWebGame(engine, chunks, progress) {
   const total = chunks.reduce((n, item) => n + item[1], 0);
   const pack = new Uint8Array(total);
   progress.max = total;
-  async function readPack() {
-    let offset = 0;
-    for (const [name, size, dictionary] of chunks) {
-      const response = await fetch('data/' + name);
-      if (!response.ok) throw Error('게임 데이터 다운로드 실패 (' + response.status + ')');
-      const bytes = new Uint8Array(await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
-      if (dictionary) expandNumbers(bytes, pack.subarray(offset, offset + size));
-      else {
-        if (bytes.length !== size) throw Error('게임 데이터가 잘렸습니다.');
-        pack.set(bytes, offset);
-      }
-      offset += size;
-      progress.value = offset;
+  async function readChunk([name, size, dictionary], offset) {
+    const response = await fetch('data/' + name);
+    if (!response.ok) throw Error('게임 데이터 다운로드 실패 (' + response.status + ')');
+    const bytes = new Uint8Array(await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+    const slice = pack.subarray(offset, offset + size);
+    if (dictionary) expandNumbers(bytes, slice);
+    else {
+      if (bytes.length !== size) throw Error('게임 데이터가 잘렸습니다.');
+      slice.set(bytes);
     }
+    return globalThis.crypto?.subtle ? webDigest(slice) : '';
+  }
+  async function readPack() {
+    let next = 0, offset = 0, loaded = 0;
+    const digests = new Array(chunks.length);
+    async function readNext() {
+      while (next < chunks.length) {
+        const index = next++, chunk = chunks[index], position = offset;
+        offset += chunk[1];
+        digests[index] = await readChunk(chunk, position);
+        loaded += chunk[1];
+        progress.value = loaded;
+      }
+    }
+    await Promise.all(Array.from({length: Math.min(3, chunks.length)}, readNext));
+    if (digests[0]) packMeasurement = {digest: await webDigest(utf8(digests.join('|'))), samples: proofSamples(pack)};
   }
   await Promise.all([engine.init('index'), readPack()]);
   engine.copyToFS('index.pck', pack);
@@ -278,7 +329,7 @@ const engine = new Engine(GODOT_CONFIG);
 		}
 	} else {
 		setStatusMode('progress');
-		launchWebGame(engine,[["2fe5398256904deeb44b.bin",8388608,true],["296197d93262bbe6d2a0.bin",8388608,true],["942723b715a7dbd768c9.bin",8388608,true],["a361fa5aa81b8e7d7f75.bin",8388608,true],["c2f914348e6cbc3fc1c9.bin",8388608,true],["09c57993b9ee86eee482.bin",8388608,true],["d5513ada5faa6c03f8b4.bin",8388608,true],["7c65d904821837ee6c24.bin",8388608,true],["fdfdf88bf611fbd6497c.bin",8388608,true],["50044809f80c8c708d81.bin",8388608,true],["4df4886a39e5e19ecd8b.bin",8388608,true],["df910ff850cc9f03f4ed.bin",8388608,true],["071bfbc2e74450186440.bin",8388608,true],["524b00d1323f2252b3a6.bin",8388608,true],["503623f4ee98acbb04c6.bin",8388608,true],["259cec9df91d97b9cac7.bin",8388608,true],["370147777c5c8c68ec1b.bin",8388608,true],["322730ea9717337e179d.bin",8388608,false],["028e1c01c0dcdf2b1425.bin",8388608,false],["3090ab3e1a1891b3a834.bin",8388608,false],["33286f45d68ec5e4298d.bin",8388608,true],["e759a2806e8d20298c43.bin",8388608,true],["bb66d6cc625319229e98.bin",8388608,true],["be25cccf2af204e603a0.bin",8388608,true],["70df4534b5fbc30cf6e9.bin",8388608,true],["ced03ff6a41c1b10d442.bin",8388608,true],["8598e28f5a0401385986.bin",8388608,true],["08e133b64a80aebdf430.bin",8388608,true],["7222c0fc08d668868046.bin",8388608,true],["1945e1d324012526823f.bin",8388608,true],["f73afd07bb976291e122.bin",8388608,true],["39361da00a7e856fbd53.bin",8388608,true],["2d931a4f8b8568b66ecb.bin",8388608,true],["f4b03989e1062d6712f7.bin",8388608,true],["36142161c7d7c7351c81.bin",8388608,true],["7f810eb50292635b37dd.bin",8388608,true],["7fc58cc8c7cc65dd2637.bin",8388608,true],["4ec2a5390ce423e48f19.bin",4526092,false]],statusProgress).then(() => {
+		launchWebGame(engine,[["868413e31a3b60367691.bin",8388608,true],["b067dc139859501cde74.bin",8388608,true],["a838bf32494603e2d9e3.bin",8388608,true],["b7482c72d0a76ee23873.bin",8388608,true],["f8c754b1ebd0be76770b.bin",8388608,true],["e9d1e5f3874ddea64e3b.bin",8388608,true],["283bf8c25f307ae1b0fc.bin",8388608,true],["67f48ddb1371533250f2.bin",8388608,true],["141331b5b7f01bf1e1ce.bin",8388608,true],["eddd97acd1168eebf2d6.bin",8388608,true],["c8db1f7e1e166b760c67.bin",8388608,true],["c5f888211f6e41e2d35b.bin",8388608,true],["eaff41126ed54e286c41.bin",8388608,true],["dd00b31e12ecc7e2733a.bin",8388608,true],["0c4ed6f556a2772a2131.bin",8388608,true],["5a4a3df369c331e2edac.bin",8388608,true],["044c4d8670639c0b2cd7.bin",8388608,true],["5ec0841376093f068797.bin",8388608,false],["7c519966f25e823e0f8f.bin",8388608,false],["d0b94e1a4404bdb4bd6d.bin",8388608,false],["b1d34362e722577e0eb7.bin",8388608,false],["54a7b12caa49fdf79c0f.bin",8388608,true],["a334678aadf95f13e33b.bin",8388608,true],["02863401ea01af18d772.bin",8388608,true],["6dbcbf67b697854fceaa.bin",8388608,true],["da6d39c9ce23a16b9cf6.bin",8388608,true],["5f5a3d24a5edac329057.bin",8388608,true],["4f0faf2a1f5e911d2f25.bin",8388608,true],["3811b4dd7d0aeec58afb.bin",8388608,true],["87f638873512f6eb6745.bin",8388608,true],["6dbe3da485863df5edb8.bin",8388608,true],["da5ee7ecaf75980a5b8a.bin",8388608,true],["37a885eab7cdfeec9fbb.bin",8388608,true],["2866215395861f138bdb.bin",8388608,true],["fbf5261ceb6ae30dca72.bin",8388608,true],["c668a54ac62ca13e349d.bin",8388608,true],["99bd8c4dc18b55e17cec.bin",8388608,true],["47020d2942b571fb2b95.bin",8388608,true],["2ae0f6b311dc984e3e31.bin",8388608,true],["ff223f198d821c120d5e.bin",2659500,false]],statusProgress).then(() => {
 			setStatusMode('hidden');
 		}, displayFailureNotice);
 	}

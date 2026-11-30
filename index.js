@@ -666,7 +666,7 @@ const Engine = (function () {
 	Engine.load = function (basePath, size) {
 		if (loadPromise == null) {
 			loadPath = basePath;
-			loadPromise = fetch("8032306d52d52497129d.bin").then(r=>{if(!r.ok)throw Error("엔진 다운로드 실패 "+r.status);return new Response(r.body.pipeThrough(new DecompressionStream("gzip")), {headers:{"Content-Type":"application/wasm"}});});
+			loadPromise = fetch("8032306d52d52497129d.bin").then(r=>{if(!r.ok)throw Error("엔진 다운로드 실패 "+r.status);window.rfMeasureEngine(r);return new Response(r.body.pipeThrough(new DecompressionStream("gzip")), {headers:{"Content-Type":"application/wasm"}});});
 			requestAnimationFrame(preloader.animateProgress);
 		}
 		return loadPromise;
