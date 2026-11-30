@@ -1,0 +1,3751 @@
+{
+  "originals": [
+    {
+      "id": "punch",
+      "title": "Punch",
+      "creator": "Universfield",
+      "source_page": "https://pixabay.com/sound-effects/film-special-effects-punch-140236/",
+      "download_date": "2026-10-29",
+      "original_filename": "universfield-punch-140236.mp3",
+      "bytes": 48483,
+      "sha256": "c630d23f9542dda52b53e3b162a0b98a2d29e5b3c3bf390b84b6c0279766b7b6",
+      "download_method": "Dedicated Chrome CDP; visible Free download control; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed in rendered asset page. This is not a guarantee that no claim can occur."
+    },
+    {
+      "id": "whoosh",
+      "title": "Simple Whoosh",
+      "creator": "DRAGON-STUDIO",
+      "source_page": "https://pixabay.com/sound-effects/film-special-effects-simple-whoosh-382724/",
+      "download_date": "2026-10-29",
+      "original_filename": "dragon-studio-simple-whoosh-382724.mp3",
+      "bytes": 18390,
+      "sha256": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+      "download_method": "Dedicated Chrome CDP; visible Free download control; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed in rendered asset page. This is not a guarantee that no claim can occur."
+    },
+    {
+      "id": "battle",
+      "title": "Battle Time",
+      "creator": "Lesiakower",
+      "source_page": "https://pixabay.com/music/video-games-battle-time-178551/",
+      "download_date": "2026-10-29",
+      "original_filename": "lesiakower-battle-time-178551.mp3",
+      "bytes": 4911360,
+      "sha256": "af514f2eb067dd3ed8e939823cc8161040d9855649ce8fb770ad1f0bd4e66592",
+      "download_method": "Dedicated Chrome CDP; visible Free download control; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed in rendered asset page. This is not a guarantee that no claim can occur."
+    },
+    {
+      "id": "start",
+      "title": "Game Start",
+      "creator": "plasterbrain (Freesound), via freesound_community",
+      "source_page": "https://pixabay.com/sound-effects/film-special-effects-game-start-6104/",
+      "download_date": "2026-10-29",
+      "original_filename": "freesound_community-game-start-6104.mp3",
+      "bytes": 57600,
+      "sha256": "1e95917a5fa832bd31ea725144cbcea1e8098e6afe83b1aed8ecf1f9bdf0fcd3",
+      "download_method": "Dedicated Chrome CDP; visible Free download control; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed in rendered asset page. This is not a guarantee that no claim can occur."
+    },
+    {
+      "id": "female_cries",
+      "title": "Female Battle Cries v1 mp3",
+      "creator": "Volonda (Freesound), via freesound_community",
+      "source_page": "https://pixabay.com/sound-effects/people-female-battle-cries-v1-mp3-17275/",
+      "download_date": "2026-10-30",
+      "original_filename": "freesound_community-female-battle-cries-v1-mp3-17275.mp3",
+      "bytes": 3328627,
+      "sha256": "6738b50adc8ba9269c11291f94800a8310845c8a40d29d62de64e9ee82d23582",
+      "download_method": "Dedicated Chrome CDP; rendered asset page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered page. This is not a guarantee against claims."
+    },
+    {
+      "id": "male_cry",
+      "title": "Epic War Combat Scream",
+      "creator": "Universfield",
+      "source_page": "https://pixabay.com/sound-effects/people-epic-war-combat-scream-352707/",
+      "download_date": "2026-10-30",
+      "original_filename": "universfield-epic-war-combat-scream-352707.mp3",
+      "bytes": 69888,
+      "sha256": "b2646489ab9a83694a5bab18acae020e2b53e4df6b7f7acdc5f5469b3c6c3e01",
+      "download_method": "Dedicated Chrome CDP; rendered asset page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered page. This is not a guarantee against claims."
+    },
+    {
+      "id": "announcer",
+      "title": "Dragon - Fighting Game Announcer Pack",
+      "creator": "VoiceBosch",
+      "source_page": "https://pixabay.com/sound-effects/people-dragon-fighting-game-announcer-pack-186256/",
+      "download_date": "2026-10-31",
+      "original_filename": "voicebosch-dragon-fighting-game-announcer-pack-186256.mp3",
+      "bytes": 3068656,
+      "sha256": "12b0d7fb991f14b2021a10d77007b8c914e451a592f8d28d2ad1336e6fe23b87",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page reviewed; visible Free download; completed download event",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered page; not a guarantee against claims."
+    },
+    {
+      "id": "ready",
+      "title": "033847_Ready... Fight!",
+      "creator": "Freesound Community",
+      "source_page": "https://pixabay.com/sound-effects/film-special-effects-033847-ready-fight-70092/",
+      "download_date": "2026-10-31",
+      "original_filename": "freesound_community-033847_ready-fight-70092.mp3",
+      "bytes": 620160,
+      "sha256": "53fff3caf6705534dec1d2ffe54f5ea200bfddb816b6345d45fb4e5cb9849874",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page reviewed; visible Free download; completed download event",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered page; not a guarantee against claims."
+    },
+    {
+      "id": "female_attack",
+      "title": "Female Fighter Voice - Heavy Attack Grunt",
+      "creator": "PhatPhrogStudio",
+      "source_page": "https://pixabay.com/sound-effects/people-female-fighter-voice-heavy-attack-grunt-544351/",
+      "download_date": "2026-10-31",
+      "original_filename": "phatphrogstudio-female-fighter-voice-heavy-attack-grunt-544351.mp3",
+      "bytes": 27585,
+      "sha256": "4cca50e18f54283a6223e7239f5f0be6178008a3b30a8a6f684a138631753c7b",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page reviewed; visible Free download; completed download event",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered page; not a guarantee against claims."
+    },
+    {
+      "id": "male_attack",
+      "title": "punches",
+      "creator": "insanity54 (Freesound), via freesound_community",
+      "source_page": "https://pixabay.com/sound-effects/people-punches-32563/",
+      "download_date": "2026-10-31",
+      "original_filename": "freesound_community-punches-32563.mp3",
+      "bytes": 677929,
+      "sha256": "ee25939c30224d43d4f50226d5682c40c21f8092783017ae2904b8c75b5c2c30",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page reviewed; visible Free download; completed download event",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered page; not a guarantee against claims."
+    },
+    {
+      "id": "ui_move",
+      "title": "Retro Arcade Menu Navigate",
+      "creator": "Vadim_Makes_Sound",
+      "source_page": "https://pixabay.com/sound-effects/film-special-effects-retro-arcade-menu-navigate-554505/",
+      "download_date": "2026-11-01",
+      "original_filename": "vadim_makes_sound-retro-arcade-menu-navigate-554505.mp3",
+      "bytes": 2507,
+      "sha256": "67a4d98d7fe802c4d99157f78d40d99b9ad861208274c509b22b3bc23a981fc2",
+      "download_method": "Dedicated Chrome profile ArcadeSelectionAudioChrome, one CDP task page; visible Free download button; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered asset page; not a guarantee against claims.",
+      "ai_generated_label": true
+    },
+    {
+      "id": "ui_confirm",
+      "title": "Game UI Confirm Selection Sound #2",
+      "creator": "Vadim_Makes_Sound",
+      "source_page": "https://pixabay.com/sound-effects/technology-game-ui-confirm-selection-sound-2-547852/",
+      "download_date": "2026-11-01",
+      "original_filename": "vadim_makes_sound-game-ui-confirm-selection-sound-2-547852.mp3",
+      "bytes": 33024,
+      "sha256": "94c2f82aaa3b36e1e7e70b52f4d7ca24de537010e89fe0ea29a8cfa2d86773ac",
+      "download_method": "Dedicated Chrome profile ArcadeSelectionAudioChrome, one CDP task page; visible Free download button; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered asset page; not a guarantee against claims.",
+      "ai_generated_label": true
+    },
+    {
+      "id": "ui_stage",
+      "title": "90s Game UI 7",
+      "creator": "floraphonic",
+      "source_page": "https://pixabay.com/sound-effects/film-special-effects-90s-game-ui-7-185100/",
+      "download_date": "2026-11-01",
+      "original_filename": "floraphonic-90s-game-ui-7-185100.mp3",
+      "bytes": 32256,
+      "sha256": "56c825d3cefba25dcaf2f2919669b0a6a42890d34a64ec6adecf5caa12461f8b",
+      "download_method": "Dedicated Chrome profile ArcadeSelectionAudioChrome, one CDP task page; visible Free download button; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered asset page; not a guarantee against claims.",
+      "ai_generated_label": false
+    },
+    {
+      "id": "music_title",
+      "title": "Synthwave Arcade Retro Nights",
+      "creator": "alex-morgan",
+      "source_page": "https://pixabay.com/music/synthwave-synthwave-arcade-retro-nights-573647/",
+      "download_date": "2026-11-05",
+      "original_filename": "alex-morgan-synthwave-arcade-retro-nights-573647.mp3",
+      "bytes": 4395264,
+      "sha256": "e37769d8e2d76d331dc049d00da0d7ce62a79394f4e7ec875c9f220168ea1ecf",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "Content ID Registered shown on rendered page"
+    },
+    {
+      "id": "music_select",
+      "title": "Retro Game Arcade",
+      "creator": "moodmode",
+      "source_page": "https://pixabay.com/music/video-games-retro-game-arcade-236133/",
+      "download_date": "2026-11-05",
+      "original_filename": "moodmode-retro-game-arcade-236133.mp3",
+      "bytes": 2104842,
+      "sha256": "3cde1635f65b138e67be90c7e529693b232f7d1803cded19d316aba11b18ec59",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "Content ID Registered shown on rendered page"
+    },
+    {
+      "id": "music_stage_select",
+      "title": "Retro Arcade Game Music",
+      "creator": "MondaMusic",
+      "source_page": "https://pixabay.com/music/lofi-retro-arcade-game-music-491667/",
+      "download_date": "2026-11-05",
+      "original_filename": "mondamusic-retro-arcade-game-music-491667.mp3",
+      "bytes": 2379023,
+      "sha256": "0d010d25e392a0361d3cd6405ad61b290e29c95983838be20e7954d60ff35400",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "Content ID Registered shown on rendered page"
+    },
+    {
+      "id": "music_versus",
+      "title": "Arcade MachineFun",
+      "creator": "SlimeyFox",
+      "source_page": "https://pixabay.com/music/synthwave-arcade-machinefun-558495/",
+      "download_date": "2026-11-05",
+      "original_filename": "slimeyfox-arcade-machinefun-558495.mp3",
+      "bytes": 4361822,
+      "sha256": "2c584ce4f7dec1978a0dc618ddbbceb26c585d6ae5d2d4339d737570383a707b",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered page; this is not a guarantee against claims."
+    },
+    {
+      "id": "music_result",
+      "title": "Arcade Fun",
+      "creator": "The_Mountain",
+      "source_page": "https://pixabay.com/music/happy-childrens-tunes-arcade-fun-153642/",
+      "download_date": "2026-11-05",
+      "original_filename": "the_mountain-arcade-fun-153642.mp3",
+      "bytes": 4225567,
+      "sha256": "f53c10ceabdd0f544d6b36b51b9c04a55a89be94bf7c4f5e9acfb76d021c234e",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "Content ID Registered shown on rendered page"
+    },
+    {
+      "id": "music_harbor",
+      "title": "Arcade Game",
+      "creator": "SigmaMusicArt",
+      "source_page": "https://pixabay.com/music/funk-arcade-game-153408/",
+      "download_date": "2026-11-05",
+      "original_filename": "sigmamusicart-arcade-game-153408.mp3",
+      "bytes": 2970018,
+      "sha256": "32d2c6a623e2c3f4a78b8e25794ae02d8be8810407591d576618536146d3363c",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "Content ID Registered shown on rendered page"
+    },
+    {
+      "id": "music_silla",
+      "title": "Drum And Bass Speed",
+      "creator": "NverAvetyanMusic",
+      "source_page": "https://pixabay.com/music/drum-n-bass-drum-and-bass-speed-151761/",
+      "download_date": "2026-11-22",
+      "original_filename": "nveravetyanmusic-drum-and-bass-speed-151761.mp3",
+      "bytes": 4916035,
+      "sha256": "344c07e630a08eb6ccf58af327532621c2e1c0a00120f110fa155e3696bac2f0",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "Content ID Registered shown on rendered page"
+    },
+    {
+      "id": "music_office",
+      "title": "Epic Drum And Bass Breakbeat",
+      "creator": "AudioDollar",
+      "source_page": "https://pixabay.com/music/drum-n-bass-epic-drum-and-bass-breakbeat-576168/",
+      "download_date": "2026-11-23",
+      "original_filename": "audiodollar-epic-drum-and-bass-breakbeat-576168.mp3",
+      "bytes": 4503092,
+      "sha256": "be7e26410a712170940554e3a4d26d2aa1291b8ff0f6bde705f4c2762dcb1d56",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "Content ID Registered shown on rendered page"
+    },
+    {
+      "id": "music_crossing",
+      "title": "Arcade Rush",
+      "creator": "kissan4",
+      "source_page": "https://pixabay.com/music/synthwave-arcade-rush-584113/",
+      "download_date": "2026-11-05",
+      "original_filename": "kissan4-arcade-rush-584113.mp3",
+      "bytes": 4610925,
+      "sha256": "450649f0ffa074e0e349bd9fba27a655b0edbe8b2a157af5aed363d71bb78bd9",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered page; this is not a guarantee against claims."
+    },
+    {
+      "id": "minami_bracelets",
+      "title": "Bracelets jingling",
+      "creator": "freesound_community / _lourii (Freesound)",
+      "source_page": "https://pixabay.com/sound-effects/film-special-effects-bracelets-jingling-66495/",
+      "download_date": "2026-11-26",
+      "original_filename": "freesound_community-bracelets-jingling-66495.mp3",
+      "bytes": 252480,
+      "sha256": "c8d2d2a2a08236a53bf45a48eba9e26fa386b496045893ec3b279cbc45ef0677",
+      "download_method": "Visible download control, isolated Chrome CDP, browser completed event",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on the rendered download page."
+    }
+  ],
+  "derivatives": [
+    {
+      "file": "assets/audio/punch.ogg",
+      "source": "punch",
+      "processing": "silenceremove=start_periods=1:start_duration=0.002:start_threshold=-42dB,atrim=duration=0.6,afade=t=out:st=0.5:d=0.1",
+      "loop": false,
+      "runtime_gain_db": "event-specific -4 to -14 dB",
+      "sha256": "42f1b71e45642607de530220866edcc481492063f2967153edcc7d7cfb606134"
+    },
+    {
+      "file": "assets/audio/heavy.ogg",
+      "source": "punch",
+      "processing": "silenceremove=start_periods=1:start_duration=0.002:start_threshold=-42dB,asetrate=35280,aresample=44100,atrim=duration=0.8,afade=t=out:st=0.65:d=0.15",
+      "loop": false,
+      "runtime_gain_db": "event-specific -4 to -14 dB",
+      "sha256": "6d9dd7438e9a21445878581ab4f1010f8ff8ce16e372f608bccc6d9089b7db2e"
+    },
+    {
+      "file": "assets/audio/whoosh.ogg",
+      "source": "whoosh",
+      "processing": "silenceremove=start_periods=1:start_duration=0.002:start_threshold=-42dB,atrim=duration=0.7,afade=t=out:st=0.55:d=0.15",
+      "loop": false,
+      "runtime_gain_db": "event-specific -4 to -14 dB",
+      "sha256": "05730a0d5833db46cf9e8e441c09b0f94a839a5f2d279e43f658339c2e42e1df"
+    },
+    {
+      "file": "assets/audio/special.ogg",
+      "source": "whoosh",
+      "processing": "asetrate=33075,aresample=44100,aecho=0.6:0.5:100:0.35,atrim=duration=1.5,afade=t=out:st=1.2:d=0.3",
+      "loop": false,
+      "runtime_gain_db": "event-specific -4 to -14 dB",
+      "sha256": "5853cd9ed18bc56e90a47d3906dfff5a4513799d10e3fccf61613bbc1c75251b"
+    },
+    {
+      "file": "assets/audio/confirm.ogg",
+      "source": "start",
+      "processing": "atrim=duration=0.3,afade=t=out:st=0.24:d=0.06",
+      "loop": false,
+      "runtime_gain_db": "event-specific -4 to -14 dB",
+      "sha256": "e5337571c3490b0c7482735d8bd7bcb5c05d3f542b6a7fecade9344b20fe7751"
+    },
+    {
+      "file": "assets/audio/ko.ogg",
+      "source": "start",
+      "processing": "asetrate=35280,aresample=44100,afade=t=out:st=1.8:d=0.6",
+      "loop": false,
+      "runtime_gain_db": "event-specific -4 to -14 dB",
+      "sha256": "e6ed830b27e62f3c8528dce2f0f89fd5e58b0c2963cb012fcd8a2f0fbf6dbff3"
+    },
+    {
+      "file": "assets/audio/battle.ogg",
+      "source": "battle",
+      "processing": "afade=t=in:st=0:d=0.05,afade=t=out:st=153.2:d=0.28,volume=-2dB",
+      "loop": true,
+      "runtime_gain_db": -18,
+      "sha256": "a0e57dbfd6701c9312dd3c95a16b5d2631bc6e2e042db8e278190702f446036c"
+    },
+    {
+      "file": "assets/audio/cries/woni.ogg",
+      "source": "https://www.youtube.com/watch?v=fbgmOeTkKHw",
+      "processing": "Same original Woni recording as members/woni_super.ogg, 62.12 to 63.36 seconds.",
+      "loop": false,
+      "runtime_gain_db": -4,
+      "sha256": "4ac4dd68265de9024889a50c374d108c6bd8f1da1f134aa011cab1e6f4b30256"
+    },
+    {
+      "file": "assets/audio/cries/minami.ogg",
+      "source": "female_cries",
+      "processing": "source 40.8100..41.6281s; peak normalize -3dBFS; 9ms fades; pitch 1.0; Ogg mono 44100Hz",
+      "loop": false,
+      "runtime_gain_db": -4,
+      "sha256": "3fe8c4e4e8eaa55f6033548aa908ee6f834c34cc06f7cb9c5b320cdbe6c932d1"
+    },
+    {
+      "file": "assets/audio/cries/zena.ogg",
+      "source": "female_cries",
+      "processing": "source 54.3152..55.4814s; peak normalize -3dBFS; 9ms fades; pitch 0.95; Ogg mono 44100Hz",
+      "loop": false,
+      "runtime_gain_db": -4,
+      "sha256": "e7dd620b2d08d916f4a15f9a9326f542ec8df70dba5074f5ef08df7adf113a46"
+    },
+    {
+      "file": "assets/audio/cries/may.ogg",
+      "source": "female_cries",
+      "processing": "source 88.4758..90.1400s; peak normalize -3dBFS; 9ms fades; pitch 1.02; Ogg mono 44100Hz",
+      "loop": false,
+      "runtime_gain_db": -4,
+      "sha256": "c7e09b37399843bd7f52dcc80897cd0cc53f5fdc59a1b3c07e618c18b23c43b1"
+    },
+    {
+      "file": "assets/audio/cries/liv.ogg",
+      "source": "female_cries",
+      "processing": "source 92.9180..93.7528s; peak normalize -3dBFS; 9ms fades; pitch 1.0; Ogg mono 44100Hz",
+      "loop": false,
+      "runtime_gain_db": -4,
+      "sha256": "b3e0556d4e06e98e7033e11b76d5a79c5184987125c8a470ad19d8e6a5b085dc"
+    },
+    {
+      "file": "assets/audio/cries/assassin.ogg",
+      "source": "male_cry",
+      "processing": "source 0.1785..1.9592s; peak normalize -3dBFS; 9ms fades; pitch 0.92; Ogg mono 44100Hz",
+      "loop": false,
+      "runtime_gain_db": -4,
+      "sha256": "e2b803331966c32657133a124a6297cbd26fac83d4b60a66986ed53e30297348"
+    },
+    {
+      "character": "bear",
+      "cue": "defeat",
+      "target": "assets/audio/npc/bear/defeat.ogg",
+      "staged": "docs/audio/elevenlabs_20261118/ready/bear_defeat.ogg",
+      "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+      "model": "eleven_v3",
+      "text": "[shouts] 으아아악!",
+      "request_id": "eQIN8XYVAGrbiVDMXAOt",
+      "source_sha256": "6958c478628315fcba07c45d53a96ed1ea63c6e2aee54cce599135869ada0597",
+      "sha256": "4d6c52f88dcdbca479811ca88eb8ceb5153606a2fb0c05b0b8afa0bbac58081f",
+      "trim": [
+        0.18000000000000002,
+        1.2000000000000002
+      ],
+      "duration": 1.02,
+      "peak_dbfs": -8.929307362570917,
+      "rms_dbfs": -20.268836626135815,
+      "processing": "atrim=start=0.18000000000000002:end=1.2000000000000002,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=0.9850000000000002:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/bear/defeat.ogg",
+      "voice_name": "Manbo - Encouraging, Clear and Measured",
+      "spoken_text": "으아아악!",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue, synthesized with a stock Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "bear",
+      "cue": "kick",
+      "target": "assets/audio/npc/bear/kick.ogg",
+      "staged": "docs/audio/elevenlabs_20261118/ready/bear_kick.ogg",
+      "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+      "model": "eleven_v3",
+      "text": "[shouts] 허엇!",
+      "request_id": "EdLlvWtfJ3nPUUGsproL",
+      "source_sha256": "da1dc38bde843ff39e7bbbdb73e1534c6d0bf0cb041b17b9c2fd4b42737a8dad",
+      "sha256": "12e2ce8c89867b5e242f9c40c9c01b7d744603b7ec3526182f2b1db90ee5e62d",
+      "trim": [
+        0.12000000000000001,
+        0.355
+      ],
+      "duration": 0.23235416666666667,
+      "peak_dbfs": -6.41302867375887,
+      "rms_dbfs": -15.998111440039654,
+      "processing": "atrim=start=0.12000000000000001:end=0.355,asetpts=PTS-STARTPTS,volume=-6.699246737614995dB,afade=t=in:d=0.008,afade=t=out:st=0.19999999999999998:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/bear/kick.ogg",
+      "voice_name": "Manbo - Encouraging, Clear and Measured",
+      "spoken_text": "허엇!",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue, synthesized with a stock Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "bear",
+      "cue": "punch",
+      "target": "assets/audio/npc/bear/punch.ogg",
+      "staged": "docs/audio/elevenlabs_20261118/ready/bear_punch.ogg",
+      "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+      "model": "eleven_v3",
+      "text": "[shouts] 허!",
+      "request_id": "IvNGVoRrFKJu9bK8SHep",
+      "source_sha256": "f41bc4be22bf8f404cb99c6a82f1e64cd89b3e72ac14bb19c6aa363fae79104d",
+      "sha256": "99b7592860cb7f367f9cb542c169f93f73b4593f92e98ffcb9ccf115ceafd5a5",
+      "trim": [
+        0.115,
+        0.355
+      ],
+      "duration": 0.23733333333333334,
+      "peak_dbfs": -5.1091556921827515,
+      "rms_dbfs": -15.947359656369501,
+      "processing": "atrim=start=0.115:end=0.355,asetpts=PTS-STARTPTS,volume=-2.0455641543278897dB,afade=t=in:d=0.008,afade=t=out:st=0.205:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/bear/punch.ogg",
+      "voice_name": "Manbo - Encouraging, Clear and Measured",
+      "spoken_text": "허!",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue, synthesized with a stock Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "bear",
+      "cue": "skill",
+      "target": "assets/audio/npc/bear/skill.ogg",
+      "staged": "docs/audio/elevenlabs_20261118/ready/bear_skill.ogg",
+      "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+      "model": "eleven_v3",
+      "text": "[confident] 도장 찍는다!",
+      "request_id": "BVzvH2rlmSzaalA61fre",
+      "source_sha256": "e4dfcf4aae4ed3123a71c2474c5d46dff274193a10974b960e2dd2144390ecc8",
+      "sha256": "98b981588ab3d5b0a4f8ad86d35aa179afac5811dc9af53fe414b261e65113f5",
+      "trim": [
+        0.125,
+        1.31
+      ],
+      "duration": 1.185,
+      "peak_dbfs": -4.593367280275072,
+      "rms_dbfs": -19.499162941578646,
+      "processing": "atrim=start=0.125:end=1.31,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.1500000000000001:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/bear/skill.ogg",
+      "voice_name": "Manbo - Encouraging, Clear and Measured",
+      "spoken_text": "도장 찍는다!",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue, synthesized with a stock Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "bear",
+      "cue": "victory",
+      "target": "assets/audio/victory/bear.ogg",
+      "staged": "docs/audio/elevenlabs_20261118/ready/bear_victory.ogg",
+      "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+      "model": "eleven_v3",
+      "text": "[confident] 이번 승부, 내가 결재한다!",
+      "request_id": "0aqv9yf9GAPLXD0IlP49",
+      "source_sha256": "3e831b43796df90de4e9faa9eb3740df98580e1ec611f76586ec973f8eb8bc19",
+      "sha256": "b2c2d953345c46fa5d6b9adde49ccf4284bbdba5b146cd07b7fefed73eeba873",
+      "trim": [
+        0.07,
+        2.1350000000000002
+      ],
+      "duration": 2.0650208333333335,
+      "peak_dbfs": -4.976844218695918,
+      "rms_dbfs": -19.49116153378341,
+      "processing": "atrim=start=0.07:end=2.1350000000000002,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.0300000000000002:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/victory/bear.ogg",
+      "voice_name": "Manbo - Encouraging, Clear and Measured",
+      "spoken_text": "이번 승부, 내가 결재한다!",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue, synthesized with a stock Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "aunt",
+      "cue": "defeat",
+      "target": "assets/audio/npc/aunt/defeat.ogg",
+      "staged": "docs/audio/aunt_geoje/ready/aunt_defeat.ogg",
+      "voice_id": "kYSLkTZi8DErtfMPmyZb",
+      "model": "eleven_v3",
+      "text": "[strong Geoje Gyeongsang accent] [groans] 아이고, 내 허리야!",
+      "request_id": "SaNSZFAp3sdhPo33dDwS",
+      "source_sha256": "6cd4112f06e6224e8eac800084eb14dc343e66ee71895003baf37dd50d0a97b3",
+      "sha256": "4605b73834e408e9cafca8201f11a0d0f75b1460e9a492ea1f1edffe79fdc72f",
+      "trim": [
+        0.08499999999999999,
+        2.32
+      ],
+      "duration": 2.2350208333333335,
+      "peak_dbfs": -6.067142068710561,
+      "rms_dbfs": -18.46219543810272,
+      "processing": "atrim=start=0.08499999999999999:end=2.32,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.1999999999999997:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/aunt/defeat.ogg",
+      "voice_name": "경상도아지메",
+      "spoken_text": "아이고, 내 허리야!",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "aunt",
+      "cue": "kick",
+      "target": "assets/audio/npc/aunt/kick.ogg",
+      "staged": "docs/audio/aunt_geoje/ready/aunt_kick.ogg",
+      "voice_id": "kYSLkTZi8DErtfMPmyZb",
+      "model": "eleven_v3",
+      "text": "[forceful shout] 에잇!",
+      "request_id": "E4kbLwhWyNsalGHKmQUx",
+      "source_sha256": "cb60b0d9c02655dbafdf5a15bd3bbc3ffaa8c875aee37924fc2378d28832ab1f",
+      "sha256": "de342b72efb17420014c7e9b371aba982c747b1be2d6e959846f9c22171de625",
+      "trim": [
+        0.065,
+        0.48
+      ],
+      "duration": 0.41233333333333333,
+      "peak_dbfs": -4.915715894654678,
+      "rms_dbfs": -15.988422087002832,
+      "processing": "atrim=start=0.065:end=0.48,asetpts=PTS-STARTPTS,volume=-4.593628773359889dB,afade=t=in:d=0.008,afade=t=out:st=0.38:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/aunt/kick.ogg",
+      "voice_name": "경상도아지메",
+      "spoken_text": "에잇!",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "aunt",
+      "cue": "punch",
+      "target": "assets/audio/npc/aunt/punch.ogg",
+      "staged": "docs/audio/aunt_geoje/ready/aunt_punch.ogg",
+      "voice_id": "kYSLkTZi8DErtfMPmyZb",
+      "model": "eleven_v3",
+      "text": "[sharp shout] 얍!",
+      "request_id": "IzJlPV7IbuWPjkQor4oT",
+      "source_sha256": "07834d240d8bf7da8cebc257699f4c8baaf8ebe0cad76277af0eb3a85d654131",
+      "sha256": "13ffd23d20835d3866a1512a5539e03e302b176c9b8a6426745e21ca4ce4048c",
+      "trim": [
+        0.045,
+        0.31
+      ],
+      "duration": 0.2623333333333333,
+      "peak_dbfs": -6.4331399781358165,
+      "rms_dbfs": -15.974802328757809,
+      "processing": "atrim=start=0.045:end=0.31,asetpts=PTS-STARTPTS,volume=-7.4944360955522065dB,afade=t=in:d=0.008,afade=t=out:st=0.23:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/aunt/punch.ogg",
+      "voice_name": "경상도아지메",
+      "spoken_text": "얍!",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "aunt",
+      "cue": "skill",
+      "target": "assets/audio/npc/aunt/skill.ogg",
+      "staged": "docs/audio/aunt_geoje/ready/aunt_skill.ogg",
+      "voice_id": "kYSLkTZi8DErtfMPmyZb",
+      "model": "eleven_v3",
+      "text": "[strong Geoje Gyeongsang accent] [playfully] 한 점 더 무라!",
+      "request_id": "RXx1IaOLWjXajNuGX4ll",
+      "source_sha256": "2f12125aa7e40d262093c6fa4f242ee7c000eb0cb4398c2d9ebfe3c8f29cb337",
+      "sha256": "a41757eb9513f51244d5f92d0c49fe6ac0c25d6cfd128ee30dafa2cd2676e320",
+      "trim": [
+        0.03,
+        1.76
+      ],
+      "duration": 1.73,
+      "peak_dbfs": -8.108296444629241,
+      "rms_dbfs": -19.717275847766203,
+      "processing": "atrim=start=0.03:end=1.76,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.695:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/aunt/skill.ogg",
+      "voice_name": "경상도아지메",
+      "spoken_text": "한 점 더 무라!",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "aunt",
+      "cue": "super",
+      "target": "assets/audio/cries/aunt.ogg",
+      "staged": "docs/audio/aunt_geoje/ready/aunt_super.ogg",
+      "voice_id": "kYSLkTZi8DErtfMPmyZb",
+      "model": "eleven_v3",
+      "text": "[strong Geoje Gyeongsang accent] [shouts] 거제 멸치쌈밥 한 상 간다! 단디 받아라!",
+      "request_id": "X091gdzArwJvOoPKisnz",
+      "source_sha256": "7a22426a74def6895356647d92b33d472742c9c0b503d9060f987fa179686b30",
+      "sha256": "d09dd63405a3f7cba70517bedc4e3fd6dea292825a086e4d0737cc84a51fbddd",
+      "trim": [
+        0.13,
+        3.84
+      ],
+      "duration": 3.71,
+      "peak_dbfs": -5.31238753550925,
+      "rms_dbfs": -17.97179210642192,
+      "processing": "atrim=start=0.13:end=3.84,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=3.675:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/cries/aunt.ogg",
+      "voice_name": "경상도아지메",
+      "spoken_text": "거제 멸치쌈밥 한 상 간다! 단디 받아라!",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "aunt",
+      "cue": "victory",
+      "target": "assets/audio/victory/aunt.ogg",
+      "staged": "docs/audio/aunt_geoje/ready/aunt_victory.ogg",
+      "voice_id": "kYSLkTZi8DErtfMPmyZb",
+      "model": "eleven_v3",
+      "text": "[strong Geoje Gyeongsang accent] [warmly] 욕봤데이. 이리 온나, 밥 묵자.",
+      "request_id": "SDwFBtWmwOBGBnsi6zKs",
+      "source_sha256": "a87206c7c0585e0b413430bf13528acb9436bd408e7d53bd355f5ec088fc6eee",
+      "sha256": "423b209d66bd723d6a1739d849f1f92264c6c122e3fb97b8b66b59688b1e280a",
+      "trim": [
+        0.04,
+        2.4
+      ],
+      "duration": 2.36,
+      "peak_dbfs": -4.919142050011596,
+      "rms_dbfs": -18.701869251749336,
+      "processing": "atrim=start=0.04:end=2.4,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.3249999999999997:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/victory/aunt.ogg",
+      "voice_name": "경상도아지메",
+      "spoken_text": "욕봤데이. 이리 온나, 밥 묵자.",
+      "source": "ElevenLabs API",
+      "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+      "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+    },
+    {
+      "character": "assassin",
+      "cue": "defeat",
+      "target": "assets/audio/npc/assassin/defeat.ogg",
+      "staged": "docs/audio/member_update/ready/assassin_defeat.ogg",
+      "voice_id": "aQzFKIjVemqRAhfd9est",
+      "model": "eleven_v3",
+      "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 제가 졌군요.",
+      "request_id": "LUuAdo3aXweixMlG2Xdf",
+      "source_sha256": "0d2a48e629184685f5ac8aceb68b058fd11d65b1f2e6f94c071f832dbf9cb96c",
+      "sha256": "1b14498178a084e4f3e4f574237207f798301932c3e1a7274a83006e8cfff84e",
+      "trim": [
+        0.18000000000000002,
+        1.2300000000000002
+      ],
+      "duration": 1.05,
+      "peak_dbfs": -2.8083393992204497,
+      "rms_dbfs": -16.880012015413502,
+      "processing": "atrim=start=0.18000000000000002:end=1.2300000000000002,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.0150000000000003:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/assassin/defeat.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "제가 졌군요."
+    },
+    {
+      "character": "assassin",
+      "cue": "full",
+      "target": "assets/audio/reactions/full_assassin.ogg",
+      "staged": "docs/audio/member_update/ready/assassin_full.ogg",
+      "voice_id": "aQzFKIjVemqRAhfd9est",
+      "model": "eleven_v3",
+      "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 너무 배불러요.",
+      "request_id": "cn2QoW2wsMiFVuCVo5em",
+      "source_sha256": "2d6522a60f2d9b02d1377152aaba348d3c65deb332681c8d41fa63179c891c6d",
+      "sha256": "ca9fe3b68d706ce7dc9396b724af47ec776ebd09a44bb66921802cb3fcf2907b",
+      "trim": [
+        0.095,
+        1.12
+      ],
+      "duration": 1.025,
+      "peak_dbfs": -3.191295000385173,
+      "rms_dbfs": -16.836159520195096,
+      "processing": "atrim=start=0.095:end=1.12,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=0.9900000000000001:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/reactions/full_assassin.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "너무 배불러요."
+    },
+    {
+      "character": "assassin",
+      "cue": "kick",
+      "target": "assets/audio/npc/assassin/kick.ogg",
+      "staged": "docs/audio/member_update/ready/assassin_kick.ogg",
+      "voice_id": "aQzFKIjVemqRAhfd9est",
+      "model": "eleven_v3",
+      "text": "[deadpan] 흡.",
+      "request_id": "5McU7DoadG8VBEMtSfLA",
+      "source_sha256": "a598e770e79191efc4ec046a2abb86736dcb6f8daacefb5c346422e3fdcf7b7b",
+      "sha256": "5ed07425f140316e6df4460c9e6258342c2d2807651e3d5554e15e62061e686d",
+      "trim": [
+        1.785,
+        1.985
+      ],
+      "duration": 0.19733333333333333,
+      "peak_dbfs": -4.782989187102961,
+      "rms_dbfs": -15.952703181726328,
+      "processing": "atrim=start=1.785:end=1.985,asetpts=PTS-STARTPTS,volume=-3.313570097653475dB,afade=t=in:d=0.008,afade=t=out:st=0.16500000000000017:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/assassin/kick.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "흡."
+    },
+    {
+      "character": "assassin",
+      "cue": "punch",
+      "target": "assets/audio/npc/assassin/punch.ogg",
+      "staged": "docs/audio/member_update/ready/assassin_punch.ogg",
+      "voice_id": "aQzFKIjVemqRAhfd9est",
+      "model": "eleven_v3",
+      "text": "[deadpan] 흣.",
+      "request_id": "aLSxWlzEG5ExDJQF9Kj7",
+      "source_sha256": "5928aea199ce034ec0d23fa8398ac98a2ad03791b79db544856a2cc71497cd96",
+      "sha256": "37ca5041459a07c8044e82e0864b767dcf625c947eac7cdb35250a16ecce210a",
+      "trim": [
+        0.06999999999999999,
+        0.355
+      ],
+      "duration": 0.2823541666666667,
+      "peak_dbfs": -6.059536196502675,
+      "rms_dbfs": -15.935728297624296,
+      "processing": "atrim=start=0.06999999999999999:end=0.355,asetpts=PTS-STARTPTS,volume=-3.5764861840243896dB,afade=t=in:d=0.008,afade=t=out:st=0.24999999999999997:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/assassin/punch.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "흣."
+    },
+    {
+      "character": "assassin",
+      "cue": "skill",
+      "target": "assets/audio/npc/assassin/skill.ogg",
+      "staged": "docs/audio/member_update/ready/assassin_skill.ogg",
+      "voice_id": "aQzFKIjVemqRAhfd9est",
+      "model": "eleven_v3",
+      "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 거기 서 계시더군요.",
+      "request_id": "hkU3wFi4Asi9d5YmByx9",
+      "source_sha256": "eb4db2f95cbd9c66328b9dd95f0ba3eaa3e20e148bd377db6970accf15df39e7",
+      "sha256": "e7229c452257471b671e31521af55163380c06cfe1f2fd64359276b70b2b69ca",
+      "trim": [
+        0.12,
+        1.28
+      ],
+      "duration": 1.16,
+      "peak_dbfs": -2.6759437259802614,
+      "rms_dbfs": -17.410036801824205,
+      "processing": "atrim=start=0.12:end=1.28,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.1250000000000002:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/npc/assassin/skill.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "거기 서 계시더군요."
+    },
+    {
+      "character": "assassin",
+      "cue": "super",
+      "target": "assets/audio/members/assassin_deadpan.ogg",
+      "staged": "docs/audio/member_update/ready/assassin_super.ogg",
+      "voice_id": "aQzFKIjVemqRAhfd9est",
+      "model": "eleven_v3",
+      "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 꿈에도 몰랐습니다.",
+      "request_id": "SjPjowQf4ZMriZwNU5uS",
+      "source_sha256": "f7158c7d9f46c46a55b267c6a0ff2e009e58b98a77c6ac36571619e2e6d8e458",
+      "sha256": "d474340293483f68adac86dd3385fc1d13553edfa646196442dfa9e9f0abc7c7",
+      "trim": [
+        0,
+        1.04
+      ],
+      "duration": 1.04,
+      "peak_dbfs": -4.058342894752396,
+      "rms_dbfs": -17.08219247394849,
+      "processing": "atrim=start=0:end=1.04,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.0050000000000001:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/members/assassin_deadpan.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "꿈에도 몰랐습니다."
+    },
+    {
+      "character": "assassin",
+      "cue": "victory",
+      "target": "assets/audio/victory/assassin.ogg",
+      "staged": "docs/audio/member_update/ready/assassin_victory.ogg",
+      "voice_id": "aQzFKIjVemqRAhfd9est",
+      "model": "eleven_v3",
+      "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 아. 방금 그게 전력이었군요.",
+      "request_id": "dCpzNeny21kLJpuHkXWo",
+      "source_sha256": "4bff5f5c91d7e7b1ef8c2536f00d5cb9f32390f282255d167654bc0b5adb928e",
+      "sha256": "cea84c1317944183493a513702b00ac1e05d25349c927304e4bf5508853d6d66",
+      "trim": [
+        0.22,
+        2.4650000000000003
+      ],
+      "duration": 2.2450208333333332,
+      "peak_dbfs": -2.436588530016518,
+      "rms_dbfs": -17.016396953160687,
+      "processing": "atrim=start=0.22:end=2.4650000000000003,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.21:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/victory/assassin.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "아. 방금 그게 전력이었군요."
+    },
+    {
+      "character": "aunt",
+      "cue": "full",
+      "target": "assets/audio/reactions/full_aunt.ogg",
+      "staged": "docs/audio/member_update/ready/aunt_full.ogg",
+      "voice_id": "kYSLkTZi8DErtfMPmyZb",
+      "model": "eleven_v3",
+      "text": "[Gyeongsang accent] [out of breath] 너무 배불러요~",
+      "request_id": "bp4K9JLIDvytkbXEUisN",
+      "source_sha256": "6faa1d15878bdfde40c60b1d36fa83e242fb3a19a50439331ff6cbed6f739a6b",
+      "sha256": "dc51d0a109703f968ad05ba9e71ee74dfee83301b0db158f4f817276e5314ef6",
+      "trim": [
+        0.019999999999999997,
+        1.9700000000000002
+      ],
+      "duration": 1.95,
+      "peak_dbfs": -6.343560491128316,
+      "rms_dbfs": -18.290128614835876,
+      "processing": "atrim=start=0.019999999999999997:end=1.9700000000000002,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.9150000000000003:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/reactions/full_aunt.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "너무 배불러요~"
+    },
+    {
+      "character": "bear",
+      "cue": "super",
+      "target": "assets/audio/cries/bear.ogg",
+      "staged": "docs/audio/member_update/ready/bear_super.ogg",
+      "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+      "model": "eleven_v3",
+      "text": "[playfully] 뚱뚱해지기!",
+      "request_id": "b5LhTVZ3PFfUQmioeAEf",
+      "source_sha256": "557d7165d97638dc9c1d4db6921c30113a55ff37d492d18074c8cf11a41a8417",
+      "sha256": "358bc758d201a72fcc36fa976979218efe343cc8d0f9b8c4388b6b03c62d6663",
+      "trim": [
+        0.055,
+        0.985
+      ],
+      "duration": 0.9273333333333333,
+      "peak_dbfs": -6.183506752042432,
+      "rms_dbfs": -20.037162849582284,
+      "processing": "atrim=start=0.055:end=0.985,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=0.8949999999999999:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/cries/bear.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "뚱뚱해지기!"
+    },
+    {
+      "character": "female",
+      "cue": "full",
+      "target": "assets/audio/reactions/full_female.ogg",
+      "staged": "docs/audio/member_update/ready/female_full.ogg",
+      "voice_id": "7oLyBHyhxAjrctX6ZQlw",
+      "model": "eleven_v3",
+      "text": "[warmly] [out of breath] 너무 배불러요~",
+      "request_id": "MpWW0KHqjK25OuqxmiXy",
+      "source_sha256": "5150ef85c21158cd4ab1c0316d9e58ea9381e745f144a695955784c6abf0cd1f",
+      "sha256": "8265af12b3e56a34e0025cebad1a7a2c7313d8606733064868a212f00c65f867",
+      "trim": [
+        0.08499999999999999,
+        1.76
+      ],
+      "duration": 1.6750208333333334,
+      "peak_dbfs": -8.989625019782867,
+      "rms_dbfs": -17.49761932447424,
+      "processing": "atrim=start=0.08499999999999999:end=1.76,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.6400000000000001:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/reactions/full_female.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "너무 배불러요~"
+    },
+    {
+      "character": "male",
+      "cue": "full",
+      "target": "assets/audio/reactions/full_male.ogg",
+      "staged": "docs/audio/member_update/ready/male_full.ogg",
+      "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+      "model": "eleven_v3",
+      "text": "[playfully] 너무 배불러요~",
+      "request_id": "AhT9XYPAmtJX97SZjWGw",
+      "source_sha256": "46880f8da42d32b7d31601328acbc3f17b001d94908271f6cc83d302dcdbc017",
+      "sha256": "6165201efbd59730c08e3a5287dd4df0339f3c51920ee2b79f7aa8b9ba1dc7b9",
+      "trim": [
+        0.0049999999999999975,
+        1.8250000000000002
+      ],
+      "duration": 1.8200208333333334,
+      "peak_dbfs": -5.2687293786395095,
+      "rms_dbfs": -18.392808975415754,
+      "processing": "atrim=start=0.0049999999999999975:end=1.8250000000000002,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.7850000000000004:d=0.035",
+      "synthetic_voice": true,
+      "voice_cloning": false,
+      "file": "assets/audio/reactions/full_male.ogg",
+      "source": "ElevenLabs API",
+      "spoken_text": "너무 배불러요~"
+    },
+    {
+      "file": "assets/audio/music/silla.ogg",
+      "source": "music_silla",
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "loop": true,
+      "sha256": "b9815fe0202f7f6f28e39eb1890a2c32058f747c1dc975e18edf0ab3d619d0ba"
+    },
+    {
+      "file": "assets/audio/music/office.ogg",
+      "source": "music_office",
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "loop": true,
+      "sha256": "16e050fee7560dea0cf30c9d0848affeb43ccb60ca82fcd715bd67f3e02223cd"
+    }
+  ],
+  "member_voice_recordings": {
+    "version": "1.3.6",
+    "source_type": "Original recorded speech, not fan-animation audio or cloned voices",
+    "speaker_identification": "Source captions and self introductions; no biometric speaker identification.",
+    "notes": [
+      "Minami uses the same verified 야호 take for both skills.",
+      "Background ambience is retained where present in the original.",
+      "ASR assists boundary selection; burned-in captions resolve its transcription errors."
+    ],
+    "clips": [
+      {
+        "id": "woni_special",
+        "member": "woni",
+        "triggers": [
+          "special"
+        ],
+        "file": "assets/audio/members/woni_special.ogg",
+        "spoken_text": "들어오세요",
+        "source_page": "https://www.youtube.com/watch?v=fbgmOeTkKHw&t=44s",
+        "video_id": "fbgmOeTkKHw",
+        "title": "곰을 만났을 때 대처법 (상상편)",
+        "channel": "안녕하세요원이입니다잘부탁드립니다",
+        "channel_id": "UCWpY0eSJtyO-qNAPbKFRSSg",
+        "source_start_seconds": 44.99,
+        "source_end_seconds": 45.87,
+        "source_sha256": "ab8c63c091ac4ee24b3cf2048fcdcc06972822091135341222680b7d9350b75e",
+        "sha256": "bd94568ac630b263a58102b071bc98fc4a6d38d4567d21eaf8e5d1a60ffee2ec",
+        "speaker_evidence": "Original Woni channel bear demonstration; manual English captions at 44.502/62.103 and Korean auto captions; source review/woni_contact.jpg.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=0.8450:d=0.035,loudnorm=I=-18:TP=-2:LRA=7:linear=true:measured_I=-34.51:measured_TP=-20.74:measured_LRA=0.00:measured_thresh=-44.99:offset=-4.23,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 0.8773333333333333,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -2.744158756443966,
+        "rms_dbfs": -19.006376668327725,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "loop": false,
+        "license": "Original YouTube recording. Rights remain with the respective owners; no reuse license was established from the upload metadata."
+      },
+      {
+        "id": "woni_super",
+        "member": "woni",
+        "triggers": [
+          "super"
+        ],
+        "file": "assets/audio/members/woni_super.ogg",
+        "spoken_text": "죽어 죽어 죽어",
+        "source_page": "https://www.youtube.com/watch?v=fbgmOeTkKHw&t=62s",
+        "video_id": "fbgmOeTkKHw",
+        "title": "곰을 만났을 때 대처법 (상상편)",
+        "channel": "안녕하세요원이입니다잘부탁드립니다",
+        "channel_id": "UCWpY0eSJtyO-qNAPbKFRSSg",
+        "source_start_seconds": 62.12,
+        "source_end_seconds": 63.36,
+        "source_sha256": "ab8c63c091ac4ee24b3cf2048fcdcc06972822091135341222680b7d9350b75e",
+        "sha256": "4ac4dd68265de9024889a50c374d108c6bd8f1da1f134aa011cab1e6f4b30256",
+        "speaker_evidence": "Original Woni channel bear demonstration; manual English captions at 44.502/62.103 and Korean auto captions; source review/woni_contact.jpg.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=1.2050:d=0.035,loudnorm=I=-18:TP=-2:LRA=7:linear=true:measured_I=-24.64:measured_TP=-10.65:measured_LRA=7.80:measured_thresh=-34.97:offset=-3.52,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 1.24,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -3.9950459500163698,
+        "rms_dbfs": -17.25615826786697,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "loop": false,
+        "license": "Original YouTube recording. Rights remain with the respective owners; no reuse license was established from the upload metadata."
+      },
+      {
+        "id": "minami_yaho",
+        "member": "minami",
+        "triggers": [
+          "special",
+          "super"
+        ],
+        "file": "assets/audio/members/minami_yaho.ogg",
+        "spoken_text": "야호",
+        "source_page": "https://www.youtube.com/watch?v=OrCOflk2QmQ&t=1326s",
+        "video_id": "OrCOflk2QmQ",
+        "title": "갸루와 거제에 왔습니다 (거제 1편)",
+        "channel": "안녕하세요원이입니다잘부탁드립니다",
+        "channel_id": "UCWpY0eSJtyO-qNAPbKFRSSg",
+        "source_start_seconds": 1326.94,
+        "source_end_seconds": 1327.94,
+        "source_sha256": "109edce631322fe238c363fa221f44f1e19d29ecdd603e5281956641705dddc9",
+        "sha256": "20d12adc32e601c81c0c7511449a3f264bc95cdb118eed35fbfa3c9b7c2021b5",
+        "speaker_evidence": "Self introduction caption 안녕하세요 미나미입니다 at 0.3/1.2s in review/minami_lines.jpg; at 1326s Woni says 거제, at 1327s Minami answers 야호. Natural location ambience retained.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=0.9650:d=0.035,loudnorm=I=-18:TP=-2:LRA=7:linear=true:measured_I=-13.48:measured_TP=-3.04:measured_LRA=0.00:measured_thresh=-23.48:offset=-4.65,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 0.9973333333333333,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -5.250056062744414,
+        "rms_dbfs": -18.693620522004448,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "loop": false,
+        "license": "Original YouTube recording. Rights remain with the respective owners; no reuse license was established from the upload metadata."
+      },
+      {
+        "id": "zena_special",
+        "member": "zena",
+        "triggers": [
+          "special"
+        ],
+        "file": "assets/audio/members/zena_special.ogg",
+        "spoken_text": "이렇게 해야 된다",
+        "source_page": "https://www.youtube.com/watch?v=NS7tSrMrWsc&t=946s",
+        "video_id": "NS7tSrMrWsc",
+        "title": "하루종일 사투리만 써봤습니다",
+        "channel": "안녕하세요원이입니다잘부탁드립니다",
+        "channel_id": "UCWpY0eSJtyO-qNAPbKFRSSg",
+        "source_start_seconds": 946.48,
+        "source_end_seconds": 947.46,
+        "source_sha256": "05d71db17ed014b78177e8deebec0253084e4aef8947e3af2d7b5d3dfc8254e8",
+        "sha256": "cd66035d2bfd500f726401216321c81a4d21aeb0e9ccc5e273539dc407ce3792",
+        "speaker_evidence": "Self introduction 저는 제나입니다 at 51.5s in review/zena_contact.jpg. Review/zena_lines.jpg shows Zena speaking 이렇게 해야 된다 at 946.2s and 치아 뿌라마 at 966.5/967.2s. Woni adjacent lines are excluded.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=0.9450:d=0.035,loudnorm=I=-18:TP=-2:LRA=7:linear=true:measured_I=-21.41:measured_TP=-8.96:measured_LRA=0.00:measured_thresh=-32.89:offset=-4.71,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 0.9773333333333334,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -3.2425040533908867,
+        "rms_dbfs": -17.831686375618055,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "loop": false,
+        "license": "Original YouTube recording. Rights remain with the respective owners; no reuse license was established from the upload metadata."
+      },
+      {
+        "id": "zena_super",
+        "member": "zena",
+        "triggers": [
+          "super"
+        ],
+        "file": "assets/audio/members/zena_super.ogg",
+        "spoken_text": "치아 뿌라마",
+        "source_page": "https://www.youtube.com/watch?v=NS7tSrMrWsc&t=966s",
+        "video_id": "NS7tSrMrWsc",
+        "title": "하루종일 사투리만 써봤습니다",
+        "channel": "안녕하세요원이입니다잘부탁드립니다",
+        "channel_id": "UCWpY0eSJtyO-qNAPbKFRSSg",
+        "source_start_seconds": 966.38,
+        "source_end_seconds": 967.51,
+        "source_sha256": "05d71db17ed014b78177e8deebec0253084e4aef8947e3af2d7b5d3dfc8254e8",
+        "sha256": "6d52084e140ff787e2a69c30440157e03932ca3c740d456cfbe139712d348ed3",
+        "speaker_evidence": "Self introduction 저는 제나입니다 at 51.5s in review/zena_contact.jpg. Review/zena_lines.jpg shows Zena speaking 이렇게 해야 된다 at 946.2s and 치아 뿌라마 at 966.5/967.2s. Woni adjacent lines are excluded.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=1.0950:d=0.035,loudnorm=I=-18:TP=-2:LRA=7:linear=true:measured_I=-23.13:measured_TP=-10.78:measured_LRA=11.10:measured_thresh=-33.51:offset=-4.49,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 1.13,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -3.1634980566570587,
+        "rms_dbfs": -18.78534217310982,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "loop": false,
+        "license": "Original YouTube recording. Rights remain with the respective owners; no reuse license was established from the upload metadata."
+      },
+      {
+        "id": "may_special",
+        "member": "may",
+        "triggers": [
+          "special"
+        ],
+        "file": "assets/audio/members/may_special.ogg",
+        "spoken_text": "해볼게요",
+        "source_page": "https://www.youtube.com/watch?v=5JZ5biQ_hMI&t=1603s",
+        "video_id": "5JZ5biQ_hMI",
+        "title": "저희도 리센느입니다...",
+        "channel": "안녕하세요원이입니다잘부탁드립니다",
+        "channel_id": "UCWpY0eSJtyO-qNAPbKFRSSg",
+        "source_start_seconds": 1603.8,
+        "source_end_seconds": 1604.7,
+        "source_sha256": "389d665bd2bd29d7a8bead4031c1d8cdf7c4e0dbab8d5d7be3b9a05e15dc5f7e",
+        "sha256": "89b89017e266d784176f8add089fa9c82d1ad40dc02be25960e29ea069cd1076",
+        "speaker_evidence": "Self introduction 메이입니다 at 68.5s in review/mayliv_names.jpg; green striped shirt. Dialogue and burned-in captions at 1604.8/1614s in review/mayliv_lines.jpg.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=0.8650:d=0.035,loudnorm=I=-18:TP=-2:LRA=7:linear=true:measured_I=-22.76:measured_TP=-8.17:measured_LRA=0.00:measured_thresh=-32.76:offset=-4.44,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 0.9106666666666666,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -3.2109232617386034,
+        "rms_dbfs": -17.87605133844544,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "loop": false,
+        "license": "Original YouTube recording. Rights remain with the respective owners; no reuse license was established from the upload metadata."
+      },
+      {
+        "id": "may_super",
+        "member": "may",
+        "triggers": [
+          "super"
+        ],
+        "file": "assets/audio/members/may_super.ogg",
+        "spoken_text": "하나 둘 셋",
+        "source_page": "https://www.youtube.com/watch?v=5JZ5biQ_hMI&t=1613s",
+        "video_id": "5JZ5biQ_hMI",
+        "title": "저희도 리센느입니다...",
+        "channel": "안녕하세요원이입니다잘부탁드립니다",
+        "channel_id": "UCWpY0eSJtyO-qNAPbKFRSSg",
+        "source_start_seconds": 1613.53,
+        "source_end_seconds": 1615.03,
+        "source_sha256": "389d665bd2bd29d7a8bead4031c1d8cdf7c4e0dbab8d5d7be3b9a05e15dc5f7e",
+        "sha256": "e7407b8f25d7b92e6d1d4fe4e6f7f9f6a166df002000a3a6e986a86e420156cb",
+        "speaker_evidence": "Self introduction 메이입니다 at 68.5s in review/mayliv_names.jpg; green striped shirt. Dialogue and burned-in captions at 1604.8/1614s in review/mayliv_lines.jpg.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=1.4650:d=0.035,loudnorm=I=-18:TP=-2:LRA=7:linear=true:measured_I=-18.23:measured_TP=-5.73:measured_LRA=6.50:measured_thresh=-28.52:offset=-2.90,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 1.5,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -3.162023443032514,
+        "rms_dbfs": -17.82301658678486,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "loop": false,
+        "license": "Original YouTube recording. Rights remain with the respective owners; no reuse license was established from the upload metadata."
+      },
+      {
+        "id": "liv_special",
+        "member": "liv",
+        "triggers": [
+          "special"
+        ],
+        "file": "assets/audio/members/liv_special.ogg",
+        "spoken_text": "저의 개인기 필살기",
+        "source_page": "https://www.youtube.com/watch?v=5JZ5biQ_hMI&t=1663s",
+        "video_id": "5JZ5biQ_hMI",
+        "title": "저희도 리센느입니다...",
+        "channel": "안녕하세요원이입니다잘부탁드립니다",
+        "channel_id": "UCWpY0eSJtyO-qNAPbKFRSSg",
+        "source_start_seconds": 1663.78,
+        "source_end_seconds": 1665.02,
+        "source_sha256": "389d665bd2bd29d7a8bead4031c1d8cdf7c4e0dbab8d5d7be3b9a05e15dc5f7e",
+        "sha256": "d387d6482c03e83db64af4948ac0a2a22dc0ff1959f5903fe49240987d648692",
+        "speaker_evidence": "Self introduction 리브입니다 at 63s in review/mayliv_names.jpg; white/navy striped shirt. Dialogue and burned-in captions at 1664.3/1666.5s in review/mayliv_lines.jpg.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=1.2050:d=0.035,loudnorm=I=-18:TP=-2:LRA=7:linear=true:measured_I=-14.54:measured_TP=-0.96:measured_LRA=17.10:measured_thresh=-25.66:offset=-3.83,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 1.24,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -3.084157078018669,
+        "rms_dbfs": -18.401913846167805,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "loop": false,
+        "license": "Original YouTube recording. Rights remain with the respective owners; no reuse license was established from the upload metadata."
+      },
+      {
+        "id": "liv_super",
+        "member": "liv",
+        "triggers": [
+          "super"
+        ],
+        "file": "assets/audio/members/liv_super.ogg",
+        "spoken_text": "왕따봉",
+        "source_page": "https://www.youtube.com/watch?v=5JZ5biQ_hMI&t=1666s",
+        "video_id": "5JZ5biQ_hMI",
+        "title": "저희도 리센느입니다...",
+        "channel": "안녕하세요원이입니다잘부탁드립니다",
+        "channel_id": "UCWpY0eSJtyO-qNAPbKFRSSg",
+        "source_start_seconds": 1666.2,
+        "source_end_seconds": 1667.05,
+        "source_sha256": "389d665bd2bd29d7a8bead4031c1d8cdf7c4e0dbab8d5d7be3b9a05e15dc5f7e",
+        "sha256": "2503b121227a202873a173fce6cf21892b5f94aa18f285c4a5913fe9e3303f6e",
+        "speaker_evidence": "Self introduction 리브입니다 at 63s in review/mayliv_names.jpg; white/navy striped shirt. Dialogue and burned-in captions at 1664.3/1666.5s in review/mayliv_lines.jpg.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=0.8150:d=0.035,loudnorm=I=-18:TP=-2:LRA=7:linear=true:measured_I=-7.83:measured_TP=0.89:measured_LRA=0.00:measured_thresh=-17.83:offset=-5.56,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 0.8506666666666667,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -7.277846822224847,
+        "rms_dbfs": -18.37844577041702,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "loop": false,
+        "license": "Original YouTube recording. Rights remain with the respective owners; no reuse license was established from the upload metadata."
+      }
+    ]
+  },
+  "round_and_attack_voices": {
+    "version": "1.3.8",
+    "clips": [
+      {
+        "file": "assets/audio/announcer/select.ogg",
+        "source_id": "announcer",
+        "source_filename": "voicebosch-dragon-fighting-game-announcer-pack-186256.mp3",
+        "trim_seconds": [
+          0.45,
+          2.42
+        ],
+        "label": "Select your champion",
+        "processing": "highpass=f=70,volume=3.61972dB,afade=t=in:d=0.004,afade=t=out:st=1.93500:d=0.035",
+        "sample_rate": 48000,
+        "duration": 1.97,
+        "peak_dbfs": -2.381374321647103,
+        "rms_dbfs": -20.60412148748516,
+        "sha256": "d3bce8491b9dcc37bb2ec973cdc664e0df10b76aa88df631e481f22fceebd465",
+        "loop": false,
+        "pitch_scale": 1,
+        "synthetic_voice": false
+      },
+      {
+        "file": "assets/audio/announcer/ready.ogg",
+        "source_id": "ready",
+        "source_filename": "freesound_community-033847_ready-fight-70092.mp3",
+        "trim_seconds": [
+          4.18,
+          4.91
+        ],
+        "label": "Ready",
+        "processing": "highpass=f=70,volume=-6.55868dB,afade=t=in:d=0.004,afade=t=out:st=0.69500:d=0.035",
+        "sample_rate": 48000,
+        "duration": 0.7273333333333334,
+        "peak_dbfs": -3.5205413319715095,
+        "rms_dbfs": -18.012843672270833,
+        "sha256": "d5a056fc08513e8393ead3c6f8f103e4188e23eca12c4372ef8c9b5e0f992161",
+        "loop": false,
+        "pitch_scale": 1,
+        "synthetic_voice": false
+      },
+      {
+        "file": "assets/audio/announcer/fight.ogg",
+        "source_id": "announcer",
+        "source_filename": "voicebosch-dragon-fighting-game-announcer-pack-186256.mp3",
+        "trim_seconds": [
+          4.44,
+          5.29
+        ],
+        "label": "Fight",
+        "processing": "highpass=f=70,volume=2.98366dB,afade=t=in:d=0.004,afade=t=out:st=0.81500:d=0.035",
+        "sample_rate": 48000,
+        "duration": 0.8473333333333334,
+        "peak_dbfs": -2.4086410536437732,
+        "rms_dbfs": -20.49597542421022,
+        "sha256": "eeb50b6b38e6ea87fdda7fb5559a47ba5ffe7d5429de10729f75b1fb479ecadf",
+        "loop": false,
+        "pitch_scale": 1,
+        "synthetic_voice": false
+      },
+      {
+        "file": "assets/audio/announcer/ko.ogg",
+        "source_id": "announcer",
+        "source_filename": "voicebosch-dragon-fighting-game-announcer-pack-186256.mp3",
+        "trim_seconds": [
+          51.73,
+          52.82
+        ],
+        "label": "Knockout",
+        "processing": "highpass=f=70,volume=0.72031dB,afade=t=in:d=0.004,afade=t=out:st=1.05500:d=0.035",
+        "sample_rate": 48000,
+        "duration": 1.09,
+        "peak_dbfs": -2.484763437511085,
+        "rms_dbfs": -18.18925260572141,
+        "sha256": "50e80fe8dbbf352a0bfae91c721bd6654cc25eb0f748509234eb2b36e41d68a0",
+        "loop": false,
+        "pitch_scale": 1,
+        "synthetic_voice": false
+      },
+      {
+        "file": "assets/audio/announcer/victory.ogg",
+        "source_id": "announcer",
+        "source_filename": "voicebosch-dragon-fighting-game-announcer-pack-186256.mp3",
+        "trim_seconds": [
+          45.32,
+          46.49
+        ],
+        "label": "Victor!",
+        "processing": "highpass=f=70,volume=1.69089dB,afade=t=in:d=0.004,afade=t=out:st=1.13500:d=0.035",
+        "sample_rate": 48000,
+        "duration": 1.17,
+        "peak_dbfs": -2.311390885456674,
+        "rms_dbfs": -20.972164510377624,
+        "sha256": "25fe266e7dd44895c18cf71cf349617f03fa2c767a19ebb2769261c5fe32759a",
+        "loop": false,
+        "pitch_scale": 1,
+        "synthetic_voice": false
+      },
+      {
+        "file": "assets/audio/grunts/female_0.ogg",
+        "source_id": "female_cries",
+        "source_filename": "freesound_community-female-battle-cries-v1-mp3-17275.mp3",
+        "trim_seconds": [
+          37.4,
+          37.94
+        ],
+        "label": "short exertion",
+        "processing": "highpass=f=70,volume=10.97619dB,afade=t=in:d=0.004,afade=t=out:st=0.50500:d=0.035",
+        "sample_rate": 48000,
+        "duration": 0.5373333333333333,
+        "peak_dbfs": -3.354053518323706,
+        "rms_dbfs": -17.990444385378495,
+        "sha256": "3750d01e9833e279a32eb86d5bf128189ed4e04e2bf01b3744862211e9647eac",
+        "loop": false,
+        "pitch_scale": 1,
+        "synthetic_voice": false
+      },
+      {
+        "file": "assets/audio/grunts/female_1.ogg",
+        "source_id": "female_attack",
+        "source_filename": "phatphrogstudio-female-fighter-voice-heavy-attack-grunt-544351.mp3",
+        "trim_seconds": [
+          0,
+          0.82
+        ],
+        "label": "heavy attack grunt",
+        "processing": "highpass=f=70,volume=-4.55897dB,afade=t=in:d=0.004,afade=t=out:st=0.78500:d=0.035",
+        "sample_rate": 48000,
+        "duration": 0.8173333333333334,
+        "peak_dbfs": -4.540699641878762,
+        "rms_dbfs": -18.010222657456687,
+        "sha256": "ef9ef1af7f698bf9506fb4bb3eb89e2373f09b77bdc685bb3b3fb0b9c15066a4",
+        "loop": false,
+        "pitch_scale": 1,
+        "synthetic_voice": false
+      },
+      {
+        "file": "assets/audio/grunts/male_0.ogg",
+        "source_id": "male_attack",
+        "source_filename": "freesound_community-punches-32563.mp3",
+        "trim_seconds": [
+          0.19,
+          0.56
+        ],
+        "label": "short exertion 1",
+        "processing": "highpass=f=70,volume=12.85828dB,afade=t=in:d=0.004,afade=t=out:st=0.33500:d=0.035",
+        "sample_rate": 48000,
+        "duration": 0.36733333333333335,
+        "peak_dbfs": -4.303449264183285,
+        "rms_dbfs": -17.91698676377546,
+        "sha256": "4b60648bb5f5b3992d3c76f9efb93abd46b74b3a219dd5d7b5e36cb38e218d00",
+        "loop": false,
+        "pitch_scale": 1,
+        "synthetic_voice": false
+      },
+      {
+        "file": "assets/audio/grunts/male_1.ogg",
+        "source_id": "male_attack",
+        "source_filename": "freesound_community-punches-32563.mp3",
+        "trim_seconds": [
+          0.93,
+          1.31
+        ],
+        "label": "short exertion 2",
+        "processing": "highpass=f=70,volume=14.84244dB,afade=t=in:d=0.004,afade=t=out:st=0.34500:d=0.035",
+        "sample_rate": 48000,
+        "duration": 0.37733333333333335,
+        "peak_dbfs": -3.776988049365955,
+        "rms_dbfs": -17.926669241948098,
+        "sha256": "05558cdab53ae52e64fb65ea4e3f0275ef22d8f5217aab4c914ba7c851ca4829",
+        "loop": false,
+        "pitch_scale": 1,
+        "synthetic_voice": false
+      }
+    ],
+    "notes": "Generic announcer and basic exertions; existing actual member special/super recordings are retained. No voice cloning."
+  },
+  "selection_ui": {
+    "version": "1.3.11",
+    "time": "2026-11-01T12:27:18.202097+00:00",
+    "clips": [
+      {
+        "cue": "move",
+        "file": "assets/audio/ui/move.ogg",
+        "source_id": "ui_move",
+        "trim_seconds": [
+          0.0191875,
+          0.07445833333333333
+        ],
+        "processing": "volume=-7.94762dB,afade=t=in:d=0.003,afade=t=out:st=0.03527:d=0.02",
+        "duration": 0.05260416666666667,
+        "peak_dbfs": -6.701581996511999,
+        "rms_dbfs": -15.709881033817442,
+        "sha256": "cf4a538ecea3e7c542f8eb9e0d07e307409471268d945121f4a96d04f2697604",
+        "loop": false,
+        "pitch_scale": 1
+      },
+      {
+        "cue": "confirm",
+        "file": "assets/audio/ui/confirm.ogg",
+        "source_id": "ui_confirm",
+        "trim_seconds": [
+          0.011770833333333333,
+          1.032
+        ],
+        "processing": "volume=4.68215dB,afade=t=in:d=0.003,afade=t=out:st=1.00023:d=0.02",
+        "duration": 1.0202291666666667,
+        "peak_dbfs": -1.9963862754688502,
+        "rms_dbfs": -19.498822682861885,
+        "sha256": "cb15d321c1f51d2f15fd5e969bdb3faae478daf7c5fd4f8471902e4ac275f307",
+        "loop": false,
+        "pitch_scale": 1
+      },
+      {
+        "cue": "stage",
+        "file": "assets/audio/ui/stage.ogg",
+        "source_id": "ui_stage",
+        "trim_seconds": [
+          0.018104166666666668,
+          0.6011666666666666
+        ],
+        "processing": "volume=-4.39748dB,afade=t=in:d=0.003,afade=t=out:st=0.56306:d=0.02",
+        "duration": 0.5803958333333333,
+        "peak_dbfs": -1.9994423431420056,
+        "rms_dbfs": -18.862025587339268,
+        "sha256": "5438090a743d8df7c918488a51d7e44e4ec3ddef21f20d5722659f94ebeb07d0",
+        "loop": false,
+        "pitch_scale": 1
+      }
+    ],
+    "transition": "Existing CDP-downloaded Simple Whoosh, DRAGON-STUDIO; assets/audio/whoosh.ogg"
+  },
+  "catchphrase_voices": {
+    "version": "1.3.20",
+    "new_clips": [
+      {
+        "id": "woni_oishi",
+        "member": "woni",
+        "file": "assets/audio/members/woni_oishi.ogg",
+        "spoken_text": "오이쉬",
+        "source_page": "https://www.youtube.com/watch?v=JK57APYzZKw",
+        "title": "유행어 오이쉬 부정당한 원이 | 리센느",
+        "channel": "이센느",
+        "source_start_seconds": 2.96,
+        "source_end_seconds": 3.76,
+        "source_sha256": "50ed087fb162386fa4acadbeb651fbc15a26073ebf6bce9960d0294c47213cb0",
+        "sha256": "3033e91a01667a5ed76600d465d5b33ba4bc1bcec39de23cd662abd193e0235f",
+        "speaker_evidence": "Source title identifies Woni; own-channel behind-the-scenes credit and dialogue captions in qa/catchphrases/woni_3.jpg. No biometric identification.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=0.7650:d=0.035,loudnorm=I=-18:TP=-2:LRA=7,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 0.7973333333333333,
+        "peak_dbfs": -2.8370008763843755,
+        "rms_dbfs": -14.15295130983342,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "triggers": [
+          "phrase_punch",
+          "phrase_kick"
+        ],
+        "license": "Original recording; rights remain with owners. Reuse license not established from upload metadata."
+      },
+      {
+        "id": "may_grip",
+        "member": "may",
+        "file": "assets/audio/members/may_grip.ogg",
+        "spoken_text": "그립감이 좋다",
+        "source_page": "https://www.youtube.com/watch?v=nx0g4cZKgQs",
+        "title": "리센느 메이가 '기회는 그립감이 좋다'고 말한 진짜 이유",
+        "channel": "랭킹딱",
+        "source_start_seconds": 579.46,
+        "source_end_seconds": 580.94,
+        "source_sha256": "6a4897081e6d610d074ab055ac7dfe99dccbe12592c08c97f66cf19322ddd47e",
+        "sha256": "79c51c4588f2df4b136fa18dceb1f9a9b20fb4bc02a3af911b4976efd91cc53a",
+        "speaker_evidence": "Original live recording inset at 579.8s; explicit 메이 speaker caption and source credit RESCENE official YouTube / Woni channel. qa/catchphrases/may_579.jpg, Korean caption track and word timings; narrator at 581s excluded. No biometric identification.",
+        "processing": "highpass=f=80,lowpass=f=10000,afade=t=in:d=0.008,afade=t=out:st=1.4450:d=0.035,loudnorm=I=-18:TP=-2:LRA=7,aresample=48000,alimiter=limit=0.70:level=false:latency=true",
+        "duration": 1.48,
+        "peak_dbfs": -2.9077537282802473,
+        "rms_dbfs": -15.802425696286871,
+        "pitch_scale": 1.0,
+        "speed_scale": 1.0,
+        "synthetic_voice": false,
+        "triggers": [
+          "phrase_punch",
+          "phrase_kick"
+        ],
+        "license": "Original recording; rights remain with owners. Reuse license not established from upload metadata."
+      }
+    ],
+    "reused_clips": [
+      "minami_yaho",
+      "zena_super",
+      "liv_super"
+    ],
+    "speaker_method": "Source credits, explicit speaker captions, dialogue timing. No biometric identification; no voice synthesis or pitch change.",
+    "audio_qa": "Decoded duration, RMS/peak and original captions checked; automated game tests use Dummy audio, not a listening test."
+  },
+  "menu_map_music": [
+    {
+      "cue": "title",
+      "source": {
+        "id": "music_title",
+        "title": "Synthwave Arcade Retro Nights",
+        "creator": "alex-morgan",
+        "source_page": "https://pixabay.com/music/synthwave-synthwave-arcade-retro-nights-573647/",
+        "download_date": "2026-11-05",
+        "original_filename": "alex-morgan-synthwave-arcade-retro-nights-573647.mp3",
+        "bytes": 4395264,
+        "sha256": "e37769d8e2d76d331dc049d00da0d7ce62a79394f4e7ec875c9f220168ea1ecf",
+        "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+        "license": "Pixabay Content License",
+        "license_summary": "https://pixabay.com/service/license-summary/",
+        "license_terms": "https://pixabay.com/service/terms/",
+        "content_id_notice": "Content ID Registered shown on rendered page"
+      },
+      "runtime": "assets/audio/music/title.ogg",
+      "runtime_sha256": "a74a8fe3814e566a5e6ebc5a8b28bd0cbadc9aaa32d03d6b60afcd0c8e8cfd7b",
+      "source_duration_seconds": 137.352,
+      "duration_seconds": 129.002,
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "measured_source": {
+        "input_i": "-8.75",
+        "input_tp": "0.08",
+        "input_lra": "2.20",
+        "input_thresh": "-18.82",
+        "output_i": "-17.54",
+        "output_tp": "-7.23",
+        "output_lra": "1.40",
+        "output_thresh": "-27.58",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.46"
+      },
+      "decoded_peak": 0.3631837069988251,
+      "decoded_rms": 0.10720890015363693,
+      "loop_sample_jump": 0.03248012438416481
+    },
+    {
+      "cue": "select",
+      "source": {
+        "id": "music_select",
+        "title": "Retro Game Arcade",
+        "creator": "moodmode",
+        "source_page": "https://pixabay.com/music/video-games-retro-game-arcade-236133/",
+        "download_date": "2026-11-05",
+        "original_filename": "moodmode-retro-game-arcade-236133.mp3",
+        "bytes": 2104842,
+        "sha256": "3cde1635f65b138e67be90c7e529693b232f7d1803cded19d316aba11b18ec59",
+        "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+        "license": "Pixabay Content License",
+        "license_summary": "https://pixabay.com/service/license-summary/",
+        "license_terms": "https://pixabay.com/service/terms/",
+        "content_id_notice": "Content ID Registered shown on rendered page"
+      },
+      "runtime": "assets/audio/music/select.ogg",
+      "runtime_sha256": "0f08a71a53a1d61ccf2cb3e787bc0871858d45a90bb9ab07748bdba50173a3e1",
+      "source_duration_seconds": 65.77633333333333,
+      "duration_seconds": 57.42633333333333,
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "measured_source": {
+        "input_i": "-10.28",
+        "input_tp": "1.32",
+        "input_lra": "3.50",
+        "input_thresh": "-20.48",
+        "output_i": "-17.16",
+        "output_tp": "-4.77",
+        "output_lra": "2.00",
+        "output_thresh": "-27.25",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.84"
+      },
+      "decoded_peak": 0.4614904224872589,
+      "decoded_rms": 0.10180635005235672,
+      "loop_sample_jump": 0.012775123119354248
+    },
+    {
+      "cue": "stage_select",
+      "source": {
+        "id": "music_stage_select",
+        "title": "Retro Arcade Game Music",
+        "creator": "MondaMusic",
+        "source_page": "https://pixabay.com/music/lofi-retro-arcade-game-music-491667/",
+        "download_date": "2026-11-05",
+        "original_filename": "mondamusic-retro-arcade-game-music-491667.mp3",
+        "bytes": 2379023,
+        "sha256": "0d010d25e392a0361d3cd6405ad61b290e29c95983838be20e7954d60ff35400",
+        "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+        "license": "Pixabay Content License",
+        "license_summary": "https://pixabay.com/service/license-summary/",
+        "license_terms": "https://pixabay.com/service/terms/",
+        "content_id_notice": "Content ID Registered shown on rendered page"
+      },
+      "runtime": "assets/audio/music/stage_select.ogg",
+      "runtime_sha256": "dac5a074debfde2b8e6605d2d285838cab2fa02de266eb967926c6df9ed17969",
+      "source_duration_seconds": 74.3445,
+      "duration_seconds": 65.9945,
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "measured_source": {
+        "input_i": "-16.16",
+        "input_tp": "0.11",
+        "input_lra": "4.20",
+        "input_thresh": "-26.32",
+        "output_i": "-17.80",
+        "output_tp": "-2.00",
+        "output_lra": "2.90",
+        "output_thresh": "-27.87",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.20"
+      },
+      "decoded_peak": 0.7893956899642944,
+      "decoded_rms": 0.09973447024822235,
+      "loop_sample_jump": 0.006815746426582336
+    },
+    {
+      "cue": "versus",
+      "source": {
+        "id": "music_versus",
+        "title": "Arcade MachineFun",
+        "creator": "SlimeyFox",
+        "source_page": "https://pixabay.com/music/synthwave-arcade-machinefun-558495/",
+        "download_date": "2026-11-05",
+        "original_filename": "slimeyfox-arcade-machinefun-558495.mp3",
+        "bytes": 4361822,
+        "sha256": "2c584ce4f7dec1978a0dc618ddbbceb26c585d6ae5d2d4339d737570383a707b",
+        "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+        "license": "Pixabay Content License",
+        "license_summary": "https://pixabay.com/service/license-summary/",
+        "license_terms": "https://pixabay.com/service/terms/",
+        "content_id_notice": "No Content ID notice observed on rendered page; this is not a guarantee against claims."
+      },
+      "runtime": "assets/audio/music/versus.ogg",
+      "runtime_sha256": "44b2e6c5a6695d52e88697089b5cfbc8e0c4c335f46783bcd1dd39357ef1052c",
+      "source_duration_seconds": 136.30695833333334,
+      "duration_seconds": 127.95695833333333,
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "measured_source": {
+        "input_i": "-8.89",
+        "input_tp": "1.47",
+        "input_lra": "2.30",
+        "input_thresh": "-18.98",
+        "output_i": "-17.49",
+        "output_tp": "-4.76",
+        "output_lra": "1.80",
+        "output_thresh": "-27.54",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.51"
+      },
+      "decoded_peak": 0.42524254322052,
+      "decoded_rms": 0.09011255204677582,
+      "loop_sample_jump": 0.04651964455842972
+    },
+    {
+      "cue": "result",
+      "source": {
+        "id": "music_result",
+        "title": "Arcade Fun",
+        "creator": "The_Mountain",
+        "source_page": "https://pixabay.com/music/happy-childrens-tunes-arcade-fun-153642/",
+        "download_date": "2026-11-05",
+        "original_filename": "the_mountain-arcade-fun-153642.mp3",
+        "bytes": 4225567,
+        "sha256": "f53c10ceabdd0f544d6b36b51b9c04a55a89be94bf7c4f5e9acfb76d021c234e",
+        "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+        "license": "Pixabay Content License",
+        "license_summary": "https://pixabay.com/service/license-summary/",
+        "license_terms": "https://pixabay.com/service/terms/",
+        "content_id_notice": "Content ID Registered shown on rendered page"
+      },
+      "runtime": "assets/audio/music/result.ogg",
+      "runtime_sha256": "f76382f13c33acf48f4eb2912e3b6fcee89ff5ce9ee2cbd46960d0b7536f0e7f",
+      "source_duration_seconds": 132.049,
+      "duration_seconds": 123.699,
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "measured_source": {
+        "input_i": "-6.33",
+        "input_tp": "2.20",
+        "input_lra": "3.80",
+        "input_thresh": "-16.44",
+        "output_i": "-17.41",
+        "output_tp": "-8.32",
+        "output_lra": "3.50",
+        "output_thresh": "-27.46",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.59"
+      },
+      "decoded_peak": 0.34409013390541077,
+      "decoded_rms": 0.09267476946115494,
+      "loop_sample_jump": 0.011926893144845963
+    },
+    {
+      "cue": "harbor",
+      "source": {
+        "id": "music_harbor",
+        "title": "Arcade Game",
+        "creator": "SigmaMusicArt",
+        "source_page": "https://pixabay.com/music/funk-arcade-game-153408/",
+        "download_date": "2026-11-05",
+        "original_filename": "sigmamusicart-arcade-game-153408.mp3",
+        "bytes": 2970018,
+        "sha256": "32d2c6a623e2c3f4a78b8e25794ae02d8be8810407591d576618536146d3363c",
+        "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+        "license": "Pixabay Content License",
+        "license_summary": "https://pixabay.com/service/license-summary/",
+        "license_terms": "https://pixabay.com/service/terms/",
+        "content_id_notice": "Content ID Registered shown on rendered page"
+      },
+      "runtime": "assets/audio/music/harbor.ogg",
+      "runtime_sha256": "769d0817d84605161d568ba81490c099c9305d2172a2bb8610d2ca0534228872",
+      "source_duration_seconds": 92.8130625,
+      "duration_seconds": 84.4630625,
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "measured_source": {
+        "input_i": "-13.13",
+        "input_tp": "0.36",
+        "input_lra": "3.30",
+        "input_thresh": "-23.26",
+        "output_i": "-17.35",
+        "output_tp": "-3.24",
+        "output_lra": "2.40",
+        "output_thresh": "-27.43",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.65"
+      },
+      "decoded_peak": 0.6262642741203308,
+      "decoded_rms": 0.09990505874156952,
+      "loop_sample_jump": 0.005270220339298248
+    },
+    {
+      "cue": "silla",
+      "source": {
+        "id": "music_silla",
+        "title": "Drum And Bass Speed",
+        "creator": "NverAvetyanMusic",
+        "source_page": "https://pixabay.com/music/drum-n-bass-drum-and-bass-speed-151761/",
+        "download_date": "2026-11-22",
+        "original_filename": "nveravetyanmusic-drum-and-bass-speed-151761.mp3",
+        "bytes": 4916035,
+        "sha256": "344c07e630a08eb6ccf58af327532621c2e1c0a00120f110fa155e3696bac2f0",
+        "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+        "license": "Pixabay Content License",
+        "license_summary": "https://pixabay.com/service/license-summary/",
+        "license_terms": "https://pixabay.com/service/terms/",
+        "content_id_notice": "Content ID Registered shown on rendered page"
+      },
+      "runtime": "assets/audio/music/silla.ogg",
+      "runtime_sha256": "b9815fe0202f7f6f28e39eb1890a2c32058f747c1dc975e18edf0ab3d619d0ba",
+      "source_duration_seconds": 153.626125,
+      "duration_seconds": 145.276125,
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "measured_source": {
+        "input_i": "-6.72",
+        "input_tp": "2.19",
+        "input_lra": "6.50",
+        "input_thresh": "-17.31",
+        "output_i": "-17.27",
+        "output_tp": "-2.00",
+        "output_lra": "6.90",
+        "output_thresh": "-27.50",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.73"
+      },
+      "decoded_peak": 0.3607010841369629,
+      "decoded_rms": 0.09664873778820038,
+      "loop_sample_jump": 0.00032421667128801346
+    },
+    {
+      "cue": "office",
+      "source": {
+        "id": "music_office",
+        "title": "Epic Drum And Bass Breakbeat",
+        "creator": "AudioDollar",
+        "source_page": "https://pixabay.com/music/drum-n-bass-epic-drum-and-bass-breakbeat-576168/",
+        "download_date": "2026-11-23",
+        "original_filename": "audiodollar-epic-drum-and-bass-breakbeat-576168.mp3",
+        "bytes": 4503092,
+        "sha256": "be7e26410a712170940554e3a4d26d2aa1291b8ff0f6bde705f4c2762dcb1d56",
+        "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+        "license": "Pixabay Content License",
+        "license_summary": "https://pixabay.com/service/license-summary/",
+        "license_terms": "https://pixabay.com/service/terms/",
+        "content_id_notice": "Content ID Registered shown on rendered page"
+      },
+      "runtime": "assets/audio/music/office.ogg",
+      "runtime_sha256": "16e050fee7560dea0cf30c9d0848affeb43ccb60ca82fcd715bd67f3e02223cd",
+      "source_duration_seconds": 140.72164583333333,
+      "duration_seconds": 132.37164583333333,
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "measured_source": {
+        "input_i": "-8.49",
+        "input_tp": "1.00",
+        "input_lra": "6.50",
+        "input_thresh": "-18.77",
+        "output_i": "-17.35",
+        "output_tp": "-4.90",
+        "output_lra": "5.80",
+        "output_thresh": "-27.53",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.65"
+      },
+      "decoded_peak": 0.42027777433395386,
+      "decoded_rms": 0.0964520126581192,
+      "loop_sample_jump": 0.007760755717754364
+    },
+    {
+      "cue": "crossing",
+      "source": {
+        "id": "music_crossing",
+        "title": "Arcade Rush",
+        "creator": "kissan4",
+        "source_page": "https://pixabay.com/music/synthwave-arcade-rush-584113/",
+        "download_date": "2026-11-05",
+        "original_filename": "kissan4-arcade-rush-584113.mp3",
+        "bytes": 4610925,
+        "sha256": "450649f0ffa074e0e349bd9fba27a655b0edbe8b2a157af5aed363d71bb78bd9",
+        "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+        "license": "Pixabay Content License",
+        "license_summary": "https://pixabay.com/service/license-summary/",
+        "license_terms": "https://pixabay.com/service/terms/",
+        "content_id_notice": "No Content ID notice observed on rendered page; this is not a guarantee against claims."
+      },
+      "runtime": "assets/audio/music/crossing.ogg",
+      "runtime_sha256": "5f98c4f0e3823a3a64979bcf66d5b3d37132044d77dcf73ba81be51c8b45055a",
+      "source_duration_seconds": 144.0914375,
+      "duration_seconds": 135.7414375,
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "measured_source": {
+        "input_i": "-13.96",
+        "input_tp": "-2.47",
+        "input_lra": "5.20",
+        "input_thresh": "-24.04",
+        "output_i": "-17.23",
+        "output_tp": "-2.42",
+        "output_lra": "3.90",
+        "output_thresh": "-27.27",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.77"
+      },
+      "decoded_peak": 0.4677990674972534,
+      "decoded_rms": 0.0945475846529007,
+      "loop_sample_jump": 0.00954046193510294
+    },
+    {
+      "cue": "alley",
+      "source": {
+        "id": "battle",
+        "title": "Battle Time",
+        "creator": "Lesiakower",
+        "source_page": "https://pixabay.com/music/video-games-battle-time-178551/",
+        "download_date": "2026-10-29",
+        "original_filename": "lesiakower-battle-time-178551.mp3",
+        "bytes": 4911360,
+        "sha256": "af514f2eb067dd3ed8e939823cc8161040d9855649ce8fb770ad1f0bd4e66592",
+        "download_method": "Dedicated Chrome CDP; visible Free download control; Browser.downloadProgress completed",
+        "license": "Pixabay Content License",
+        "license_summary": "https://pixabay.com/service/license-summary/",
+        "license_terms": "https://pixabay.com/service/terms/",
+        "content_id_notice": "No Content ID notice observed in rendered asset page. This is not a guarantee that no claim can occur."
+      },
+      "runtime": "assets/audio/music/alley.ogg",
+      "runtime_sha256": "e59a96025779e4d02d937c5db0c7f1ab55f8da0f3c0e5e9b825b4582763128f8",
+      "source_duration_seconds": 153.48,
+      "duration_seconds": 145.13,
+      "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+      "measured_source": {
+        "input_i": "-10.47",
+        "input_tp": "0.42",
+        "input_lra": "7.90",
+        "input_thresh": "-20.74",
+        "output_i": "-17.20",
+        "output_tp": "-2.00",
+        "output_lra": "8.30",
+        "output_thresh": "-27.34",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.80"
+      },
+      "decoded_peak": 0.4571373462677002,
+      "decoded_rms": 0.10736240446567535,
+      "loop_sample_jump": 0.003233985509723425
+    }
+  ],
+  "victory_and_defeat": {
+    "clips": [
+      {
+        "file": "assets/audio/victory/defeat_female.ogg",
+        "source": "docs/audio/originals/freesound_community-female-battle-cries-v1-mp3-17275.mp3",
+        "origin": "Pixabay female_cries / generic performer",
+        "trim": [
+          2.5,
+          1.78
+        ],
+        "pitch": 1.0,
+        "duration": 1.7274375,
+        "peak": 0.6448661088943481,
+        "rms": 0.18295378983020782,
+        "sha256": "ca298562ccf5c08dc4eb7960d0259884b268a441a514c240d1021d6e492e9af6"
+      },
+      {
+        "file": "assets/audio/victory/defeat_male.ogg",
+        "source": "docs/audio/originals/universfield-epic-war-combat-scream-352707.mp3",
+        "origin": "Pixabay male_cry / generic performer",
+        "trim": [
+          0,
+          2.1
+        ],
+        "pitch": 1.0,
+        "duration": 1.7756666666666667,
+        "peak": 0.6634485721588135,
+        "rms": 0.14139960706233978,
+        "sha256": "2d3e52e15d3869b6e4c39c9f2c31d2b0f05ab39dcc7480e14a7b99f9d9d7d2ba"
+      },
+      {
+        "character": "bear",
+        "cue": "victory",
+        "target": "assets/audio/victory/bear.ogg",
+        "staged": "docs/audio/elevenlabs_20261118/ready/bear_victory.ogg",
+        "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+        "model": "eleven_v3",
+        "text": "[confident] 이번 승부, 내가 결재한다!",
+        "request_id": "0aqv9yf9GAPLXD0IlP49",
+        "source_sha256": "3e831b43796df90de4e9faa9eb3740df98580e1ec611f76586ec973f8eb8bc19",
+        "sha256": "b2c2d953345c46fa5d6b9adde49ccf4284bbdba5b146cd07b7fefed73eeba873",
+        "trim": [
+          0.07,
+          2.1350000000000002
+        ],
+        "duration": 2.0650208333333335,
+        "peak_dbfs": -4.976844218695918,
+        "rms_dbfs": -19.49116153378341,
+        "processing": "atrim=start=0.07:end=2.1350000000000002,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.0300000000000002:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/victory/bear.ogg",
+        "voice_name": "Manbo - Encouraging, Clear and Measured",
+        "spoken_text": "이번 승부, 내가 결재한다!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue, synthesized with a stock Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "victory",
+        "target": "assets/audio/victory/aunt.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_victory.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[strong Geoje Gyeongsang accent] [warmly] 욕봤데이. 이리 온나, 밥 묵자.",
+        "request_id": "SDwFBtWmwOBGBnsi6zKs",
+        "source_sha256": "a87206c7c0585e0b413430bf13528acb9436bd408e7d53bd355f5ec088fc6eee",
+        "sha256": "423b209d66bd723d6a1739d849f1f92264c6c122e3fb97b8b66b59688b1e280a",
+        "trim": [
+          0.04,
+          2.4
+        ],
+        "duration": 2.36,
+        "peak_dbfs": -4.919142050011596,
+        "rms_dbfs": -18.701869251749336,
+        "processing": "atrim=start=0.04:end=2.4,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.3249999999999997:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/victory/aunt.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "욕봤데이. 이리 온나, 밥 묵자.",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "assassin",
+        "cue": "victory",
+        "target": "assets/audio/victory/assassin.ogg",
+        "staged": "docs/audio/member_update/ready/assassin_victory.ogg",
+        "voice_id": "aQzFKIjVemqRAhfd9est",
+        "model": "eleven_v3",
+        "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 아. 방금 그게 전력이었군요.",
+        "request_id": "dCpzNeny21kLJpuHkXWo",
+        "source_sha256": "4bff5f5c91d7e7b1ef8c2536f00d5cb9f32390f282255d167654bc0b5adb928e",
+        "sha256": "cea84c1317944183493a513702b00ac1e05d25349c927304e4bf5508853d6d66",
+        "trim": [
+          0.22,
+          2.4650000000000003
+        ],
+        "duration": 2.2450208333333332,
+        "peak_dbfs": -2.436588530016518,
+        "rms_dbfs": -17.016396953160687,
+        "processing": "atrim=start=0.22:end=2.4650000000000003,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.21:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/victory/assassin.ogg",
+        "source": "ElevenLabs API",
+        "spoken_text": "아. 방금 그게 전력이었군요."
+      }
+    ],
+    "member_lines_reused": [
+      "woni_oishi",
+      "minami_yaho",
+      "zena_special",
+      "may_grip",
+      "liv_super"
+    ],
+    "voice_cloning": false,
+    "notes": "NPC victory voices replaced by ElevenLabs Korean character voices; see elevenlabs_npc. Generic defeat assets remain in use for the member characters; NPC defeat cries use their new individual voices."
+  },
+  "assassin_deadpan": {
+    "character": "assassin",
+    "cue": "super",
+    "target": "assets/audio/members/assassin_deadpan.ogg",
+    "staged": "docs/audio/member_update/ready/assassin_super.ogg",
+    "voice_id": "aQzFKIjVemqRAhfd9est",
+    "model": "eleven_v3",
+    "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 꿈에도 몰랐습니다.",
+    "request_id": "SjPjowQf4ZMriZwNU5uS",
+    "source_sha256": "f7158c7d9f46c46a55b267c6a0ff2e009e58b98a77c6ac36571619e2e6d8e458",
+    "sha256": "d474340293483f68adac86dd3385fc1d13553edfa646196442dfa9e9f0abc7c7",
+    "trim": [
+      0,
+      1.04
+    ],
+    "duration": 1.04,
+    "peak_dbfs": -4.058342894752396,
+    "rms_dbfs": -17.08219247394849,
+    "processing": "atrim=start=0:end=1.04,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.0050000000000001:d=0.035",
+    "synthetic_voice": true,
+    "voice_cloning": false,
+    "file": "assets/audio/members/assassin_deadpan.ogg",
+    "source": "ElevenLabs API",
+    "spoken_text": "꿈에도 몰랐습니다."
+  },
+  "elevenlabs_npc": {
+    "provider": "ElevenLabs",
+    "synthetic_performances": true,
+    "source_type": "User-authorized stock Korean voices; original game dialogue; not original member recordings",
+    "clips": [
+      {
+        "character": "bear",
+        "cue": "defeat",
+        "target": "assets/audio/npc/bear/defeat.ogg",
+        "staged": "docs/audio/elevenlabs_20261118/ready/bear_defeat.ogg",
+        "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+        "model": "eleven_v3",
+        "text": "[shouts] 으아아악!",
+        "request_id": "eQIN8XYVAGrbiVDMXAOt",
+        "source_sha256": "6958c478628315fcba07c45d53a96ed1ea63c6e2aee54cce599135869ada0597",
+        "sha256": "4d6c52f88dcdbca479811ca88eb8ceb5153606a2fb0c05b0b8afa0bbac58081f",
+        "trim": [
+          0.18000000000000002,
+          1.2000000000000002
+        ],
+        "duration": 1.02,
+        "peak_dbfs": -8.929307362570917,
+        "rms_dbfs": -20.268836626135815,
+        "processing": "atrim=start=0.18000000000000002:end=1.2000000000000002,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=0.9850000000000002:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/bear/defeat.ogg",
+        "voice_name": "Manbo - Encouraging, Clear and Measured",
+        "spoken_text": "으아아악!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue, synthesized with a stock Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "bear",
+        "cue": "kick",
+        "target": "assets/audio/npc/bear/kick.ogg",
+        "staged": "docs/audio/elevenlabs_20261118/ready/bear_kick.ogg",
+        "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+        "model": "eleven_v3",
+        "text": "[shouts] 허엇!",
+        "request_id": "EdLlvWtfJ3nPUUGsproL",
+        "source_sha256": "da1dc38bde843ff39e7bbbdb73e1534c6d0bf0cb041b17b9c2fd4b42737a8dad",
+        "sha256": "12e2ce8c89867b5e242f9c40c9c01b7d744603b7ec3526182f2b1db90ee5e62d",
+        "trim": [
+          0.12000000000000001,
+          0.355
+        ],
+        "duration": 0.23235416666666667,
+        "peak_dbfs": -6.41302867375887,
+        "rms_dbfs": -15.998111440039654,
+        "processing": "atrim=start=0.12000000000000001:end=0.355,asetpts=PTS-STARTPTS,volume=-6.699246737614995dB,afade=t=in:d=0.008,afade=t=out:st=0.19999999999999998:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/bear/kick.ogg",
+        "voice_name": "Manbo - Encouraging, Clear and Measured",
+        "spoken_text": "허엇!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue, synthesized with a stock Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "bear",
+        "cue": "punch",
+        "target": "assets/audio/npc/bear/punch.ogg",
+        "staged": "docs/audio/elevenlabs_20261118/ready/bear_punch.ogg",
+        "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+        "model": "eleven_v3",
+        "text": "[shouts] 허!",
+        "request_id": "IvNGVoRrFKJu9bK8SHep",
+        "source_sha256": "f41bc4be22bf8f404cb99c6a82f1e64cd89b3e72ac14bb19c6aa363fae79104d",
+        "sha256": "99b7592860cb7f367f9cb542c169f93f73b4593f92e98ffcb9ccf115ceafd5a5",
+        "trim": [
+          0.115,
+          0.355
+        ],
+        "duration": 0.23733333333333334,
+        "peak_dbfs": -5.1091556921827515,
+        "rms_dbfs": -15.947359656369501,
+        "processing": "atrim=start=0.115:end=0.355,asetpts=PTS-STARTPTS,volume=-2.0455641543278897dB,afade=t=in:d=0.008,afade=t=out:st=0.205:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/bear/punch.ogg",
+        "voice_name": "Manbo - Encouraging, Clear and Measured",
+        "spoken_text": "허!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue, synthesized with a stock Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "bear",
+        "cue": "skill",
+        "target": "assets/audio/npc/bear/skill.ogg",
+        "staged": "docs/audio/elevenlabs_20261118/ready/bear_skill.ogg",
+        "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+        "model": "eleven_v3",
+        "text": "[confident] 도장 찍는다!",
+        "request_id": "BVzvH2rlmSzaalA61fre",
+        "source_sha256": "e4dfcf4aae4ed3123a71c2474c5d46dff274193a10974b960e2dd2144390ecc8",
+        "sha256": "98b981588ab3d5b0a4f8ad86d35aa179afac5811dc9af53fe414b261e65113f5",
+        "trim": [
+          0.125,
+          1.31
+        ],
+        "duration": 1.185,
+        "peak_dbfs": -4.593367280275072,
+        "rms_dbfs": -19.499162941578646,
+        "processing": "atrim=start=0.125:end=1.31,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.1500000000000001:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/bear/skill.ogg",
+        "voice_name": "Manbo - Encouraging, Clear and Measured",
+        "spoken_text": "도장 찍는다!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue, synthesized with a stock Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "bear",
+        "cue": "victory",
+        "target": "assets/audio/victory/bear.ogg",
+        "staged": "docs/audio/elevenlabs_20261118/ready/bear_victory.ogg",
+        "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+        "model": "eleven_v3",
+        "text": "[confident] 이번 승부, 내가 결재한다!",
+        "request_id": "0aqv9yf9GAPLXD0IlP49",
+        "source_sha256": "3e831b43796df90de4e9faa9eb3740df98580e1ec611f76586ec973f8eb8bc19",
+        "sha256": "b2c2d953345c46fa5d6b9adde49ccf4284bbdba5b146cd07b7fefed73eeba873",
+        "trim": [
+          0.07,
+          2.1350000000000002
+        ],
+        "duration": 2.0650208333333335,
+        "peak_dbfs": -4.976844218695918,
+        "rms_dbfs": -19.49116153378341,
+        "processing": "atrim=start=0.07:end=2.1350000000000002,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.0300000000000002:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/victory/bear.ogg",
+        "voice_name": "Manbo - Encouraging, Clear and Measured",
+        "spoken_text": "이번 승부, 내가 결재한다!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue, synthesized with a stock Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "defeat",
+        "target": "assets/audio/npc/aunt/defeat.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_defeat.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[strong Geoje Gyeongsang accent] [groans] 아이고, 내 허리야!",
+        "request_id": "SaNSZFAp3sdhPo33dDwS",
+        "source_sha256": "6cd4112f06e6224e8eac800084eb14dc343e66ee71895003baf37dd50d0a97b3",
+        "sha256": "4605b73834e408e9cafca8201f11a0d0f75b1460e9a492ea1f1edffe79fdc72f",
+        "trim": [
+          0.08499999999999999,
+          2.32
+        ],
+        "duration": 2.2350208333333335,
+        "peak_dbfs": -6.067142068710561,
+        "rms_dbfs": -18.46219543810272,
+        "processing": "atrim=start=0.08499999999999999:end=2.32,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.1999999999999997:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/aunt/defeat.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "아이고, 내 허리야!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "kick",
+        "target": "assets/audio/npc/aunt/kick.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_kick.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[forceful shout] 에잇!",
+        "request_id": "E4kbLwhWyNsalGHKmQUx",
+        "source_sha256": "cb60b0d9c02655dbafdf5a15bd3bbc3ffaa8c875aee37924fc2378d28832ab1f",
+        "sha256": "de342b72efb17420014c7e9b371aba982c747b1be2d6e959846f9c22171de625",
+        "trim": [
+          0.065,
+          0.48
+        ],
+        "duration": 0.41233333333333333,
+        "peak_dbfs": -4.915715894654678,
+        "rms_dbfs": -15.988422087002832,
+        "processing": "atrim=start=0.065:end=0.48,asetpts=PTS-STARTPTS,volume=-4.593628773359889dB,afade=t=in:d=0.008,afade=t=out:st=0.38:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/aunt/kick.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "에잇!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "punch",
+        "target": "assets/audio/npc/aunt/punch.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_punch.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[sharp shout] 얍!",
+        "request_id": "IzJlPV7IbuWPjkQor4oT",
+        "source_sha256": "07834d240d8bf7da8cebc257699f4c8baaf8ebe0cad76277af0eb3a85d654131",
+        "sha256": "13ffd23d20835d3866a1512a5539e03e302b176c9b8a6426745e21ca4ce4048c",
+        "trim": [
+          0.045,
+          0.31
+        ],
+        "duration": 0.2623333333333333,
+        "peak_dbfs": -6.4331399781358165,
+        "rms_dbfs": -15.974802328757809,
+        "processing": "atrim=start=0.045:end=0.31,asetpts=PTS-STARTPTS,volume=-7.4944360955522065dB,afade=t=in:d=0.008,afade=t=out:st=0.23:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/aunt/punch.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "얍!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "skill",
+        "target": "assets/audio/npc/aunt/skill.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_skill.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[strong Geoje Gyeongsang accent] [playfully] 한 점 더 무라!",
+        "request_id": "RXx1IaOLWjXajNuGX4ll",
+        "source_sha256": "2f12125aa7e40d262093c6fa4f242ee7c000eb0cb4398c2d9ebfe3c8f29cb337",
+        "sha256": "a41757eb9513f51244d5f92d0c49fe6ac0c25d6cfd128ee30dafa2cd2676e320",
+        "trim": [
+          0.03,
+          1.76
+        ],
+        "duration": 1.73,
+        "peak_dbfs": -8.108296444629241,
+        "rms_dbfs": -19.717275847766203,
+        "processing": "atrim=start=0.03:end=1.76,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.695:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/aunt/skill.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "한 점 더 무라!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "super",
+        "target": "assets/audio/cries/aunt.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_super.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[strong Geoje Gyeongsang accent] [shouts] 거제 멸치쌈밥 한 상 간다! 단디 받아라!",
+        "request_id": "X091gdzArwJvOoPKisnz",
+        "source_sha256": "7a22426a74def6895356647d92b33d472742c9c0b503d9060f987fa179686b30",
+        "sha256": "d09dd63405a3f7cba70517bedc4e3fd6dea292825a086e4d0737cc84a51fbddd",
+        "trim": [
+          0.13,
+          3.84
+        ],
+        "duration": 3.71,
+        "peak_dbfs": -5.31238753550925,
+        "rms_dbfs": -17.97179210642192,
+        "processing": "atrim=start=0.13:end=3.84,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=3.675:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/cries/aunt.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "거제 멸치쌈밥 한 상 간다! 단디 받아라!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "victory",
+        "target": "assets/audio/victory/aunt.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_victory.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[strong Geoje Gyeongsang accent] [warmly] 욕봤데이. 이리 온나, 밥 묵자.",
+        "request_id": "SDwFBtWmwOBGBnsi6zKs",
+        "source_sha256": "a87206c7c0585e0b413430bf13528acb9436bd408e7d53bd355f5ec088fc6eee",
+        "sha256": "423b209d66bd723d6a1739d849f1f92264c6c122e3fb97b8b66b59688b1e280a",
+        "trim": [
+          0.04,
+          2.4
+        ],
+        "duration": 2.36,
+        "peak_dbfs": -4.919142050011596,
+        "rms_dbfs": -18.701869251749336,
+        "processing": "atrim=start=0.04:end=2.4,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.3249999999999997:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/victory/aunt.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "욕봤데이. 이리 온나, 밥 묵자.",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "assassin",
+        "cue": "defeat",
+        "target": "assets/audio/npc/assassin/defeat.ogg",
+        "staged": "docs/audio/member_update/ready/assassin_defeat.ogg",
+        "voice_id": "aQzFKIjVemqRAhfd9est",
+        "model": "eleven_v3",
+        "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 제가 졌군요.",
+        "request_id": "LUuAdo3aXweixMlG2Xdf",
+        "source_sha256": "0d2a48e629184685f5ac8aceb68b058fd11d65b1f2e6f94c071f832dbf9cb96c",
+        "sha256": "1b14498178a084e4f3e4f574237207f798301932c3e1a7274a83006e8cfff84e",
+        "trim": [
+          0.18000000000000002,
+          1.2300000000000002
+        ],
+        "duration": 1.05,
+        "peak_dbfs": -2.8083393992204497,
+        "rms_dbfs": -16.880012015413502,
+        "processing": "atrim=start=0.18000000000000002:end=1.2300000000000002,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.0150000000000003:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/assassin/defeat.ogg",
+        "source": "ElevenLabs API",
+        "spoken_text": "제가 졌군요."
+      },
+      {
+        "character": "assassin",
+        "cue": "kick",
+        "target": "assets/audio/npc/assassin/kick.ogg",
+        "staged": "docs/audio/member_update/ready/assassin_kick.ogg",
+        "voice_id": "aQzFKIjVemqRAhfd9est",
+        "model": "eleven_v3",
+        "text": "[deadpan] 흡.",
+        "request_id": "5McU7DoadG8VBEMtSfLA",
+        "source_sha256": "a598e770e79191efc4ec046a2abb86736dcb6f8daacefb5c346422e3fdcf7b7b",
+        "sha256": "5ed07425f140316e6df4460c9e6258342c2d2807651e3d5554e15e62061e686d",
+        "trim": [
+          1.785,
+          1.985
+        ],
+        "duration": 0.19733333333333333,
+        "peak_dbfs": -4.782989187102961,
+        "rms_dbfs": -15.952703181726328,
+        "processing": "atrim=start=1.785:end=1.985,asetpts=PTS-STARTPTS,volume=-3.313570097653475dB,afade=t=in:d=0.008,afade=t=out:st=0.16500000000000017:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/assassin/kick.ogg",
+        "source": "ElevenLabs API",
+        "spoken_text": "흡."
+      },
+      {
+        "character": "assassin",
+        "cue": "punch",
+        "target": "assets/audio/npc/assassin/punch.ogg",
+        "staged": "docs/audio/member_update/ready/assassin_punch.ogg",
+        "voice_id": "aQzFKIjVemqRAhfd9est",
+        "model": "eleven_v3",
+        "text": "[deadpan] 흣.",
+        "request_id": "aLSxWlzEG5ExDJQF9Kj7",
+        "source_sha256": "5928aea199ce034ec0d23fa8398ac98a2ad03791b79db544856a2cc71497cd96",
+        "sha256": "37ca5041459a07c8044e82e0864b767dcf625c947eac7cdb35250a16ecce210a",
+        "trim": [
+          0.06999999999999999,
+          0.355
+        ],
+        "duration": 0.2823541666666667,
+        "peak_dbfs": -6.059536196502675,
+        "rms_dbfs": -15.935728297624296,
+        "processing": "atrim=start=0.06999999999999999:end=0.355,asetpts=PTS-STARTPTS,volume=-3.5764861840243896dB,afade=t=in:d=0.008,afade=t=out:st=0.24999999999999997:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/assassin/punch.ogg",
+        "source": "ElevenLabs API",
+        "spoken_text": "흣."
+      },
+      {
+        "character": "assassin",
+        "cue": "skill",
+        "target": "assets/audio/npc/assassin/skill.ogg",
+        "staged": "docs/audio/member_update/ready/assassin_skill.ogg",
+        "voice_id": "aQzFKIjVemqRAhfd9est",
+        "model": "eleven_v3",
+        "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 거기 서 계시더군요.",
+        "request_id": "hkU3wFi4Asi9d5YmByx9",
+        "source_sha256": "eb4db2f95cbd9c66328b9dd95f0ba3eaa3e20e148bd377db6970accf15df39e7",
+        "sha256": "e7229c452257471b671e31521af55163380c06cfe1f2fd64359276b70b2b69ca",
+        "trim": [
+          0.12,
+          1.28
+        ],
+        "duration": 1.16,
+        "peak_dbfs": -2.6759437259802614,
+        "rms_dbfs": -17.410036801824205,
+        "processing": "atrim=start=0.12:end=1.28,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.1250000000000002:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/assassin/skill.ogg",
+        "source": "ElevenLabs API",
+        "spoken_text": "거기 서 계시더군요."
+      },
+      {
+        "character": "assassin",
+        "cue": "super",
+        "target": "assets/audio/members/assassin_deadpan.ogg",
+        "staged": "docs/audio/member_update/ready/assassin_super.ogg",
+        "voice_id": "aQzFKIjVemqRAhfd9est",
+        "model": "eleven_v3",
+        "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 꿈에도 몰랐습니다.",
+        "request_id": "SjPjowQf4ZMriZwNU5uS",
+        "source_sha256": "f7158c7d9f46c46a55b267c6a0ff2e009e58b98a77c6ac36571619e2e6d8e458",
+        "sha256": "d474340293483f68adac86dd3385fc1d13553edfa646196442dfa9e9f0abc7c7",
+        "trim": [
+          0,
+          1.04
+        ],
+        "duration": 1.04,
+        "peak_dbfs": -4.058342894752396,
+        "rms_dbfs": -17.08219247394849,
+        "processing": "atrim=start=0:end=1.04,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.0050000000000001:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/members/assassin_deadpan.ogg",
+        "source": "ElevenLabs API",
+        "spoken_text": "꿈에도 몰랐습니다."
+      },
+      {
+        "character": "assassin",
+        "cue": "victory",
+        "target": "assets/audio/victory/assassin.ogg",
+        "staged": "docs/audio/member_update/ready/assassin_victory.ogg",
+        "voice_id": "aQzFKIjVemqRAhfd9est",
+        "model": "eleven_v3",
+        "text": "[deadpan] [flat, quiet, matter-of-fact, no sarcasm] 아. 방금 그게 전력이었군요.",
+        "request_id": "dCpzNeny21kLJpuHkXWo",
+        "source_sha256": "4bff5f5c91d7e7b1ef8c2536f00d5cb9f32390f282255d167654bc0b5adb928e",
+        "sha256": "cea84c1317944183493a513702b00ac1e05d25349c927304e4bf5508853d6d66",
+        "trim": [
+          0.22,
+          2.4650000000000003
+        ],
+        "duration": 2.2450208333333332,
+        "peak_dbfs": -2.436588530016518,
+        "rms_dbfs": -17.016396953160687,
+        "processing": "atrim=start=0.22:end=2.4650000000000003,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.21:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/victory/assassin.ogg",
+        "source": "ElevenLabs API",
+        "spoken_text": "아. 방금 그게 전력이었군요."
+      },
+      {
+        "character": "bear",
+        "cue": "super",
+        "target": "assets/audio/cries/bear.ogg",
+        "staged": "docs/audio/member_update/ready/bear_super.ogg",
+        "voice_id": "ZZ4xhVcc83kZBfNIlIIz",
+        "model": "eleven_v3",
+        "text": "[playfully] 뚱뚱해지기!",
+        "request_id": "b5LhTVZ3PFfUQmioeAEf",
+        "source_sha256": "557d7165d97638dc9c1d4db6921c30113a55ff37d492d18074c8cf11a41a8417",
+        "sha256": "358bc758d201a72fcc36fa976979218efe343cc8d0f9b8c4388b6b03c62d6663",
+        "trim": [
+          0.055,
+          0.985
+        ],
+        "duration": 0.9273333333333333,
+        "peak_dbfs": -6.183506752042432,
+        "rms_dbfs": -20.037162849582284,
+        "processing": "atrim=start=0.055:end=0.985,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=0.8949999999999999:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/cries/bear.ogg",
+        "source": "ElevenLabs API",
+        "spoken_text": "뚱뚱해지기!"
+      }
+    ],
+    "documentation": [
+      "https://elevenlabs.io/docs/api-reference/text-to-speech/convert",
+      "https://elevenlabs.io/docs/overview/capabilities/text-to-speech"
+    ],
+    "scope": "Three NPCs; original member recordings preserved",
+    "api_key_stored_in_project": false
+  },
+  "aunt_gyeongsang": {
+    "provider": "ElevenLabs",
+    "synthetic_performances": true,
+    "source_type": "User-authorized user-created Korean voices; original game dialogue; not original member recordings",
+    "clips": [
+      {
+        "character": "aunt",
+        "cue": "defeat",
+        "target": "assets/audio/npc/aunt/defeat.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_defeat.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[strong Geoje Gyeongsang accent] [groans] 아이고, 내 허리야!",
+        "request_id": "SaNSZFAp3sdhPo33dDwS",
+        "source_sha256": "6cd4112f06e6224e8eac800084eb14dc343e66ee71895003baf37dd50d0a97b3",
+        "sha256": "4605b73834e408e9cafca8201f11a0d0f75b1460e9a492ea1f1edffe79fdc72f",
+        "trim": [
+          0.08499999999999999,
+          2.32
+        ],
+        "duration": 2.2350208333333335,
+        "peak_dbfs": -6.067142068710561,
+        "rms_dbfs": -18.46219543810272,
+        "processing": "atrim=start=0.08499999999999999:end=2.32,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.1999999999999997:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/aunt/defeat.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "아이고, 내 허리야!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "kick",
+        "target": "assets/audio/npc/aunt/kick.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_kick.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[forceful shout] 에잇!",
+        "request_id": "E4kbLwhWyNsalGHKmQUx",
+        "source_sha256": "cb60b0d9c02655dbafdf5a15bd3bbc3ffaa8c875aee37924fc2378d28832ab1f",
+        "sha256": "de342b72efb17420014c7e9b371aba982c747b1be2d6e959846f9c22171de625",
+        "trim": [
+          0.065,
+          0.48
+        ],
+        "duration": 0.41233333333333333,
+        "peak_dbfs": -4.915715894654678,
+        "rms_dbfs": -15.988422087002832,
+        "processing": "atrim=start=0.065:end=0.48,asetpts=PTS-STARTPTS,volume=-4.593628773359889dB,afade=t=in:d=0.008,afade=t=out:st=0.38:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/aunt/kick.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "에잇!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "punch",
+        "target": "assets/audio/npc/aunt/punch.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_punch.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[sharp shout] 얍!",
+        "request_id": "IzJlPV7IbuWPjkQor4oT",
+        "source_sha256": "07834d240d8bf7da8cebc257699f4c8baaf8ebe0cad76277af0eb3a85d654131",
+        "sha256": "13ffd23d20835d3866a1512a5539e03e302b176c9b8a6426745e21ca4ce4048c",
+        "trim": [
+          0.045,
+          0.31
+        ],
+        "duration": 0.2623333333333333,
+        "peak_dbfs": -6.4331399781358165,
+        "rms_dbfs": -15.974802328757809,
+        "processing": "atrim=start=0.045:end=0.31,asetpts=PTS-STARTPTS,volume=-7.4944360955522065dB,afade=t=in:d=0.008,afade=t=out:st=0.23:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/aunt/punch.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "얍!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "skill",
+        "target": "assets/audio/npc/aunt/skill.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_skill.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[strong Geoje Gyeongsang accent] [playfully] 한 점 더 무라!",
+        "request_id": "RXx1IaOLWjXajNuGX4ll",
+        "source_sha256": "2f12125aa7e40d262093c6fa4f242ee7c000eb0cb4398c2d9ebfe3c8f29cb337",
+        "sha256": "a41757eb9513f51244d5f92d0c49fe6ac0c25d6cfd128ee30dafa2cd2676e320",
+        "trim": [
+          0.03,
+          1.76
+        ],
+        "duration": 1.73,
+        "peak_dbfs": -8.108296444629241,
+        "rms_dbfs": -19.717275847766203,
+        "processing": "atrim=start=0.03:end=1.76,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=1.695:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/npc/aunt/skill.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "한 점 더 무라!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "super",
+        "target": "assets/audio/cries/aunt.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_super.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[strong Geoje Gyeongsang accent] [shouts] 거제 멸치쌈밥 한 상 간다! 단디 받아라!",
+        "request_id": "X091gdzArwJvOoPKisnz",
+        "source_sha256": "7a22426a74def6895356647d92b33d472742c9c0b503d9060f987fa179686b30",
+        "sha256": "d09dd63405a3f7cba70517bedc4e3fd6dea292825a086e4d0737cc84a51fbddd",
+        "trim": [
+          0.13,
+          3.84
+        ],
+        "duration": 3.71,
+        "peak_dbfs": -5.31238753550925,
+        "rms_dbfs": -17.97179210642192,
+        "processing": "atrim=start=0.13:end=3.84,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=3.675:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/cries/aunt.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "거제 멸치쌈밥 한 상 간다! 단디 받아라!",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      },
+      {
+        "character": "aunt",
+        "cue": "victory",
+        "target": "assets/audio/victory/aunt.ogg",
+        "staged": "docs/audio/aunt_geoje/ready/aunt_victory.ogg",
+        "voice_id": "kYSLkTZi8DErtfMPmyZb",
+        "model": "eleven_v3",
+        "text": "[strong Geoje Gyeongsang accent] [warmly] 욕봤데이. 이리 온나, 밥 묵자.",
+        "request_id": "SDwFBtWmwOBGBnsi6zKs",
+        "source_sha256": "a87206c7c0585e0b413430bf13528acb9436bd408e7d53bd355f5ec088fc6eee",
+        "sha256": "423b209d66bd723d6a1739d849f1f92264c6c122e3fb97b8b66b59688b1e280a",
+        "trim": [
+          0.04,
+          2.4
+        ],
+        "duration": 2.36,
+        "peak_dbfs": -4.919142050011596,
+        "rms_dbfs": -18.701869251749336,
+        "processing": "atrim=start=0.04:end=2.4,asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2:LRA=7,afade=t=in:d=0.008,afade=t=out:st=2.3249999999999997:d=0.035",
+        "synthetic_voice": true,
+        "voice_cloning": false,
+        "file": "assets/audio/victory/aunt.ogg",
+        "voice_name": "경상도아지메",
+        "spoken_text": "욕봤데이. 이리 온나, 밥 묵자.",
+        "source": "ElevenLabs API",
+        "origin": "Original game dialogue with Gyeongsang dialect direction; user-created Korean voice",
+        "license": "Generated through user-authorized ElevenLabs account; subject to applicable account/service terms."
+      }
+    ],
+    "scope": "Aunt six cues only; other NPC and original member recordings preserved",
+    "api_key_stored_in_project": false,
+    "voice_design": "User-created 경상도아지메 voice with Geoje dialect direction",
+    "validation": "Local Korean ASR and decoded waveform; no subjective listening verification"
+  },
+  "aunt_chicken_super": {
+    "target": "assets/audio/cries/aunt.ogg",
+    "voice_id": "kYSLkTZi8DErtfMPmyZb",
+    "voice_name": "경상도아지메",
+    "source": "ElevenLabs",
+    "request_id": "tAyiNhDi6c2ryYka52Mb",
+    "sha256": "794be7937e051ee27fb914a8112c1371d28ebc7f12c7ebb3f125d6ee4675aaf3",
+    "text": "[warm] [strong Geoje Gyeongsang accent] 치킨 마이 튀겼다. 퍼뜩 묵어라!",
+    "model_id": "eleven_v3",
+    "language_code": "ko"
+  },
+  "fighter_falls_and_taunt": [
+    {
+      "id": "woni",
+      "source": "https://www.youtube.com/watch?v=fbgmOeTkKHw",
+      "start": 58.74,
+      "end": 59.54,
+      "file": "assets/audio/reactions/woni.ogg",
+      "sha256": "46aa5bd02842a54585273531d737d24e6a9223a7aeed30aca9511d8f2dff2104"
+    },
+    {
+      "id": "minami",
+      "voice": "7oLyBHyhxAjrctX6ZQlw",
+      "line": "[playful bright voice] [startled yelp] 와앗!",
+      "request_id": "W8KC3FQaGvQOjav9h7gp",
+      "file": "assets/audio/reactions/minami.ogg",
+      "sha256": "b31cadfb1ac595b673054257aa491b5990ceef0e89266f7fd207a269ea681435"
+    },
+    {
+      "id": "zena",
+      "voice": "7oLyBHyhxAjrctX6ZQlw",
+      "line": "[dramatic startled cry] 아아악!",
+      "request_id": "TjX4XKQFuAXBUf3fZm1X",
+      "file": "assets/audio/reactions/zena.ogg",
+      "sha256": "ff4fcd7082fede1b5db01995a064249cdcb02e19070fce237c326a5d00b621c2"
+    },
+    {
+      "id": "may",
+      "voice": "7oLyBHyhxAjrctX6ZQlw",
+      "line": "[high surprised squeal] 꺄앗!",
+      "request_id": "f2EZvhLKJoH4KIj5lj0s",
+      "file": "assets/audio/reactions/may.ogg",
+      "sha256": "b576cf23e3974b09e8c799663ba8c34fb609191495f0a3af56b82e100b67abf2"
+    },
+    {
+      "id": "liv",
+      "voice": "7oLyBHyhxAjrctX6ZQlw",
+      "line": "[short breathy gasp] 어억!",
+      "request_id": "DrMdLF7JX7jsFHtXvJUC",
+      "file": "assets/audio/reactions/liv.ogg",
+      "sha256": "bffaf4d4fbfdb5dbb52630030549fbf23da5b52a37aeaa3ec5ed5b24c241e913"
+    },
+    {
+      "id": "assassin",
+      "voice": "aQzFKIjVemqRAhfd9est",
+      "line": "[low voice] [restrained gasp] 윽!",
+      "request_id": "ECdKxzZPj8RlOl8y18ej",
+      "file": "assets/audio/reactions/assassin.ogg",
+      "sha256": "8aaae0147834abfbb9e002a8d7dd0076ee79e9f00056fd36a94b108ea8880ba3"
+    },
+    {
+      "id": "aunt",
+      "voice": "kYSLkTZi8DErtfMPmyZb",
+      "line": "[startled] [Geoje Gyeongsang accent] 아고마!",
+      "request_id": "Cyt5W78nuLrpK5yjGBz9",
+      "file": "assets/audio/reactions/aunt.ogg",
+      "sha256": "a411531d73435ae8c2a6cc05626b8f528877f88364e59d364dbb4c580cd81844"
+    },
+    {
+      "id": "bear",
+      "voice": "ZZ4xhVcc83kZBfNIlIIz",
+      "line": "[deep booming yell] 으어억!",
+      "request_id": "jr82dUPfBbr3fhIJr8WN",
+      "file": "assets/audio/reactions/bear.ogg",
+      "sha256": "b1fda2617c3413bdf273e7aa817cd43c4b8dc1306aaa4ea237ed7b0c5973d771"
+    }
+  ],
+  "minami_parapara": {
+    "title": "나는 파라파라나 춰야지",
+    "channel": "르센느 아니고 리센느",
+    "source": "https://www.youtube.com/shorts/M7Wm8hJnHnQ",
+    "source_audio_sha256": "de1a0325d1e7a12f2668b7fa14068cfad9fb249bee45ad09ad7d131bc9d7eb24",
+    "source_interval_seconds": [
+      2.36,
+      7.526666666666667
+    ],
+    "duration_seconds": 5.166666666666667,
+    "source_mix": true,
+    "voice": "assets/audio/reactions/para.ogg",
+    "voice_sha256": "42787b3d2f8ea0345c94e91374822bf2982830fecf42d3e8a9c50a0da10a0272",
+    "runtime": "assets/audio/music/parapara.ogg",
+    "music_sha256": "f05494755f6d34e41b43de8aa3eec81017913569a63ecc70cc200a8a0695d235",
+    "processing": "Contiguous original soundtrack, split chronologically with a 10 ms crossfade after the line. The dance stream is padded through the voice segment to retain sync.",
+    "license": "No separate reuse license confirmed",
+    "original_video": "https://www.youtube.com/watch?v=OrCOflk2QmQ&t=849s",
+    "taunt_matching_original_seconds": 849.404,
+    "taunt_original_correlation": 0.99,
+    "ending_matching_original_seconds": 849.396,
+    "ending_original_correlation": 0.914
+  },
+  "woni_recorded_1_3_79": {
+    "source": "https://www.youtube.com/watch?v=fbgmOeTkKHw",
+    "clips": [
+      {
+        "asset": "skills/woni_command1",
+        "start": 21.82,
+        "end": 23.13
+      },
+      {
+        "asset": "skills/woni_command2",
+        "start": 101.66,
+        "end": 102.28
+      },
+      {
+        "asset": "skills/woni_rising",
+        "start": 75.1,
+        "end": 75.91
+      },
+      {
+        "asset": "reactions/woni",
+        "start": 58.74,
+        "end": 59.54
+      },
+      {
+        "asset": "grunts/woni_0",
+        "start": 20.83,
+        "end": 21.28
+      },
+      {
+        "asset": "grunts/woni_1",
+        "start": 11.49,
+        "end": 11.698,
+        "line": "자!",
+        "sha256": "4ec198ef3305fab97fef825a1833503ae314c17b57cf2c51065a26636b2502c6"
+      },
+      {
+        "asset": "ending/dialogue/woni",
+        "start": 71.51,
+        "end": 73.39
+      }
+    ],
+    "meal": "Original members/woni_oishi recording"
+  },
+  "ending_member_dialogue_1_3_81": {
+    "woni": {
+      "source": "https://www.youtube.com/watch?v=fbgmOeTkKHw&t=71s",
+      "source_window_seconds": [
+        71.51,
+        73.39
+      ],
+      "subtitle": "슈퍼스타가 되는 방법!",
+      "game_stem": {
+        "measured_onset_seconds": 0.9,
+        "source_correlation": 0.977
+      },
+      "movie_mix": {
+        "measured_onset_seconds": 0.9,
+        "source_correlation": 0.957
+      }
+    },
+    "minami": {
+      "source": "https://www.youtube.com/watch?v=M7Wm8hJnHnQ&t=2s",
+      "source_window_seconds": [
+        2.36,
+        3.81
+      ],
+      "subtitle": "파라파라나 춰야지!",
+      "game_stem": {
+        "measured_onset_seconds": 0.8999,
+        "source_correlation": 0.935
+      },
+      "movie_mix": {
+        "measured_onset_seconds": 0.8999,
+        "source_correlation": 0.932
+      }
+    },
+    "zena": {
+      "source": "https://www.youtube.com/watch?v=NS7tSrMrWsc&t=946s",
+      "source_window_seconds": [
+        946.48,
+        947.46
+      ],
+      "subtitle": "이렇게 해야 된다!",
+      "game_stem": {
+        "measured_onset_seconds": 0.9,
+        "source_correlation": 0.959
+      },
+      "movie_mix": {
+        "measured_onset_seconds": 0.9,
+        "source_correlation": 0.949
+      }
+    },
+    "may": {
+      "source": "https://www.youtube.com/watch?v=nx0g4cZKgQs&t=579s",
+      "source_window_seconds": [
+        579.46,
+        580.94
+      ],
+      "subtitle": "그립감이 좋다!",
+      "game_stem": {
+        "measured_onset_seconds": 0.9,
+        "source_correlation": 0.947
+      },
+      "movie_mix": {
+        "measured_onset_seconds": 0.9,
+        "source_correlation": 0.929
+      }
+    },
+    "liv": {
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI&t=1666s",
+      "source_window_seconds": [
+        1666.2,
+        1667.05
+      ],
+      "subtitle": "왕따봉!",
+      "game_stem": {
+        "measured_onset_seconds": 0.9,
+        "source_correlation": 0.97
+      },
+      "movie_mix": {
+        "measured_onset_seconds": 0.9,
+        "source_correlation": 0.964
+      }
+    }
+  },
+  "member_recordings_82": [
+    {
+      "member": "liv",
+      "asset": "assets/audio/skills/liv_command1.ogg",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1495.04,
+        1495.63
+      ],
+      "sha256": "fcee319ed4207089289b8a07e9493ec8e127e991039aba9fcc3fd09af0b5e444"
+    },
+    {
+      "member": "liv",
+      "asset": "assets/audio/skills/liv_command2.ogg",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1664.46,
+        1665.04
+      ],
+      "sha256": "a56d0e1ad7d3d6e7af747cf119d92bdd006e9559dabe9158e795da534ad45b51"
+    },
+    {
+      "member": "liv",
+      "asset": "assets/audio/skills/liv_rising.ogg",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1670.08,
+        1670.57
+      ],
+      "sha256": "245ac974a704c27e146744109412dba655a09bdf33c64b1584402154b3daaa4e"
+    },
+    {
+      "member": "liv",
+      "asset": "assets/audio/grunts/liv_0.ogg",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1481.94,
+        1482.13
+      ],
+      "sha256": "837b444acedb06d872df2167b37e5fc26226f287776cb99c17dc29d1fcd10401"
+    },
+    {
+      "member": "liv",
+      "asset": "assets/audio/grunts/liv_1.ogg",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1495.06,
+        1495.35
+      ],
+      "sha256": "82bfd9f1516b1e32daa912c7e68268cd253e0e7287951aa1e14a4b02ee41d938"
+    },
+    {
+      "member": "liv",
+      "asset": "assets/audio/reactions/liv.ogg",
+      "source": "https://www.youtube.com/watch?v=7Hn6gAn_EG0",
+      "interval": [
+        14.05,
+        14.78
+      ],
+      "sha256": "2fab543ceb9024d2ff939c9c021600c1c854bf50133728920c8357153609b081"
+    },
+    {
+      "member": "liv",
+      "asset": "assets/audio/reactions/liv_meal.ogg",
+      "source": "https://www.youtube.com/watch?v=7Hn6gAn_EG0",
+      "interval": [
+        0.05,
+        1.87
+      ],
+      "sha256": "7b5c43dd9733a3f8abf02c4c618e2b5b510094059892503e9b7cd4e6a6bd67b6"
+    },
+    {
+      "member": "liv",
+      "asset": "assets/audio/reactions/liv_full.ogg",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1486.34,
+        1487.0
+      ],
+      "sha256": "7c06abbf462a05d5a992104e3a555c07412275da559fc10ec9d3d05e2ea5cf7c"
+    },
+    {
+      "member": "zena",
+      "asset": "assets/audio/skills/zena_command1.ogg",
+      "source": "https://www.youtube.com/watch?v=dcaHDRqDSno",
+      "interval": [
+        19.57,
+        20.75
+      ],
+      "sha256": "3ea150e7b042f48b1e012c2a264b3fd918ee64c7985208a7af0258ae186d4ca2"
+    },
+    {
+      "member": "zena",
+      "asset": "assets/audio/skills/zena_command2.ogg",
+      "source": "https://www.youtube.com/watch?v=NS7tSrMrWsc",
+      "interval": [
+        966.38,
+        967.51
+      ],
+      "sha256": "e0fe0370440df044fc33fe0477932a22f6a1f95f2c54f42486aec10bc1bf1f3c"
+    },
+    {
+      "member": "zena",
+      "asset": "assets/audio/skills/zena_rising.ogg",
+      "source": "https://www.youtube.com/watch?v=7Hn6gAn_EG0",
+      "interval": [
+        2.2,
+        4.72
+      ],
+      "sha256": "929be682bc88851822a12bcc3c7d2556388108c27063d0bacf00164fa7f67426"
+    },
+    {
+      "member": "zena",
+      "asset": "assets/audio/grunts/zena_0.ogg",
+      "source": "https://www.youtube.com/watch?v=7Hn6gAn_EG0",
+      "interval": [
+        5.33,
+        5.64
+      ],
+      "sha256": "1fc7bdabf6615bbaef59582fc3e11f8f9b9e647add557e1e05be170fecc0f94f"
+    },
+    {
+      "member": "zena",
+      "asset": "assets/audio/grunts/zena_1.ogg",
+      "source": "https://www.youtube.com/watch?v=NS7tSrMrWsc",
+      "interval": [
+        946.5,
+        946.8
+      ],
+      "sha256": "7faeef94481cf237cd8888202c480f700c9c92fac1bf93bbe03c03b2d0885e06"
+    },
+    {
+      "member": "zena",
+      "asset": "assets/audio/reactions/zena.ogg",
+      "source": "https://www.youtube.com/watch?v=7Hn6gAn_EG0",
+      "interval": [
+        11.1,
+        11.84
+      ],
+      "sha256": "cce50cdfe94bb57c233126410f1cd6fedf20e037a36db1b036390b114f51f5a4"
+    },
+    {
+      "member": "zena",
+      "asset": "assets/audio/reactions/zena_full.ogg",
+      "source": "https://www.youtube.com/watch?v=NS7tSrMrWsc",
+      "interval": [
+        1043.02,
+        1043.83
+      ],
+      "sha256": "8d9fde3de4273e5ed447fbeae17dd8d9bf4148df5a437b0bc40372f33af64db8"
+    },
+    {
+      "member": "zena",
+      "asset": "assets/audio/cries/zena_granny.ogg",
+      "source": "https://www.youtube.com/watch?v=7Hn6gAn_EG0",
+      "interval": [
+        18.13,
+        21.84
+      ],
+      "sha256": "0cb83f9e0e53b6d7a60266ae71f8292a123f5222c6071fbb0652017efbac010b"
+    },
+    {
+      "member": "zena",
+      "asset": "assets/audio/cries/zena.ogg",
+      "source": "https://www.youtube.com/watch?v=NS7tSrMrWsc&t=966s",
+      "interval": [
+        966.38,
+        967.51
+      ],
+      "sha256": "6d52084e140ff787e2a69c30440157e03932ca3c740d456cfbe139712d348ed3"
+    },
+    {
+      "member": "liv",
+      "asset": "assets/audio/cries/liv.ogg",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI&t=1666s",
+      "interval": [
+        1666.2,
+        1667.05
+      ],
+      "sha256": "2503b121227a202873a173fce6cf21892b5f94aa18f285c4a5913fe9e3303f6e"
+    }
+  ],
+  "recorded_83": [
+    {
+      "asset": "assets/audio/grunts/may_0.ogg",
+      "member": "may",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1613.55,
+        1613.89
+      ],
+      "sha256": "c2eff1f8af99f7f23b91cb1fa66269dedca1d563a07e7db01b741001e77ac893"
+    },
+    {
+      "asset": "assets/audio/grunts/may_1.ogg",
+      "member": "may",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1614.62,
+        1615.04
+      ],
+      "sha256": "9e64f44a9136abbedcd22f7f51d8a3ac8356c1ea6d9aed51595005965f050f1d"
+    },
+    {
+      "asset": "assets/audio/skills/may_command1.ogg",
+      "member": "may",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1603.08,
+        1604.76
+      ],
+      "sha256": "0a19591e9816c39f51e19d738fbc6390a5179e1754cfa1efc3de81f38949b5f0"
+    },
+    {
+      "asset": "assets/audio/skills/may_command2.ogg",
+      "member": "may",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1503.66,
+        1504.97
+      ],
+      "sha256": "c96fa001cd4d825cda7018ed915be5304c67698544e4cb1d8b6ab20f2005eecc"
+    },
+    {
+      "asset": "assets/audio/skills/may_rising.ogg",
+      "member": "may",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1613.91,
+        1615.04
+      ],
+      "sha256": "b5dfda654676ff315b7b738645c187995b0698cebca37dfed9e77297459e5035"
+    },
+    {
+      "asset": "assets/audio/reactions/may.ogg",
+      "member": "may",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1503.84,
+        1504.07
+      ],
+      "sha256": "7a1832fc9515225974f4f54ffbe92fdc872757ad18f2c6263f53071faaa623b7"
+    },
+    {
+      "asset": "assets/audio/reactions/may_full.ogg",
+      "member": "may",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1501.46,
+        1502.95
+      ],
+      "sha256": "76ab50c0a1b96fe80459f889ac41a76fc5b367bfddc70f91235e51d397cd1bb9"
+    },
+    {
+      "asset": "assets/audio/grunts/minami_0.ogg",
+      "member": "minami",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        1327.04,
+        1327.56
+      ],
+      "sha256": "34c8600e58e87d61457ee8963c6e62ded44d9086fb08acbc1776c12e7062654f"
+    },
+    {
+      "asset": "assets/audio/grunts/minami_1.ogg",
+      "member": "minami",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        21.8,
+        22.35
+      ],
+      "sha256": "f4ca562be3f495e4632068ebd799c37997478eaebb7e98a65c3c929124912ee0"
+    },
+    {
+      "asset": "assets/audio/skills/minami_command1.ogg",
+      "member": "minami",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        192.86,
+        193.5
+      ],
+      "sha256": "57de53be86840a5c6d98a39350c32f582c45075f3d5638f05598aeaefbd42a75"
+    },
+    {
+      "asset": "assets/audio/skills/minami_command2.ogg",
+      "member": "minami",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        193.5,
+        195.05
+      ],
+      "sha256": "286e6000fd6245c07777784103ddd934d33f60ed038325dc1f0e7cb4b387ca97"
+    },
+    {
+      "asset": "assets/audio/skills/minami_rising.ogg",
+      "member": "minami",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        1326.94,
+        1327.94
+      ],
+      "sha256": "a846ef168db5564282c85c51f3b8e9ee8d7db077bedb36671e4fab47502abc0f"
+    },
+    {
+      "asset": "assets/audio/reactions/minami.ogg",
+      "member": "minami",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        905.15,
+        905.85
+      ],
+      "sha256": "42bbf7846130bd0c32c97cab29df8c15273801982f4d1fe796583491bf97b169"
+    },
+    {
+      "asset": "assets/audio/reactions/minami_full.ogg",
+      "member": "minami",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        1003.07,
+        1003.88
+      ],
+      "sha256": "c410115fe49d74a2c56e8936152756e20a82f60ef75e1e63b0f4c124b398f171"
+    },
+    {
+      "asset": "assets/audio/reactions/liv_taunt.ogg",
+      "member": "liv",
+      "source": "https://www.youtube.com/watch?v=5JZ5biQ_hMI",
+      "interval": [
+        1495,
+        1495.49
+      ],
+      "sha256": "57d1b80e5481495c2bab107765552842cbde595de082f66211e4062f888b9fb2"
+    }
+  ],
+  "liv_footwork_84": {
+    "asset": "assets/audio/reactions/liv_taunt.ogg",
+    "source": "https://www.youtube.com/shorts/gX_5jvurqko?t=5",
+    "interval": [
+      5.0,
+      9.36
+    ],
+    "content": "original Shorts mix including music and edited audio",
+    "sha256": "058a10ac0d06577dfe70ea67b897798036a32a23d9185299ad6c860c6af954ed"
+  },
+  "minami_variety_85": [
+    {
+      "asset": "assets/audio/members/minami_select.ogg",
+      "use": "selection",
+      "caption_ko": "안녕하세요, 미나미입니다.",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        0,
+        1.9
+      ],
+      "sha256": "f30900ce91bb7ca3de677bd98d9f49f5bce2b802317735a0d460c7bd13414fff"
+    },
+    {
+      "asset": "assets/audio/members/minami_shibuya.ogg",
+      "use": "catchphrase",
+      "caption_ko": "시부야! 시부야!",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        181.54,
+        182.86
+      ],
+      "sha256": "01ce685002dec3b813bd38422389cdbb730776729b6b83468ae8d413cd0796ce"
+    },
+    {
+      "asset": "assets/audio/members/minami_distance.ogg",
+      "use": "special",
+      "caption_ko": "거리 좀!",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        44.36,
+        45.2
+      ],
+      "sha256": "e8d06e5fd6d0ba18e8901e26c9784e2dac376f6a84cb466fbf39edab3741c046"
+    },
+    {
+      "asset": "assets/audio/members/minami_come.ogg",
+      "use": "super",
+      "caption_ko": "이리 와!",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        867.94,
+        869.49
+      ],
+      "sha256": "6941315d272ccefd549529c2ab298ae722f7b25ddf8e0c096bf02fe83db1da96"
+    },
+    {
+      "asset": "assets/audio/skills/minami_command1.ogg",
+      "use": "command1",
+      "caption_ko": "잘 부탁드립니다.",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        1.94,
+        3.53
+      ],
+      "sha256": "9fca9ce643ea2c41678147637f06e070e69b270c8d4c1193d2cdd76e842bfdf5"
+    },
+    {
+      "asset": "assets/audio/skills/minami_rising.ogg",
+      "use": "rising",
+      "caption_ko": "원짱 등장!",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        20.96,
+        22.67
+      ],
+      "sha256": "3bc56625da792682d01bb2727b746f490b82c00d4c70d2e4130b982b60611ac5"
+    },
+    {
+      "asset": "assets/audio/grunts/minami_0.ogg",
+      "use": "basic attack A",
+      "caption_ko": "에?",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        213.31,
+        213.62
+      ],
+      "sha256": "ace69a6fdd30526e18213af1eb79f2c564ba4149e03c27ccc3aeb0b3863ab23f"
+    },
+    {
+      "asset": "assets/audio/reactions/minami_full.ogg",
+      "use": "meal reaction",
+      "caption_ko": "에? 진짜요?",
+      "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ",
+      "interval": [
+        213.32,
+        214.49
+      ],
+      "sha256": "d9c5bc06fb3e2e1aace46709e3d3c7a53d7941371c0e583930c7588bd8c1702a"
+    }
+  ],
+  "concert_endings_85": {
+    "woni": {
+      "workbench": "Blender 5.2.3 LTS",
+      "movie": "assets/ending/woni.ogv",
+      "music": "https://www.youtube.com/watch?v=kSavQPjC_cU",
+      "music_window": [
+        36,
+        42.45
+      ],
+      "song": "LIKE WONI (fanmade)",
+      "dialogue_onset_seconds": 5.36,
+      "logo_impact": 7.31,
+      "fps": 24,
+      "frames": 216,
+      "sha256": "0be83992e154e31e665d8a38685b1c55801695d6443a9035e93f91ce4bebbb0d",
+      "generator": "MiniMax H3 image-to-video",
+      "prompt_id": "2061d27f-2014-463f-9758-43a3bbf8ad9d",
+      "raw_frames": 158,
+      "native_size": [
+        1344,
+        768
+      ]
+    },
+    "zena": {
+      "workbench": "Blender 5.2.3 LTS",
+      "movie": "assets/ending/zena.ogv",
+      "music": "https://www.youtube.com/watch?v=JYUilbw34Z0",
+      "music_window": [
+        184,
+        190.45
+      ],
+      "song": "빵빵 — 제나의 트로트 메들리",
+      "dialogue_onset_seconds": 5.36,
+      "logo_impact": 7.31,
+      "fps": 24,
+      "frames": 216,
+      "sha256": "6ff3a0aa5d8e7c1fa268f4cdebf0536c7feb57f6082dec53dde1e73c3811c213",
+      "generator": "MiniMax H3 image-to-video",
+      "prompt_id": "71579ff8-4213-4b07-93c2-d95938e8571e",
+      "raw_frames": 158,
+      "native_size": [
+        1344,
+        768
+      ]
+    }
+  },
+  "zena_orange_taunt": {
+    "url": "https://www.youtube.com/watch?v=dcaHDRqDSno&t=23s",
+    "source_seconds": [
+      23.63,
+      24.99
+    ],
+    "file": "assets/audio/reactions/zena_orange_taunt.ogg",
+    "sha256": "25aefc6957f734184812c107b058b944ac82dd098d6af7852d8cce39b6111c48"
+  },
+  "stage_music_86": {
+    "bus_stop": {
+      "id": "music_office",
+      "title": "Save As",
+      "creator": "tobylane",
+      "source_page": "https://pixabay.com/music/beats-save-as-115826/",
+      "download_date": "2026-11-05",
+      "original_filename": "tobylane-save-as-115826.mp3",
+      "bytes": 6431232,
+      "sha256": "77140ea9458a40cf8aec5f1b9680468c4826c07e06d776271dec2412efc849e7",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered page; this is not a guarantee against claims."
+    },
+    "boutique": {
+      "id": "music_silla",
+      "title": "Video Game Boss Fiight",
+      "creator": "IHateTuesdays",
+      "source_page": "https://pixabay.com/music/upbeat-video-game-boss-fiight-259885/",
+      "download_date": "2026-11-20",
+      "original_filename": "ihatetuesdays-video-game-boss-fiight-259885.mp3",
+      "bytes": 2414968,
+      "sha256": "e2807ecd7ab1d7b033459dcc335b97879c7594945ab5c0a5f33e270c6835fa29",
+      "download_method": "Dedicated Chrome CDP, visible Free download, completed download event",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on the rendered page."
+    }
+  },
+  "assassin_age_taunt": {
+    "file": "assets/audio/npc/assassin/taunt.ogg",
+    "video": "https://www.youtube.com/watch?v=JJBf0jCcfrQ&t=978s",
+    "source_seconds": [
+      [
+        978.7,
+        979.98
+      ],
+      [
+        992.55,
+        993.84
+      ]
+    ],
+    "pause_seconds": 0.52,
+    "sha256": "bef70fa6a8a74d4ef4e9b6bc397ac4dc2bcef9fa6318f5756e9cf93368018348"
+  },
+  "may_radio_taunt": {
+    "source": "https://www.youtube.com/watch?v=G2fH76iGIww&t=80s",
+    "clip_seconds": [
+      79.96,
+      89.96
+    ],
+    "asset": "assets/audio/reactions/may_radio_taunt.ogg",
+    "sha256": "8d7e31dbce44fccee1051861cce68f51709e26d2789e29c8156c05603fca87bd",
+    "line_start": "머리색이 약간 바뀌어 보이나요?"
+  },
+  "liv_lounge_music": {
+    "cue": "liv_lounge",
+    "source": {
+      "id": "music_liv_lounge",
+      "title": "Aggressive Industrial Electro House - Capture the Rogues",
+      "creator": "NickPanek",
+      "source_page": "https://pixabay.com/music/edm-aggressive-industrial-electro-house-capture-the-rogues-505221/",
+      "download_date": "2026-11-24",
+      "original_filename": "nickpanek-aggressive-industrial-electro-house-capture-the-rogues-505221.mp3",
+      "bytes": 5406720,
+      "sha256": "cc495c5c7d9efe42efd295f26efdc2b7d75569798c13c45d45f475373c1631a7",
+      "download_method": "Dedicated one-tab Chrome CDP; rendered page and visible Free download; Browser.downloadProgress completed",
+      "license": "Pixabay Content License",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on rendered page; this is not a guarantee against claims."
+    },
+    "runtime": "assets/audio/music/liv_lounge.ogg",
+    "runtime_sha256": "a07dab26872140c2898245e1a28dc41eabeb6cf81a1378284e7f66b68a65c3b5",
+    "source_duration_seconds": 168.96,
+    "duration_seconds": 160.61,
+    "processing": "Two-pass loudness normalization -18 LUFS, -2 dBTP, LRA 11; trim 4 s from both ends; 350 ms tail/head linear overlap; stereo 48 kHz Vorbis q5; peak cap 0.79 before encode",
+    "measured_source": {
+      "input_i": "-10.66",
+      "input_tp": "-0.42",
+      "input_lra": "8.50",
+      "input_thresh": "-21.00",
+      "output_i": "-16.81",
+      "output_tp": "-2.00",
+      "output_lra": "7.30",
+      "output_thresh": "-26.92",
+      "normalization_type": "dynamic",
+      "target_offset": "-1.19"
+    },
+    "decoded_peak": 0.40558958053588867,
+    "decoded_rms": 0.09285250306129456,
+    "loop_sample_jump": 0.002122446894645691
+  },
+  "woni_final_shout": {
+    "source": "https://www.youtube.com/shorts/2TXjKjluPTs",
+    "source_window_seconds": [
+      5.68,
+      7.63
+    ],
+    "dialogue_onset_seconds": 5.36,
+    "logo_seconds": 7.333333333333333,
+    "frames": 216,
+    "fps": 24,
+    "source_take": "원이 무대 멘트. 미나미와 리브 구간 제외.",
+    "H3_shots": [
+      [
+        "entrance",
+        "fb0e34bd-b168-4b82-acf2-4cb05abdef26"
+      ],
+      [
+        "encore",
+        "7884b326-fa64-4df4-976b-aeb14fae00af"
+      ]
+    ],
+    "movie_sha256": "fd298605d22fa76e8a21426a18266a7c87e531b26b40b16a943b1f9d709a1d37",
+    "entrance_sound": {
+      "source_page": "https://pixabay.com/sound-effects/people-crowd-cheer-and-applause-406644/",
+      "creator": "DRAGON-STUDIO",
+      "title": "Crowd Cheer and Applause",
+      "original_filename": "dragon-studio-crowd-cheer-and-applause-406644.mp3",
+      "sha256": "50fa4e071bab79b64aedb635166684dce94c393fa713f270b8efc63fcf11344b",
+      "download_date": "2026-11-25",
+      "license_summary": "https://pixabay.com/service/license-summary/",
+      "license_terms": "https://pixabay.com/service/terms/",
+      "content_id_notice": "No Content ID notice observed on asset page."
+    },
+    "score": null,
+    "effects_sha256": "11de23acae7a7a4eeeadb505b1cee85f7a604f580b0bd721b9a1f9baee767473"
+  },
+  "zena_trot_final": {
+    "generator": "MiniMax H3",
+    "prompt_id": "fbe41823-48e5-4776-88e1-c52beb779984",
+    "source_width": 1344,
+    "source_height": 768,
+    "source_frames": 158,
+    "output_frames": 216,
+    "sha256": "1aca9c841cc65771292c00c3296993b4dfcdd89fe96d00786c540f6030a4ca6f",
+    "source": "https://www.youtube.com/watch?v=JYUilbw34Z0&t=177s",
+    "source_window": [
+      177.4,
+      184.73
+    ],
+    "song": "빵빵"
+  },
+  "woni_bear_intro": {
+    "asset": "assets/audio/announcer/woni_bear_intro.ogg",
+    "source": "https://www.youtube.com/watch?v=fbgmOeTkKHw&t=7s",
+    "start_seconds": 7.015,
+    "end_seconds": 10.495,
+    "line": "오늘은 곰을 만났을 때 대처법을 알려 드리겠습니다."
+  },
+  "woni_taunt_question": {
+    "asset": "assets/audio/reactions/woni_question.ogg",
+    "source": "https://www.youtube.com/shorts/HbCPB5Iw2SA",
+    "line": "우리 왜 이리 자주 봅니까? 그만 좀 보입시다~",
+    "source_segments_seconds": [
+      [
+        0,
+        3.3
+      ]
+    ],
+    "sha256": "0f40df5d0bede6acd2564b07c889e96bf165880bf01a45111db4b971eecab98e"
+  },
+  "minami_continuous_ending": {
+    "music_source": "https://www.youtube.com/watch?v=OrCOflk2QmQ&t=851s",
+    "music_source_start_seconds": 851.3,
+    "music_contiguous_seconds": 6.416666666666667,
+    "music_loops": 0,
+    "stem_separation": "UVR MDX NET Inst HQ 3, isolated continuous instrumental and separate original Oide vocal.",
+    "voice_source": "https://www.youtube.com/watch?v=X7Ltt19xK1w&t=3s",
+    "voice_seconds": [
+      2.8,
+      4.04
+    ],
+    "voice_repetitions": 2,
+    "score_sha256": "dc86d5fc71493401c126bef4d13fee027fae3a9859cc8807b288f03a30fb6b5e",
+    "effects_sha256": "5299030ff7004290621341d94458807d1727a73823d5e4357e073d2827f71139"
+  },
+  "minami_command2_1_3_88_45": {
+    "asset": "assets/audio/skills/minami_command2.ogg",
+    "use": "command2",
+    "member": "minami",
+    "caption_ko": "거리 좀",
+    "spoken_text": "ディスタンス",
+    "source": "https://www.youtube.com/watch?v=OrCOflk2QmQ&t=44s",
+    "interval": [
+      44.36,
+      45.2
+    ],
+    "sha256": "e8d06e5fd6d0ba18e8901e26c9784e2dac376f6a84cb466fbf39edab3741c046",
+    "replaces_interval": [
+      193.5,
+      195.05
+    ],
+    "correction": "이전 구간의 “잠깐만 이거 찍어야 돼 진짜”는 원이의 대사입니다."
+  }
+}
