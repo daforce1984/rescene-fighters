@@ -24,7 +24,7 @@ Windows 실행 파일에는 `Rescene Fighters (daforce1984)`의 사설 코드 �
 
 ## 플레이 미리보기
 
-플레이 영상 · [가로 대전 영상 90초](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/rescene-trailer-90s.mp4) · [세로 쇼츠 20초](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/rescene-shorts-20s.mp4)
+플레이 영상 · [가로 대전 영상 90초](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/rescene-trailer-90s.mp4) · [리센느 격투게임 · 세로 쇼츠 40초](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/rescene-shorts-40s.mp4)
 
 [![원이 플레이](previews/01-command.gif)](https://github.com/daforce1984/rescene-fighters/releases/download/v1.3.88.68/01-command.mp4)
 
