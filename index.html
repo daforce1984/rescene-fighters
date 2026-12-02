@@ -493,6 +493,35 @@ async function launchWebGame(engine, chunks, progress) {
   }
 }
 
+(() => {
+  if (location.origin !== 'https://daforce1984.github.io' ||
+      !location.pathname.startsWith('/rescene-fighters/')) return;
+  async function countVisit() {
+    try {
+      const day = new Date(Date.now() + 9 * 3600000).toISOString().slice(0,10);
+      const key = 'rf.webStats';
+      let item;
+      try { item = JSON.parse(localStorage.getItem(key)); } catch {}
+      if (item?.day === day && item.sent) return;
+      if (item?.day !== day || !/^[0-9a-f]{32}$/.test(item.id)) {
+        item = {day,id:crypto.randomUUID().replaceAll('-','')};
+        try { localStorage.setItem(key,JSON.stringify(item)); } catch {}
+      }
+      const mobile = !!navigator.userAgentData?.mobile ||
+        /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      const response = await fetch('https://rescene-fighters-lobby.daforce1984.chatgpt.site/stats/visit', {
+        method:'POST', credentials:'omit', keepalive:true,
+        headers:{'Content-Type':'text/plain;charset=UTF-8'},
+        body:JSON.stringify({id:item.id,mobile})
+      });
+      if (response.ok) localStorage.setItem(key,JSON.stringify({...item,sent:true}));
+    } catch { /* The game starts independently of anonymous visit counting. */ }
+  }
+  if (!document.prerendering) void countVisit();
+  else document.addEventListener('prerenderingchange',countVisit,{once:true});
+})();
+
 const engine = new Engine(GODOT_CONFIG);
 
 (function () {
