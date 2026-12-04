@@ -2,7 +2,7 @@
 <html lang="ko">
 	<head>
 		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
 		<title>리센느 파이터즈 · RESCENE FIGHTERS</title>
 		<style>
 html, body, #canvas {
@@ -104,6 +104,51 @@ window.ResceneEndings = {
     return {url: new URL('endings/' + hash + '.ogv', document.baseURI).href, hash, bytes};
   }
 };
+</script>
+<style>
+@media (any-pointer: coarse) {
+  html, body, #canvas, #start-gate, #start-game, #audio-unlock, #touch-controls, #touch-controls * {
+    touch-action: none;
+  }
+  body, body * {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+  input, textarea, [contenteditable="true"] {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+}
+</style>
+<script>
+(() => {
+  if (!navigator.maxTouchPoints) return;
+  const options = {capture: true, passive: false};
+  const editable = target => target instanceof Element &&
+    target.closest('input, textarea, [contenteditable="true"]');
+  const cancel = e => { if (e.cancelable && !editable(e.target)) e.preventDefault(); };
+  for (const event of ['gesturestart', 'gesturechange', 'selectstart', 'contextmenu'])
+    document.addEventListener(event, cancel, options);
+  document.addEventListener('touchmove', e => {
+    if (e.touches.length > 1) cancel(e);
+  }, options);
+
+  // Safari can zoom on consecutive taps even with viewport limits.
+  // Cancel only the browser default for the second tap. Game pointer events still bubble.
+  let lastTap;
+  document.addEventListener('touchend', e => {
+    if (e.touches.length || e.changedTouches.length !== 1 || editable(e.target)) {
+      lastTap = null;
+      return;
+    }
+    const {clientX: x, clientY: y} = e.changedTouches[0];
+    if (lastTap && lastTap.target === e.target && e.timeStamp - lastTap.time < 400 &&
+        Math.hypot(x - lastTap.x, y - lastTap.y) < 32) cancel(e);
+    lastTap = {target: e.target, x, y, time: e.timeStamp};
+  }, options);
+  document.addEventListener('touchcancel', () => { lastTap = null; }, options);
+})();
 </script>
 </head>
 	<body>
